@@ -1,0 +1,886 @@
+{
+ "2": [
+  {
+   "concept": "Technical control category",
+   "ids": [
+    "p-002-01",
+    "p-002-05"
+   ]
+  },
+  {
+   "concept": "Managerial control category (policies, SOPs)",
+   "ids": [
+    "p-002-01",
+    "p-002-05"
+   ]
+  },
+  {
+   "concept": "Operational control category (people)",
+   "ids": [
+    "p-002-01",
+    "p-002-05"
+   ]
+  },
+  {
+   "concept": "Physical control category",
+   "ids": [
+    "p-002-01",
+    "p-002-05"
+   ]
+  },
+  {
+   "concept": "Preventive control type",
+   "ids": [
+    "p-002-01",
+    "p-002-02",
+    "p-002-03"
+   ]
+  },
+  {
+   "concept": "Deterrent control type",
+   "ids": [
+    "p-002-01",
+    "p-002-03"
+   ]
+  },
+  {
+   "concept": "Detective control type",
+   "ids": [
+    "p-002-01",
+    "p-002-03",
+    "p-002-06"
+   ]
+  },
+  {
+   "concept": "Corrective control type",
+   "ids": [
+    "p-002-01",
+    "p-002-06"
+   ]
+  },
+  {
+   "concept": "Compensating control type",
+   "ids": [
+    "p-002-01",
+    "p-002-02"
+   ]
+  },
+  {
+   "concept": "Directive control type",
+   "ids": [
+    "p-002-01",
+    "p-002-04"
+   ]
+  },
+  {
+   "concept": "One control can fit more than one type",
+   "ids": [
+    "p-002-02"
+   ]
+  }
+ ],
+ "3": [
+  {
+   "concept": "Confidentiality",
+   "ids": [
+    "p-003-01",
+    "p-003-02"
+   ]
+  },
+  {
+   "concept": "Integrity",
+   "ids": [
+    "p-003-01",
+    "p-003-03"
+   ]
+  },
+  {
+   "concept": "Availability",
+   "ids": [
+    "p-003-01",
+    "p-003-02"
+   ]
+  },
+  {
+   "concept": "Encryption provides confidentiality",
+   "ids": [
+    "p-003-01",
+    "p-003-03"
+   ]
+  },
+  {
+   "concept": "Access controls provide confidentiality",
+   "ids": [
+    "p-003-01"
+   ]
+  },
+  {
+   "concept": "MFA supports confidentiality",
+   "ids": [
+    "p-003-01"
+   ]
+  },
+  {
+   "concept": "Hashing provides integrity",
+   "ids": [
+    "p-003-01",
+    "p-003-03"
+   ]
+  },
+  {
+   "concept": "Digital signatures and non-repudiation extend integrity",
+   "ids": [
+    "p-003-03",
+    "p-004-05"
+   ]
+  },
+  {
+   "concept": "Certificates identify devices and people",
+   "ids": [
+    "p-005-03",
+    "p-005-04"
+   ]
+  },
+  {
+   "concept": "Redundancy and fault tolerance",
+   "ids": [
+    "p-003-01"
+   ]
+  },
+  {
+   "concept": "Patching supports availability and closes holes",
+   "ids": [
+    "p-003-01"
+   ]
+  }
+ ],
+ "4": [
+  {
+   "concept": "Proof of integrity with a hash (message digest, fingerprint)",
+   "ids": [
+    "p-004-03",
+    "p-004-04"
+   ]
+  },
+  {
+   "concept": "A small change gives a completely different hash",
+   "ids": [
+    "p-004-04"
+   ]
+  },
+  {
+   "concept": "A hash does not identify the sender",
+   "ids": [
+    "p-004-03",
+    "p-004-05"
+   ]
+  },
+  {
+   "concept": "Proof of origin / message authentication",
+   "ids": [
+    "p-004-03",
+    "p-004-05"
+   ]
+  },
+  {
+   "concept": "Non-repudiation",
+   "ids": [
+    "p-004-05"
+   ]
+  },
+  {
+   "concept": "Sign with the sender's private key",
+   "ids": [
+    "p-004-01",
+    "p-004-05"
+   ]
+  },
+  {
+   "concept": "Verify with the sender's public key",
+   "ids": [
+    "p-004-01",
+    "p-004-02"
+   ]
+  },
+  {
+   "concept": "Digital signature creation and verification process",
+   "ids": [
+    "p-004-01"
+   ]
+  }
+ ],
+ "5": [
+  {
+   "concept": "Identification",
+   "ids": [
+    "p-005-01"
+   ]
+  },
+  {
+   "concept": "Authentication",
+   "ids": [
+    "p-005-01"
+   ]
+  },
+  {
+   "concept": "Authorization",
+   "ids": [
+    "p-005-01",
+    "p-005-02"
+   ]
+  },
+  {
+   "concept": "Accounting",
+   "ids": [
+    "p-005-01"
+   ]
+  },
+  {
+   "concept": "AAA server and VPN concentrator roles",
+   "ids": [
+    "p-005-02"
+   ]
+  },
+  {
+   "concept": "Device authentication with certificates",
+   "ids": [
+    "p-005-03"
+   ]
+  },
+  {
+   "concept": "CA signature validation and chain of trust",
+   "ids": [
+    "p-005-04"
+   ]
+  },
+  {
+   "concept": "Authorization models and groups as an abstraction",
+   "ids": [
+    "p-005-05"
+   ]
+  },
+  {
+   "concept": "Direct user-to-resource rights do not scale",
+   "ids": [
+    "p-005-05"
+   ]
+  }
+ ],
+ "6": [
+  {
+   "concept": "Gap analysis purpose",
+   "ids": [
+    "p-006-04"
+   ]
+  },
+  {
+   "concept": "Gap analysis process and planning effort",
+   "ids": [
+    "p-006-01"
+   ]
+  },
+  {
+   "concept": "Baseline as the target",
+   "ids": [
+    "p-006-01",
+    "p-006-02",
+    "p-006-03"
+   ]
+  },
+  {
+   "concept": "NIST SP 800-171 and CUI",
+   "ids": [
+    "p-006-02"
+   ]
+  },
+  {
+   "concept": "ISO/IEC 27001 ISMS",
+   "ids": [
+    "p-006-03"
+   ]
+  },
+  {
+   "concept": "Evaluating people and processes",
+   "ids": [
+    "p-006-01",
+    "p-006-04"
+   ]
+  },
+  {
+   "concept": "Comparing systems and identifying weaknesses",
+   "ids": [
+    "p-006-01"
+   ]
+  },
+  {
+   "concept": "Final report with pathway (time, money, equipment, change control)",
+   "ids": [
+    "p-006-01",
+    "p-006-04"
+   ]
+  },
+  {
+   "concept": "Red/yellow/green site summary and priorities",
+   "ids": [
+    "p-006-05"
+   ]
+  }
+ ],
+ "7": [
+  {
+   "concept": "Open internal networks and the zero trust principle",
+   "ids": [
+    "p-007-07"
+   ]
+  },
+  {
+   "concept": "Data plane",
+   "ids": [
+    "p-007-01",
+    "p-007-02"
+   ]
+  },
+  {
+   "concept": "Control plane",
+   "ids": [
+    "p-007-01",
+    "p-007-02"
+   ]
+  },
+  {
+   "concept": "Adaptive identity",
+   "ids": [
+    "p-007-03"
+   ]
+  },
+  {
+   "concept": "Threat scope reduction",
+   "ids": [
+    "p-007-04"
+   ]
+  },
+  {
+   "concept": "Policy-driven access control",
+   "ids": [
+    "p-007-05"
+   ]
+  },
+  {
+   "concept": "Security zones",
+   "ids": [
+    "p-007-06"
+   ]
+  },
+  {
+   "concept": "Implicit trust",
+   "ids": [
+    "p-007-06",
+    "p-007-07"
+   ]
+  },
+  {
+   "concept": "Subjects and systems",
+   "ids": [
+    "p-007-01"
+   ]
+  },
+  {
+   "concept": "Policy Enforcement Point",
+   "ids": [
+    "p-007-01"
+   ]
+  },
+  {
+   "concept": "Policy Decision Point: Policy Engine",
+   "ids": [
+    "p-007-01"
+   ]
+  },
+  {
+   "concept": "Policy Decision Point: Policy Administrator",
+   "ids": [
+    "p-007-01"
+   ]
+  },
+  {
+   "concept": "Enterprise resource",
+   "ids": [
+    "p-007-01"
+   ]
+  }
+ ],
+ "8": [
+  {
+   "concept": "Barricades and bollards",
+   "ids": [
+    "p-008-03"
+   ]
+  },
+  {
+   "concept": "Access control vestibule",
+   "ids": [
+    "p-008-02"
+   ]
+  },
+  {
+   "concept": "Fencing: transparent, opaque, height, razor wire",
+   "ids": [
+    "p-008-07"
+   ]
+  },
+  {
+   "concept": "CCTV, motion and object detection",
+   "ids": [
+    "p-008-02",
+    "p-008-05"
+   ]
+  },
+  {
+   "concept": "Security guards",
+   "ids": [
+    "p-008-03",
+    "p-008-04"
+   ]
+  },
+  {
+   "concept": "Two-person integrity",
+   "ids": [
+    "p-008-04"
+   ]
+  },
+  {
+   "concept": "Access badges and logged electronic locks",
+   "ids": [
+    "p-008-06"
+   ]
+  },
+  {
+   "concept": "Lighting level and angle",
+   "ids": [
+    "p-008-05"
+   ]
+  },
+  {
+   "concept": "Infrared sensors and cameras",
+   "ids": [
+    "p-008-01",
+    "p-008-05"
+   ]
+  },
+  {
+   "concept": "Pressure sensors",
+   "ids": [
+    "p-008-01",
+    "p-008-06"
+   ]
+  },
+  {
+   "concept": "Microwave sensors",
+   "ids": [
+    "p-008-01",
+    "p-008-05"
+   ]
+  },
+  {
+   "concept": "Ultrasonic sensors and collision detection",
+   "ids": [
+    "p-008-01"
+   ]
+  }
+ ],
+ "9": [
+  {
+   "concept": "Honeypot",
+   "ids": [
+    "p-009-01",
+    "p-009-04"
+   ]
+  },
+  {
+   "concept": "Honeynet",
+   "ids": [
+    "p-009-01",
+    "p-009-04"
+   ]
+  },
+  {
+   "concept": "Honeyfile and its alerts",
+   "ids": [
+    "p-009-01",
+    "p-009-02"
+   ]
+  },
+  {
+   "concept": "Honeytoken and traceability",
+   "ids": [
+    "p-009-01",
+    "p-009-03"
+   ]
+  },
+  {
+   "concept": "Race between realism and detection of decoys",
+   "ids": [
+    "p-009-04"
+   ]
+  }
+ ],
+ "10": [
+  {
+   "concept": "Formal change control process",
+   "ids": [
+    "p-010-01"
+   ]
+  },
+  {
+   "concept": "Request contents: reason, scope, schedule, affected systems",
+   "ids": [
+    "p-010-01",
+    "p-010-02"
+   ]
+  },
+  {
+   "concept": "Change control board approval",
+   "ids": [
+    "p-010-01",
+    "p-010-03"
+   ]
+  },
+  {
+   "concept": "Ownership",
+   "ids": [
+    "p-010-03"
+   ]
+  },
+  {
+   "concept": "Stakeholders",
+   "ids": [
+    "p-010-02",
+    "p-010-04"
+   ]
+  },
+  {
+   "concept": "Impact and risk analysis",
+   "ids": [
+    "p-010-02",
+    "p-010-05"
+   ]
+  },
+  {
+   "concept": "Risk of not making the change",
+   "ids": [
+    "p-010-05"
+   ]
+  },
+  {
+   "concept": "Test results and sandbox",
+   "ids": [
+    "p-010-02",
+    "p-010-07"
+   ]
+  },
+  {
+   "concept": "Backout plan",
+   "ids": [
+    "p-010-02",
+    "p-010-06",
+    "p-010-07"
+   ]
+  },
+  {
+   "concept": "Full backup before a change",
+   "ids": [
+    "p-010-01",
+    "p-010-06"
+   ]
+  },
+  {
+   "concept": "Maintenance window",
+   "ids": [
+    "p-010-02",
+    "p-010-08"
+   ]
+  },
+  {
+   "concept": "Seasonal change freeze",
+   "ids": [
+    "p-010-08"
+   ]
+  }
+ ],
+ "11": [
+  {
+   "concept": "Allow list",
+   "ids": [
+    "p-011-01"
+   ]
+  },
+  {
+   "concept": "Deny list",
+   "ids": [
+    "p-011-01"
+   ]
+  },
+  {
+   "concept": "Restricted activities and approved scope",
+   "ids": [
+    "p-011-02"
+   ]
+  },
+  {
+   "concept": "Expanding scope under policy",
+   "ids": [
+    "p-011-03"
+   ]
+  },
+  {
+   "concept": "Downtime and primary/secondary switchover",
+   "ids": [
+    "p-011-04"
+   ]
+  },
+  {
+   "concept": "Downtime notices and change calendar",
+   "ids": [
+    "p-011-08",
+    "p-011-09"
+   ]
+  },
+  {
+   "concept": "Service, application, OS and power restarts",
+   "ids": [
+    "p-011-05"
+   ]
+  },
+  {
+   "concept": "Legacy applications",
+   "ids": [
+    "p-011-07"
+   ]
+  },
+  {
+   "concept": "Dependencies",
+   "ids": [
+    "p-011-06"
+   ]
+  },
+  {
+   "concept": "Updating documentation and diagrams",
+   "ids": [
+    "p-011-08",
+    "p-010-01"
+   ]
+  },
+  {
+   "concept": "Version control",
+   "ids": [
+    "p-011-09"
+   ]
+  }
+ ],
+ "12": [
+  {
+   "concept": "PKI definition",
+   "ids": [
+    "p-012-01"
+   ]
+  },
+  {
+   "concept": "Certificate authority role",
+   "ids": [
+    "p-012-01"
+   ]
+  },
+  {
+   "concept": "Symmetric encryption and shared secrets",
+   "ids": [
+    "p-012-02",
+    "p-012-04"
+   ]
+  },
+  {
+   "concept": "Symmetric keys scale poorly",
+   "ids": [
+    "p-012-02"
+   ]
+  },
+  {
+   "concept": "Symmetric speed versus asymmetric overhead",
+   "ids": [
+    "p-012-04"
+   ]
+  },
+  {
+   "concept": "Asymmetric key pair and public/private use",
+   "ids": [
+    "p-012-03",
+    "p-012-06"
+   ]
+  },
+  {
+   "concept": "Private key cannot be derived from the public key",
+   "ids": [
+    "p-012-06"
+   ]
+  },
+  {
+   "concept": "Key pair generation and distribution",
+   "ids": [
+    "p-012-07"
+   ]
+  },
+  {
+   "concept": "Protecting a private key",
+   "ids": [
+    "p-012-07"
+   ]
+  },
+  {
+   "concept": "Key escrow",
+   "ids": [
+    "p-012-05",
+    "p-012-07"
+   ]
+  }
+ ],
+ "13": [
+  {
+   "concept": "Data at rest and full disk encryption (BitLocker, FileVault)",
+   "ids": [
+    "p-013-01",
+    "p-013-02"
+   ]
+  },
+  {
+   "concept": "File encryption (EFS)",
+   "ids": [
+    "p-013-01",
+    "p-013-02"
+   ]
+  },
+  {
+   "concept": "Transparent database encryption",
+   "ids": [
+    "p-013-01"
+   ]
+  },
+  {
+   "concept": "Column-level encryption and search overhead",
+   "ids": [
+    "p-013-01"
+   ]
+  },
+  {
+   "concept": "Transport encryption (HTTPS)",
+   "ids": [
+    "p-013-01",
+    "p-013-02"
+   ]
+  },
+  {
+   "concept": "IPsec site-to-site VPN and SSL/TLS client VPN",
+   "ids": [
+    "p-013-01"
+   ]
+  },
+  {
+   "concept": "Both sides need the same algorithm (AES, DES)",
+   "ids": [
+    "p-013-03"
+   ]
+  },
+  {
+   "concept": "Public algorithms and secret keys",
+   "ids": [
+    "p-013-04"
+   ]
+  },
+  {
+   "concept": "Key length and brute force",
+   "ids": [
+    "p-013-05"
+   ]
+  },
+  {
+   "concept": "Symmetric versus asymmetric key lengths",
+   "ids": [
+    "p-013-05"
+   ]
+  },
+  {
+   "concept": "Key stretching",
+   "ids": [
+    "p-013-06"
+   ]
+  }
+ ],
+ "14": [
+  {
+   "concept": "Out-of-band key exchange",
+   "ids": [
+    "p-014-03"
+   ]
+  },
+  {
+   "concept": "In-band key exchange",
+   "ids": [
+    "p-014-01",
+    "p-014-03"
+   ]
+  },
+  {
+   "concept": "Delivering a symmetric key with asymmetric encryption",
+   "ids": [
+    "p-014-01"
+   ]
+  },
+  {
+   "concept": "Ephemeral session keys",
+   "ids": [
+    "p-014-01",
+    "p-014-04"
+   ]
+  },
+  {
+   "concept": "Key exchange algorithms that build the same key",
+   "ids": [
+    "p-014-02"
+   ]
+  }
+ ],
+ "15": [
+  {
+   "concept": "TPM",
+   "ids": [
+    "p-015-01",
+    "p-015-02"
+   ]
+  },
+  {
+   "concept": "HSM, clustering and accelerators",
+   "ids": [
+    "p-015-01",
+    "p-015-04"
+   ]
+  },
+  {
+   "concept": "Key management system: central console, rotation, reports",
+   "ids": [
+    "p-015-01",
+    "p-015-03"
+   ]
+  },
+  {
+   "concept": "Keeping keys separate from data",
+   "ids": [
+    "p-015-03"
+   ]
+  },
+  {
+   "concept": "Secure enclave",
+   "ids": [
+    "p-015-01",
+    "p-015-05"
+   ]
+  }
+ ]
+}

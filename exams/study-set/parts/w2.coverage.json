@@ -1,0 +1,985 @@
+{
+ "16": [
+  {
+   "concept": "Steganography hides data inside an image",
+   "ids": [
+    "p-016-01"
+   ]
+  },
+  {
+   "concept": "Obfuscation: hiding information in plain sight",
+   "ids": [
+    "p-016-01"
+   ]
+  },
+  {
+   "concept": "Covertext is the container for hidden data",
+   "ids": [
+    "p-016-02"
+   ]
+  },
+  {
+   "concept": "Audio and video steganography",
+   "ids": [
+    "p-016-02"
+   ]
+  },
+  {
+   "concept": "Security through obscurity is weak; reversible when the method is known",
+   "ids": [
+    "p-016-03"
+   ]
+  },
+  {
+   "concept": "Steganography in network traffic (TCP packets)",
+   "ids": [
+    "p-016-04"
+   ]
+  },
+  {
+   "concept": "Machine identification codes (yellow printer dots)",
+   "ids": [
+    "p-016-05"
+   ]
+  },
+  {
+   "concept": "Tokenization: replacement value with no mathematical relationship",
+   "ids": [
+    "p-016-06"
+   ]
+  },
+  {
+   "concept": "Tokenization compared with encryption and hashing",
+   "ids": [
+    "p-016-06"
+   ]
+  },
+  {
+   "concept": "Mobile payment token process (register, token, NFC, reverse lookup, discard)",
+   "ids": [
+    "p-016-07"
+   ]
+  },
+  {
+   "concept": "Data masking on receipts and agent screens",
+   "ids": [
+    "p-016-08"
+   ]
+  },
+  {
+   "concept": "Masking by rearranging or substituting digits",
+   "ids": [
+    "p-016-08"
+   ]
+  },
+  {
+   "concept": "One-time tokens defeat replay and need no encryption in transit",
+   "ids": [
+    "p-016-09"
+   ]
+  }
+ ],
+ "17": [
+  {
+   "concept": "Verify a download by comparing hashes (integrity)",
+   "ids": [
+    "p-017-01"
+   ]
+  },
+  {
+   "concept": "SHA-256 output is 256 bits, 64 hexadecimal characters",
+   "ids": [
+    "p-017-01"
+   ]
+  },
+  {
+   "concept": "Small input change gives a very different digest of fixed length",
+   "ids": [
+    "p-017-02"
+   ]
+  },
+  {
+   "concept": "Collisions",
+   "ids": [
+    "p-017-03"
+   ]
+  },
+  {
+   "concept": "MD5 is no longer recommended",
+   "ids": [
+    "p-017-03"
+   ]
+  },
+  {
+   "concept": "Passwords are stored as salted hashes, not encrypted",
+   "ids": [
+    "p-017-04"
+   ]
+  },
+  {
+   "concept": "A hash is one-way and is not encryption",
+   "ids": [
+    "p-017-04"
+   ]
+  },
+  {
+   "concept": "Login compares the hash of the entered password with the stored hash",
+   "ids": [
+    "p-017-04"
+   ]
+  },
+  {
+   "concept": "A unique random salt gives identical passwords different hashes",
+   "ids": [
+    "p-017-05"
+   ]
+  },
+  {
+   "concept": "Rainbow tables are defeated by salting",
+   "ids": [
+    "p-017-06"
+   ]
+  },
+  {
+   "concept": "Brute force is much slower than a rainbow table lookup",
+   "ids": [
+    "p-017-06"
+   ]
+  },
+  {
+   "concept": "Digital signature creation: hash, then sender's private key",
+   "ids": [
+    "p-004-01"
+   ]
+  },
+  {
+   "concept": "Digital signature verification: sender's public key, then compare hashes",
+   "ids": [
+    "p-004-01"
+   ]
+  },
+  {
+   "concept": "Digital signatures do not provide confidentiality",
+   "ids": [
+    "p-017-08"
+   ]
+  },
+  {
+   "concept": "A failed verification means the data cannot be trusted",
+   "ids": [
+    "p-017-09"
+   ]
+  },
+  {
+   "concept": "Digital signatures provide integrity, authentication, and non-repudiation",
+   "ids": [
+    "p-017-10"
+   ]
+  }
+ ],
+ "18": [
+  {
+   "concept": "Blockchain is a distributed ledger; every participant has a copy",
+   "ids": [
+    "p-018-01"
+   ]
+  },
+  {
+   "concept": "Blockchain use cases (supply chain, payments, identity, voting)",
+   "ids": [
+    "p-018-01"
+   ]
+  },
+  {
+   "concept": "A hash on each block provides integrity; altered blocks are rejected",
+   "ids": [
+    "p-018-02"
+   ]
+  },
+  {
+   "concept": "Blockchain process: transaction, broadcast, block, hash, distribute",
+   "ids": [
+    "p-018-03"
+   ]
+  }
+ ],
+ "19": [
+  {
+   "concept": "Browser trust through a third-party CA in its trusted list",
+   "ids": [
+    "p-019-01"
+   ]
+  },
+  {
+   "concept": "A digital certificate holds a public key and a digital signature",
+   "ids": [
+    "p-019-01"
+   ]
+  },
+  {
+   "concept": "CSR process and contents",
+   "ids": [
+    "p-019-02"
+   ]
+  },
+  {
+   "concept": "The CA signs with its own private key",
+   "ids": [
+    "p-019-02"
+   ]
+  },
+  {
+   "concept": "The private key never goes to the CA",
+   "ids": [
+    "p-019-03"
+   ]
+  },
+  {
+   "concept": "CA validation is the basis of certificate trust",
+   "ids": [
+    "p-019-04"
+   ]
+  },
+  {
+   "concept": "X.509 is the standard certificate format",
+   "ids": [
+    "p-019-05"
+   ]
+  },
+  {
+   "concept": "Certificate fields (serial number, issuer, holder, public key, signature)",
+   "ids": [
+    "p-019-06"
+   ]
+  },
+  {
+   "concept": "CRL distribution points link to the CRL",
+   "ids": [
+    "p-019-06"
+   ]
+  },
+  {
+   "concept": "Internal (private) CA compared with a public CA",
+   "ids": [
+    "p-019-07"
+   ]
+  },
+  {
+   "concept": "The internal CA's certificate must be installed on every device",
+   "ids": [
+    "p-019-08"
+   ]
+  },
+  {
+   "concept": "Web of trust",
+   "ids": [
+    "p-019-09"
+   ]
+  },
+  {
+   "concept": "Root of trust (HSM, secure enclave, CA)",
+   "ids": [
+    "p-019-10"
+   ]
+  },
+  {
+   "concept": "Wildcard certificates cover hosts in one domain",
+   "ids": [
+    "p-019-11"
+   ]
+  },
+  {
+   "concept": "Subject Alternative Name lists the names a certificate covers",
+   "ids": [
+    "p-019-12"
+   ]
+  },
+  {
+   "concept": "Reasons for revocation; Heartbleed required revoke and reissue",
+   "ids": [
+    "p-019-13"
+   ]
+  },
+  {
+   "concept": "CRL: a downloaded list of all revoked certificates",
+   "ids": [
+    "p-019-14"
+   ]
+  },
+  {
+   "concept": "OCSP checks a single certificate status",
+   "ids": [
+    "p-019-14"
+   ]
+  },
+  {
+   "concept": "OCSP stapling delivers status in the handshake",
+   "ids": [
+    "p-019-14"
+   ]
+  },
+  {
+   "concept": "Stapled OCSP status is signed by the CA",
+   "ids": [
+    "p-019-15"
+   ]
+  },
+  {
+   "concept": "Old or faulty browsers may not check revocation",
+   "ids": [
+    "p-019-16"
+   ]
+  }
+ ],
+ "20": [
+  {
+   "concept": "Internal and external threat actors",
+   "ids": [
+    "p-020-01"
+   ]
+  },
+  {
+   "concept": "Typical motivation of each threat actor",
+   "ids": [
+    "p-020-01"
+   ]
+  },
+  {
+   "concept": "Nation-state: huge resources, high sophistication, APT",
+   "ids": [
+    "p-020-02"
+   ]
+  },
+  {
+   "concept": "Stuxnet as a nation-state attack",
+   "ids": [
+    "p-020-02"
+   ]
+  },
+  {
+   "concept": "Organized crime: money motive, substantial resources, and corporate structure",
+   "ids": [
+    "p-020-03",
+    "p-020-01"
+   ]
+  },
+  {
+   "concept": "Insider threat: existing access and institutional knowledge",
+   "ids": [
+    "p-020-04"
+   ]
+  },
+  {
+   "concept": "Vetting during hiring reduces insider risk",
+   "ids": [
+    "p-020-05"
+   ]
+  },
+  {
+   "concept": "Shadow IT: bypasses IT, change control, backups, and budgeting",
+   "ids": [
+    "p-020-06"
+   ]
+  },
+  {
+   "concept": "Unskilled attacker: runs scripts without understanding them",
+   "ids": [
+    "p-020-07"
+   ]
+  },
+  {
+   "concept": "Hacktivist: political or social motive, defacement, leaks, fundraising",
+   "ids": [
+    "p-020-08"
+   ]
+  },
+  {
+   "concept": "Threat actor attributes: resources and sophistication",
+   "ids": [
+    "p-020-09"
+   ]
+  },
+  {
+   "concept": "Motivations such as espionage, exfiltration, and disruption",
+   "ids": [
+    "p-020-10"
+   ]
+  }
+ ],
+ "21": [
+  {
+   "concept": "Image-based vector: SVG/XML can carry script; use input validation",
+   "ids": [
+    "p-021-01"
+   ]
+  },
+  {
+   "concept": "File-based vectors: executables, PDF, archives",
+   "ids": [
+    "p-021-02"
+   ]
+  },
+  {
+   "concept": "Office macros and browser extensions as vectors",
+   "ids": [
+    "p-021-02"
+   ]
+  },
+  {
+   "concept": "Message-based vectors: email, SMS, and instant messages",
+   "ids": [
+    "p-021-03"
+   ]
+  },
+  {
+   "concept": "Invoice scams use messaging without malware",
+   "ids": [
+    "p-021-03"
+   ]
+  },
+  {
+   "concept": "War dialing",
+   "ids": [
+    "p-021-04"
+   ]
+  },
+  {
+   "concept": "Phone vectors: spam over IP telephony",
+   "ids": [
+    "p-021-05"
+   ]
+  },
+  {
+   "concept": "Messaging systems as a denial-of-service vector",
+   "ids": [
+    "p-021-05"
+   ]
+  },
+  {
+   "concept": "Removable media crosses an air gap (parking lot USB drops)",
+   "ids": [
+    "p-021-06"
+   ]
+  },
+  {
+   "concept": "USB drives are used to carry data out",
+   "ids": [
+    "p-021-06"
+   ]
+  },
+  {
+   "concept": "Malicious USB devices can act as a keyboard",
+   "ids": [
+    "p-021-07"
+   ]
+  },
+  {
+   "concept": "Client-based compared with agentless software vectors",
+   "ids": [
+    "p-021-08"
+   ]
+  },
+  {
+   "concept": "Unknown (zero-day) vulnerabilities; patch as fixes are released",
+   "ids": [
+    "p-021-09"
+   ]
+  },
+  {
+   "concept": "Unsupported systems no longer receive patches",
+   "ids": [
+    "p-021-10"
+   ]
+  },
+  {
+   "concept": "Keep an updated inventory and scan for unknown systems",
+   "ids": [
+    "p-021-11"
+   ]
+  },
+  {
+   "concept": "Insecure wireless protocols; move to WPA3",
+   "ids": [
+    "p-021-12"
+   ]
+  },
+  {
+   "concept": "Open and rogue access points",
+   "ids": [
+    "p-021-12"
+   ]
+  },
+  {
+   "concept": "802.1X requires authentication for wired and wireless access",
+   "ids": [
+    "p-021-13"
+   ]
+  },
+  {
+   "concept": "Bluetooth as a vector for reconnaissance and entry",
+   "ids": [
+    "p-021-14"
+   ]
+  },
+  {
+   "concept": "Open service ports increase the attack surface",
+   "ids": [
+    "p-021-15"
+   ]
+  },
+  {
+   "concept": "Firewalls limit access to services",
+   "ids": [
+    "p-021-15"
+   ]
+  },
+  {
+   "concept": "Default credentials must be changed",
+   "ids": [
+    "p-021-16"
+   ]
+  },
+  {
+   "concept": "Supply chain vector: managed service providers",
+   "ids": [
+    "p-021-17"
+   ]
+  },
+  {
+   "concept": "Third-party access and lateral movement (Target 2013)",
+   "ids": [
+    "p-021-18"
+   ]
+  },
+  {
+   "concept": "Counterfeit hardware in the supply chain",
+   "ids": [
+    "p-021-19"
+   ]
+  }
+ ],
+ "22": [
+  {
+   "concept": "Phishing indicators: sender, errors, deadline, link destination",
+   "ids": [
+    "p-022-01"
+   ]
+  },
+  {
+   "concept": "Typosquatting",
+   "ids": [
+    "p-022-02"
+   ]
+  },
+  {
+   "concept": "Spoofed sender addresses",
+   "ids": [
+    "p-022-02"
+   ]
+  },
+  {
+   "concept": "Smishing",
+   "ids": [
+    "p-022-02"
+   ]
+  },
+  {
+   "concept": "Vishing with spoofed caller ID",
+   "ids": [
+    "p-022-02"
+   ]
+  },
+  {
+   "concept": "Other scams: fake check and verification code",
+   "ids": [
+    "p-022-02"
+   ]
+  },
+  {
+   "concept": "Do not follow links; go to the site directly",
+   "ids": [
+    "p-022-02"
+   ]
+  },
+  {
+   "concept": "Pretexting is an invented scenario",
+   "ids": [
+    "p-022-03"
+   ]
+  },
+  {
+   "concept": "Mailbox compromise leads to other accounts through password resets",
+   "ids": [
+    "p-022-04"
+   ]
+  }
+ ],
+ "23": [
+  {
+   "concept": "Impersonation: pretending to be someone else",
+   "ids": [
+    "p-023-01"
+   ]
+  },
+  {
+   "concept": "Impersonating higher rank (authority)",
+   "ids": [
+    "p-023-01"
+   ]
+  },
+  {
+   "concept": "Overwhelming the target with technical details",
+   "ids": [
+    "p-023-02"
+   ]
+  },
+  {
+   "concept": "Eliciting information through a story",
+   "ids": [
+    "p-023-03"
+   ]
+  },
+  {
+   "concept": "Identity fraud: credit card, bank, loan, and government benefits",
+   "ids": [
+    "p-023-04"
+   ]
+  },
+  {
+   "concept": "Never volunteer passwords or personal information",
+   "ids": [
+    "p-023-05"
+   ]
+  },
+  {
+   "concept": "Verify callers through an independent number",
+   "ids": [
+    "p-023-05"
+   ]
+  }
+ ],
+ "24": [
+  {
+   "concept": "Watering hole attack: compromise a site the target visits",
+   "ids": [
+    "p-024-01"
+   ]
+  },
+  {
+   "concept": "Watering hole stages: research, third-party weakness, poison, wait",
+   "ids": [
+    "p-024-02"
+   ]
+  },
+  {
+   "concept": "Selective infection by IP address (2017 financial sites)",
+   "ids": [
+    "p-024-03"
+   ]
+  },
+  {
+   "concept": "Defense in depth against watering hole attacks",
+   "ids": [
+    "p-024-04"
+   ]
+  },
+  {
+   "concept": "Firewall and IPS as complementary layers",
+   "ids": [
+    "p-024-05"
+   ]
+  }
+ ],
+ "25": [
+  {
+   "concept": "Misinformation compared with disinformation",
+   "ids": [
+    "p-025-01"
+   ]
+  },
+  {
+   "concept": "Misinformation process on social media",
+   "ids": [
+    "p-025-02"
+   ]
+  },
+  {
+   "concept": "Influence campaigns, nation-states, and advertising",
+   "ids": [
+    "p-025-03"
+   ]
+  },
+  {
+   "concept": "Brand impersonation through search results and malware downloads",
+   "ids": [
+    "p-025-04"
+   ]
+  }
+ ],
+ "26": [
+  {
+   "concept": "Malware runs in memory as its own process or inside another",
+   "ids": [
+    "p-026-01"
+   ]
+  },
+  {
+   "concept": "Memory injection avoids detection",
+   "ids": [
+    "p-026-01"
+   ]
+  },
+  {
+   "concept": "Injected code inherits the host process's rights",
+   "ids": [
+    "p-026-02"
+   ]
+  },
+  {
+   "concept": "DLL injection: a process loads a malicious library from disk",
+   "ids": [
+    "p-026-03"
+   ]
+  }
+ ],
+ "27": [
+  {
+   "concept": "Buffer overflow writes past a variable into adjacent memory",
+   "ids": [
+    "p-027-01"
+   ]
+  },
+  {
+   "concept": "A buffer overflow can raise privileges",
+   "ids": [
+    "p-027-01"
+   ]
+  },
+  {
+   "concept": "Bounds checking prevents buffer overflows",
+   "ids": [
+    "p-027-02"
+   ]
+  },
+  {
+   "concept": "A useful overflow is repeatable; many only crash the program",
+   "ids": [
+    "p-027-03"
+   ]
+  }
+ ],
+ "28": [
+  {
+   "concept": "Race condition: simultaneous events not accounted for",
+   "ids": [
+    "p-028-01"
+   ]
+  },
+  {
+   "concept": "TOCTOU: a value changes between check and use",
+   "ids": [
+    "p-028-01"
+   ]
+  },
+  {
+   "concept": "Race condition with two users and one account balance",
+   "ids": [
+    "p-028-02"
+   ]
+  },
+  {
+   "concept": "Developers must account for simultaneous events (locking)",
+   "ids": [
+    "p-028-03"
+   ]
+  },
+  {
+   "concept": "Race condition impacts: root access (Tesla) and reboot loop (Mars rover)",
+   "ids": [
+    "p-028-04"
+   ]
+  }
+ ],
+ "29": [
+  {
+   "concept": "Random update pop-ups are suspicious; use a trusted source",
+   "ids": [
+    "p-029-01"
+   ]
+  },
+  {
+   "concept": "Digital signatures on updates are validated by the operating system",
+   "ids": [
+    "p-029-02"
+   ]
+  },
+  {
+   "concept": "Back up before installing an update",
+   "ids": [
+    "p-029-02"
+   ]
+  },
+  {
+   "concept": "SolarWinds: malicious code signed and sent as a normal update",
+   "ids": [
+    "p-029-03"
+   ]
+  },
+  {
+   "concept": "In-app updaters are highly trusted but not a guarantee",
+   "ids": [
+    "p-029-03"
+   ]
+  },
+  {
+   "concept": "Malicious updates give access to other systems; limit reach",
+   "ids": [
+    "p-029-04"
+   ]
+  }
+ ],
+ "30": [
+  {
+   "concept": "Test patches before deployment in large environments",
+   "ids": [
+    "p-030-01"
+   ]
+  },
+  {
+   "concept": "Vendor advisories (Microsoft Security Response Center)",
+   "ids": [
+    "p-030-01"
+   ]
+  },
+  {
+   "concept": "Patch Tuesday is the second Tuesday of the month",
+   "ids": [
+    "p-030-02"
+   ]
+  },
+  {
+   "concept": "Patch quickly: attackers reverse engineer disclosed flaws",
+   "ids": [
+    "p-030-03"
+   ]
+  },
+  {
+   "concept": "Operating systems are complex and contain unknown flaws",
+   "ids": [
+    "p-030-04"
+   ]
+  },
+  {
+   "concept": "Vulnerability categories: RCE, elevation of privilege, feature bypass",
+   "ids": [
+    "p-030-05"
+   ]
+  },
+  {
+   "concept": "Some patches require a restart",
+   "ids": [
+    "p-030-06"
+   ]
+  },
+  {
+   "concept": "Use a known good backup to return to the earlier state",
+   "ids": [
+    "p-030-07"
+   ]
+  }
+ ],
+ "31": [
+  {
+   "concept": "SQL injection adds attacker SQL to a query",
+   "ids": [
+    "p-031-01"
+   ]
+  },
+  {
+   "concept": "1=1 is a sign of SQL injection",
+   "ids": [
+    "p-031-01"
+   ]
+  },
+  {
+   "concept": "An always-true condition returns all data",
+   "ids": [
+    "p-031-02"
+   ]
+  },
+  {
+   "concept": "Developers must check input to prevent injection",
+   "ids": [
+    "p-031-03"
+   ]
+  },
+  {
+   "concept": "SQL injection can be done from the browser with no extra software",
+   "ids": [
+    "p-031-03"
+   ]
+  },
+  {
+   "concept": "Code injection types: SQL, HTML, XML",
+   "ids": [
+    "p-031-04"
+   ]
+  },
+  {
+   "concept": "SQL injection impact: view, change, delete, or disable data",
+   "ids": [
+    "p-031-05"
+   ]
+  }
+ ],
+ "32": [
+  {
+   "concept": "Reflected (non-persistent) XSS",
+   "ids": [
+    "p-032-01"
+   ]
+  },
+  {
+   "concept": "Stored (persistent) XSS, including self-spreading posts",
+   "ids": [
+    "p-032-01"
+   ]
+  },
+  {
+   "concept": "XSS abuses the trust a browser has in a website",
+   "ids": [
+    "p-032-02"
+   ]
+  },
+  {
+   "concept": "Most XSS uses JavaScript",
+   "ids": [
+    "p-032-02"
+   ]
+  },
+  {
+   "concept": "XSS steals session IDs and cookies",
+   "ids": [
+    "p-032-03"
+   ]
+  },
+  {
+   "concept": "Input checking by developers prevents XSS",
+   "ids": [
+    "p-032-04"
+   ]
+  },
+  {
+   "concept": "User defenses: update the browser, avoid untrusted links, limit JavaScript",
+   "ids": [
+    "p-032-05"
+   ]
+  },
+  {
+   "concept": "Session tokens need an expiration (Subaru 2017)",
+   "ids": [
+    "p-032-06"
+   ]
+  }
+ ]
+}

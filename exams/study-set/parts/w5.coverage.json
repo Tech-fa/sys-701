@@ -1,0 +1,1204 @@
+{
+ "71": [
+  {
+   "concept": "High availability versus a spare component",
+   "ids": [
+    "p-071-03"
+   ]
+  },
+  {
+   "concept": "Extra cost of high availability",
+   "ids": [
+    "p-071-03"
+   ]
+  },
+  {
+   "concept": "Server clustering: nodes act as one, same OS",
+   "ids": [
+    "p-071-01",
+    "p-071-02"
+   ]
+  },
+  {
+   "concept": "Shared storage in a cluster",
+   "ids": [
+    "p-071-02"
+   ]
+  },
+  {
+   "concept": "Load balancing: unaware servers, mixed OS, health removal",
+   "ids": [
+    "p-071-01"
+   ]
+  },
+  {
+   "concept": "Hot site",
+   "ids": [
+    "p-071-04"
+   ]
+  },
+  {
+   "concept": "Warm site",
+   "ids": [
+    "p-071-04"
+   ]
+  },
+  {
+   "concept": "Cold site",
+   "ids": [
+    "p-071-04"
+   ]
+  },
+  {
+   "concept": "Geographic dispersion and its logistics",
+   "ids": [
+    "p-071-05"
+   ]
+  },
+  {
+   "concept": "Platform diversity",
+   "ids": [
+    "p-071-06"
+   ]
+  },
+  {
+   "concept": "Multi-cloud systems",
+   "ids": [
+    "p-071-07"
+   ]
+  },
+  {
+   "concept": "Continuity of operations (COOP)",
+   "ids": [
+    "p-071-08"
+   ]
+  }
+ ],
+ "72": [
+  {
+   "concept": "Undersupply causes slowdowns and outages",
+   "ids": [
+    "p-072-01",
+    "p-072-02"
+   ]
+  },
+  {
+   "concept": "Oversupply wastes money",
+   "ids": [
+    "p-072-01",
+    "p-072-02"
+   ]
+  },
+  {
+   "concept": "People: hiring, reassigning staff",
+   "ids": [
+    "p-072-01"
+   ]
+  },
+  {
+   "concept": "Scaling web tier with load balancers",
+   "ids": [
+    "p-072-01"
+   ]
+  },
+  {
+   "concept": "Splitting databases across servers",
+   "ids": [
+    "p-072-01"
+   ]
+  },
+  {
+   "concept": "Cloud elasticity and right-sizing",
+   "ids": [
+    "p-072-01",
+    "p-072-02"
+   ]
+  },
+  {
+   "concept": "Physical deployment takes longer than cloud",
+   "ids": [
+    "p-072-02"
+   ]
+  }
+ ],
+ "73": [
+  {
+   "concept": "Regular tests with a scope that protects production",
+   "ids": [
+    "p-073-05"
+   ]
+  },
+  {
+   "concept": "Evaluate and update the plan after a test",
+   "ids": [
+    "p-073-05"
+   ]
+  },
+  {
+   "concept": "Tabletop exercise",
+   "ids": [
+    "p-073-01"
+   ]
+  },
+  {
+   "concept": "Cost of a full recovery exercise",
+   "ids": [
+    "p-073-01"
+   ]
+  },
+  {
+   "concept": "Failover test and redundant paths",
+   "ids": [
+    "p-073-02"
+   ]
+  },
+  {
+   "concept": "Phishing simulation: filter and users",
+   "ids": [
+    "p-073-03"
+   ]
+  },
+  {
+   "concept": "Parallel processing",
+   "ids": [
+    "p-073-04"
+   ]
+  }
+ ],
+ "74": [
+  {
+   "concept": "On-site backup: fast, no network link",
+   "ids": [
+    "p-074-08"
+   ]
+  },
+  {
+   "concept": "Off-site backup: survives site loss",
+   "ids": [
+    "p-074-08"
+   ]
+  },
+  {
+   "concept": "Backup frequency and backup sets",
+   "ids": [
+    "p-074-03",
+    "p-074-06"
+   ]
+  },
+  {
+   "concept": "Encrypting backups",
+   "ids": [
+    "p-074-01"
+   ]
+  },
+  {
+   "concept": "Protecting recovery keys",
+   "ids": [
+    "p-074-02"
+   ]
+  },
+  {
+   "concept": "Snapshots for VMs and rollback",
+   "ids": [
+    "p-074-03",
+    "p-074-04"
+   ]
+  },
+  {
+   "concept": "Snapshots store changes like incrementals",
+   "ids": [
+    "p-074-04"
+   ]
+  },
+  {
+   "concept": "Test restores, including the application",
+   "ids": [
+    "p-074-07"
+   ]
+  },
+  {
+   "concept": "Replication to a hot site",
+   "ids": [
+    "p-074-03",
+    "p-074-06"
+   ]
+  },
+  {
+   "concept": "Journaling",
+   "ids": [
+    "p-074-03",
+    "p-074-05"
+   ]
+  }
+ ],
+ "75": [
+  {
+   "concept": "UPS purpose and limited battery capacity",
+   "ids": [
+    "p-075-03",
+    "p-075-04"
+   ]
+  },
+  {
+   "concept": "Blackout, brownout and surge",
+   "ids": [
+    "p-075-05"
+   ]
+  },
+  {
+   "concept": "Offline/standby UPS",
+   "ids": [
+    "p-075-01",
+    "p-075-02"
+   ]
+  },
+  {
+   "concept": "Line-interactive UPS",
+   "ids": [
+    "p-075-01"
+   ]
+  },
+  {
+   "concept": "Online/double-conversion UPS",
+   "ids": [
+    "p-075-02"
+   ]
+  },
+  {
+   "concept": "Automatic graceful shutdown",
+   "ids": [
+    "p-075-04"
+   ]
+  },
+  {
+   "concept": "Surge suppression",
+   "ids": [
+    "p-075-03",
+    "p-075-05"
+   ]
+  },
+  {
+   "concept": "Generator for long-term power",
+   "ids": [
+    "p-075-03"
+   ]
+  },
+  {
+   "concept": "UPS covers the generator start gap",
+   "ids": [
+    "p-075-03"
+   ]
+  }
+ ],
+ "76": [
+  {
+   "concept": "Baseline covers OS, application, firewall and patch settings",
+   "ids": [
+    "p-076-01",
+    "p-076-04"
+   ]
+  },
+  {
+   "concept": "Vendor-provided baselines as a starting point",
+   "ids": [
+    "p-076-01",
+    "p-076-03"
+   ]
+  },
+  {
+   "concept": "Group Policy and MDM deployment",
+   "ids": [
+    "p-076-02"
+   ]
+  },
+  {
+   "concept": "Automated deployment at scale",
+   "ids": [
+    "p-076-02",
+    "p-076-03"
+   ]
+  },
+  {
+   "concept": "Conflicting vendor baselines",
+   "ids": [
+    "p-076-03"
+   ]
+  },
+  {
+   "concept": "Test before deployment",
+   "ids": [
+    "p-076-03",
+    "p-076-05"
+   ]
+  },
+  {
+   "concept": "Audit for drift and correct it",
+   "ids": [
+    "p-076-03",
+    "p-076-05"
+   ]
+  },
+  {
+   "concept": "When to update a baseline",
+   "ids": [
+    "p-076-04"
+   ]
+  }
+ ],
+ "77": [
+  {
+   "concept": "Hardening guides and secure settings replacing defaults",
+   "ids": [
+    "p-077-01",
+    "p-077-02"
+   ]
+  },
+  {
+   "concept": "Mobile: updates, MDM, separate company data",
+   "ids": [
+    "p-077-01"
+   ]
+  },
+  {
+   "concept": "Server/workstation patching",
+   "ids": [
+    "p-077-02"
+   ]
+  },
+  {
+   "concept": "Remove unused software and services",
+   "ids": [
+    "p-077-02"
+   ]
+  },
+  {
+   "concept": "Password length and complexity",
+   "ids": [
+    "p-077-02"
+   ]
+  },
+  {
+   "concept": "Disable unused accounts",
+   "ids": [
+    "p-077-02"
+   ]
+  },
+  {
+   "concept": "Restrict which hosts can reach a server",
+   "ids": [
+    "p-077-02"
+   ]
+  },
+  {
+   "concept": "EDR/anti-malware on servers",
+   "ids": [
+    "p-077-02",
+    "p-077-07",
+    "p-077-06"
+   ]
+  },
+  {
+   "concept": "Network devices: default credentials, central authentication",
+   "ids": [
+    "p-077-01"
+   ]
+  },
+  {
+   "concept": "Appliance patches from the manufacturer only",
+   "ids": [
+    "p-077-03"
+   ]
+  },
+  {
+   "concept": "Cloud management workstation",
+   "ids": [
+    "p-077-04"
+   ]
+  },
+  {
+   "concept": "Least privilege in the cloud",
+   "ids": [
+    "p-077-05"
+   ]
+  },
+  {
+   "concept": "Back up cloud systems to a separate provider",
+   "ids": [
+    "p-077-07"
+   ]
+  },
+  {
+   "concept": "ICS/SCADA isolation",
+   "ids": [
+    "p-077-01"
+   ]
+  },
+  {
+   "concept": "Embedded systems",
+   "ids": [
+    "p-077-06",
+    "p-077-03"
+   ]
+  },
+  {
+   "concept": "RTOS",
+   "ids": [
+    "p-077-01",
+    "p-077-04"
+   ]
+  },
+  {
+   "concept": "IoT patching and segmentation",
+   "ids": [
+    "p-077-01"
+   ]
+  }
+ ],
+ "78": [
+  {
+   "concept": "Site survey and working around other access points",
+   "ids": [
+    "p-078-03"
+   ]
+  },
+  {
+   "concept": "Repeat surveys regularly",
+   "ids": [
+    "p-078-03"
+   ]
+  },
+  {
+   "concept": "Heat maps",
+   "ids": [
+    "p-078-02"
+   ]
+  },
+  {
+   "concept": "Wireless survey tools (SSID, BSSID, channel)",
+   "ids": [
+    "p-078-02",
+    "p-078-03"
+   ]
+  },
+  {
+   "concept": "Spectrum analyzer",
+   "ids": [
+    "p-078-01"
+   ]
+  },
+  {
+   "concept": "MDM feature and location policy",
+   "ids": [
+    "p-078-06"
+   ]
+  },
+  {
+   "concept": "Screen lock policy",
+   "ids": [
+    "p-078-05"
+   ]
+  },
+  {
+   "concept": "BYOD",
+   "ids": [
+    "p-078-04",
+    "p-078-05"
+   ]
+  },
+  {
+   "concept": "COPE",
+   "ids": [
+    "p-078-04"
+   ]
+  },
+  {
+   "concept": "CYOD",
+   "ids": [
+    "p-078-04"
+   ]
+  },
+  {
+   "concept": "Corporate-owned devices",
+   "ids": [
+    "p-078-04"
+   ]
+  },
+  {
+   "concept": "Partitioning and selective wipe",
+   "ids": [
+    "p-078-05"
+   ]
+  },
+  {
+   "concept": "Old phone disposal in a BYOD program",
+   "ids": [
+    "p-078-04"
+   ]
+  },
+  {
+   "concept": "Cellular: location tracking, traffic monitoring",
+   "ids": [
+    "p-078-08"
+   ]
+  },
+  {
+   "concept": "Wi-Fi: open networks, VPN, on-path",
+   "ids": [
+    "p-078-07"
+   ]
+  },
+  {
+   "concept": "Wi-Fi denial of service",
+   "ids": [
+    "p-078-10"
+   ]
+  },
+  {
+   "concept": "Bluetooth pairing",
+   "ids": [
+    "p-078-09"
+   ]
+  }
+ ],
+ "79": [
+  {
+   "concept": "Open system: no authentication or encryption",
+   "ids": [
+    "p-079-04"
+   ]
+  },
+  {
+   "concept": "WPA2 PSK handshake capture and offline brute force",
+   "ids": [
+    "p-079-01"
+   ]
+  },
+  {
+   "concept": "GCMP: confidentiality and integrity (MIC)",
+   "ids": [
+    "p-079-03"
+   ]
+  },
+  {
+   "concept": "SAE/Dragonfly and unique session keys",
+   "ids": [
+    "p-079-02"
+   ]
+  },
+  {
+   "concept": "WPA3-Personal versus WPA3-Enterprise",
+   "ids": [
+    "p-079-04"
+   ]
+  },
+  {
+   "concept": "Identification, authentication, authorization, accounting",
+   "ids": [
+    "p-079-06"
+   ]
+  },
+  {
+   "concept": "RADIUS",
+   "ids": [
+    "p-079-08"
+   ]
+  },
+  {
+   "concept": "LDAP and TACACS+ as alternatives",
+   "ids": [
+    "p-079-08"
+   ]
+  },
+  {
+   "concept": "802.1X/NAC for wired and wireless",
+   "ids": [
+    "p-079-07"
+   ]
+  },
+  {
+   "concept": "EAP framework",
+   "ids": [
+    "p-079-02",
+    "p-065-01",
+    "p-079-08"
+   ]
+  },
+  {
+   "concept": "Supplicant, authenticator, authentication server",
+   "ids": [
+    "p-065-01",
+    "p-079-09"
+   ]
+  },
+  {
+   "concept": "Central account disabling",
+   "ids": [
+    "p-079-04"
+   ]
+  }
+ ],
+ "80": [
+  {
+   "concept": "Input validation",
+   "ids": [
+    "p-080-01"
+   ]
+  },
+  {
+   "concept": "Fuzzing as a test of input handling",
+   "ids": [
+    "p-080-01"
+   ]
+  },
+  {
+   "concept": "Cookies: purpose, not executable",
+   "ids": [
+    "p-080-02",
+    "p-080-03"
+   ]
+  },
+  {
+   "concept": "Secure cookie attribute",
+   "ids": [
+    "p-080-02"
+   ]
+  },
+  {
+   "concept": "No sensitive data in cookies",
+   "ids": [
+    "p-080-03"
+   ]
+  },
+  {
+   "concept": "Static code analysis and its output",
+   "ids": [
+    "p-080-04",
+    "p-080-06"
+   ]
+  },
+  {
+   "concept": "SAST false positives need review",
+   "ids": [
+    "p-080-04"
+   ]
+  },
+  {
+   "concept": "Code signing: integrity and origin",
+   "ids": [
+    "p-080-05"
+   ]
+  },
+  {
+   "concept": "Certificate authority role in signing",
+   "ids": [
+    "p-080-05"
+   ]
+  },
+  {
+   "concept": "Sandboxing",
+   "ids": [
+    "p-080-06",
+    "p-080-05"
+   ]
+  },
+  {
+   "concept": "Application security monitoring",
+   "ids": [
+    "p-080-07"
+   ]
+  }
+ ],
+ "81": [
+  {
+   "concept": "Acquisition/procurement process",
+   "ids": [
+    "p-081-01"
+   ]
+  },
+  {
+   "concept": "Asset tracking system through the life cycle",
+   "ids": [
+    "p-081-01",
+    "p-081-05"
+   ]
+  },
+  {
+   "concept": "Ownership assignment",
+   "ids": [
+    "p-081-04"
+   ]
+  },
+  {
+   "concept": "Classification, CapEx and OpEx",
+   "ids": [
+    "p-081-03"
+   ]
+  },
+  {
+   "concept": "Enumeration of components",
+   "ids": [
+    "p-081-05"
+   ]
+  },
+  {
+   "concept": "Asset tags",
+   "ids": [
+    "p-081-05",
+    "p-081-01"
+   ]
+  },
+  {
+   "concept": "Sanitization for reuse",
+   "ids": [
+    "p-081-02"
+   ]
+  },
+  {
+   "concept": "Selective secure deletion",
+   "ids": [
+    "p-081-02"
+   ]
+  },
+  {
+   "concept": "Physical destruction",
+   "ids": [
+    "p-081-02"
+   ]
+  },
+  {
+   "concept": "Degaussing",
+   "ids": [
+    "p-081-02"
+   ]
+  },
+  {
+   "concept": "Certificate of destruction",
+   "ids": [
+    "p-081-07",
+    "p-081-02",
+    "p-081-01"
+   ]
+  },
+  {
+   "concept": "Data retention requirements",
+   "ids": [
+    "p-081-06"
+   ]
+  }
+ ],
+ "82": [
+  {
+   "concept": "Scan versus penetration test",
+   "ids": [
+    "p-082-01"
+   ]
+  },
+  {
+   "concept": "Port scan shows open ports, not flaws",
+   "ids": [
+    "p-082-02"
+   ]
+  },
+  {
+   "concept": "External and internal scans",
+   "ids": [
+    "p-082-03"
+   ]
+  },
+  {
+   "concept": "False positives and verification",
+   "ids": [
+    "p-082-07",
+    "p-082-04"
+   ]
+  },
+  {
+   "concept": "Severity levels in a report",
+   "ids": [
+    "p-082-07"
+   ]
+  },
+  {
+   "concept": "Unsupported operating systems",
+   "ids": [
+    "p-082-07"
+   ]
+  },
+  {
+   "concept": "Fix through change control",
+   "ids": [
+    "p-082-07"
+   ]
+  },
+  {
+   "concept": "Static analysis and its limits",
+   "ids": [
+    "p-082-04"
+   ]
+  },
+  {
+   "concept": "Dynamic analysis/fuzzing",
+   "ids": [
+    "p-082-05"
+   ]
+  },
+  {
+   "concept": "Package monitoring",
+   "ids": [
+    "p-082-06"
+   ]
+  }
+ ],
+ "83": [
+  {
+   "concept": "Threat intelligence guides tools and training",
+   "ids": [
+    "p-083-05"
+   ]
+  },
+  {
+   "concept": "Threat actors and their methods",
+   "ids": [
+    "p-083-05",
+    "p-083-01"
+   ]
+  },
+  {
+   "concept": "OSINT sources",
+   "ids": [
+    "p-083-01"
+   ]
+  },
+  {
+   "concept": "Proprietary/third-party intelligence",
+   "ids": [
+    "p-083-02"
+   ]
+  },
+  {
+   "concept": "Information-sharing organizations, CTA",
+   "ids": [
+    "p-083-03"
+   ]
+  },
+  {
+   "concept": "Validation and scoring of submissions",
+   "ids": [
+    "p-083-03"
+   ]
+  },
+  {
+   "concept": "Dark web",
+   "ids": [
+    "p-083-04"
+   ]
+  }
+ ],
+ "84": [
+  {
+   "concept": "Penetration test uses real exploits",
+   "ids": [
+    "p-084-01",
+    "p-084-06"
+   ]
+  },
+  {
+   "concept": "Rules of engagement: scope, hours, contacts, data",
+   "ids": [
+    "p-084-01",
+    "p-084-06"
+   ]
+  },
+  {
+   "concept": "Exploits can crash systems",
+   "ids": [
+    "p-084-01"
+   ]
+  },
+  {
+   "concept": "Exploit types: password attacks, injection",
+   "ids": [
+    "p-084-01"
+   ]
+  },
+  {
+   "concept": "Initial exploitation and privilege escalation",
+   "ids": [
+    "p-084-02"
+   ]
+  },
+  {
+   "concept": "Lateral movement",
+   "ids": [
+    "p-084-02",
+    "p-084-01"
+   ]
+  },
+  {
+   "concept": "Persistence",
+   "ids": [
+    "p-084-02"
+   ]
+  },
+  {
+   "concept": "Pivot",
+   "ids": [
+    "p-084-03"
+   ]
+  },
+  {
+   "concept": "Responsible disclosure",
+   "ids": [
+    "p-084-04"
+   ]
+  },
+  {
+   "concept": "Bug bounty",
+   "ids": [
+    "p-084-05"
+   ]
+  },
+  {
+   "concept": "NIST SP 800-115",
+   "ids": [
+    "p-084-07"
+   ]
+  }
+ ],
+ "85": [
+  {
+   "concept": "False positive",
+   "ids": [
+    "p-085-01"
+   ]
+  },
+  {
+   "concept": "False negative",
+   "ids": [
+    "p-085-01",
+    "p-085-02"
+   ]
+  },
+  {
+   "concept": "Low severity is not a false positive",
+   "ids": [
+    "p-085-01"
+   ]
+  },
+  {
+   "concept": "Update signatures before scanning",
+   "ids": [
+    "p-085-02"
+   ]
+  },
+  {
+   "concept": "CVE, NVD and CVSS",
+   "ids": [
+    "p-085-03"
+   ]
+  },
+  {
+   "concept": "CVSS scale and versions",
+   "ids": [
+    "p-085-04"
+   ]
+  },
+  {
+   "concept": "Vendor bulletins as further reading",
+   "ids": [
+    "p-085-03"
+   ]
+  },
+  {
+   "concept": "Application, web and network scans",
+   "ids": [
+    "p-085-09"
+   ]
+  },
+  {
+   "concept": "Exposure factor",
+   "ids": [
+    "p-085-05"
+   ]
+  },
+  {
+   "concept": "Environmental variables and prioritization",
+   "ids": [
+    "p-085-06"
+   ]
+  },
+  {
+   "concept": "Industry and organizational impact",
+   "ids": [
+    "p-085-08"
+   ]
+  },
+  {
+   "concept": "Risk tolerance and patch testing",
+   "ids": [
+    "p-085-07"
+   ]
+  }
+ ],
+ "86": [
+  {
+   "concept": "Patching, scheduled and unscheduled",
+   "ids": [
+    "p-086-07"
+   ]
+  },
+  {
+   "concept": "Zero-day with active exploitation",
+   "ids": [
+    "p-086-07"
+   ]
+  },
+  {
+   "concept": "Cybersecurity insurance and exclusions",
+   "ids": [
+    "p-086-02"
+   ]
+  },
+  {
+   "concept": "Segmentation limits the scope of an attack",
+   "ids": [
+    "p-086-03"
+   ]
+  },
+  {
+   "concept": "NGFW monitors flows between segments",
+   "ids": [
+    "p-086-03"
+   ]
+  },
+  {
+   "concept": "Air gap versus VLAN",
+   "ids": [
+    "p-086-04"
+   ]
+  },
+  {
+   "concept": "Compensating controls: host firewall, disabling service, revoking access",
+   "ids": [
+    "p-086-05",
+    "p-086-01"
+   ]
+  },
+  {
+   "concept": "Exceptions and exemptions",
+   "ids": [
+    "p-086-06",
+    "p-086-01"
+   ]
+  },
+  {
+   "concept": "Rescan to validate",
+   "ids": [
+    "p-086-01"
+   ]
+  },
+  {
+   "concept": "Audit and manual verification",
+   "ids": [
+    "p-086-08"
+   ]
+  },
+  {
+   "concept": "Remediation reporting",
+   "ids": [
+    "p-086-08"
+   ]
+  }
+ ],
+ "87": [
+  {
+   "concept": "Monitoring logins, services, applications, traffic",
+   "ids": [
+    "p-087-01"
+   ]
+  },
+  {
+   "concept": "Monitoring backups and software versions",
+   "ids": [
+    "p-087-01"
+   ]
+  },
+  {
+   "concept": "Data exfiltration signs",
+   "ids": [
+    "p-087-01",
+    "p-087-06",
+    "p-087-08"
+   ]
+  },
+  {
+   "concept": "Dashboards",
+   "ids": [
+    "p-087-04",
+    "p-087-08",
+    "p-087-02"
+   ]
+  },
+  {
+   "concept": "SIEM log aggregation",
+   "ids": [
+    "p-087-02"
+   ]
+  },
+  {
+   "concept": "SIEM correlation",
+   "ids": [
+    "p-087-02"
+   ]
+  },
+  {
+   "concept": "Continuous scanning of moving devices",
+   "ids": [
+    "p-087-07"
+   ]
+  },
+  {
+   "concept": "Non-compliant devices",
+   "ids": [
+    "p-087-01",
+    "p-087-07"
+   ]
+  },
+  {
+   "concept": "Ad hoc and what-if reports",
+   "ids": [
+    "p-087-04"
+   ]
+  },
+  {
+   "concept": "Archiving and dwell time",
+   "ids": [
+    "p-087-03"
+   ]
+  },
+  {
+   "concept": "Real-time alerts and delivery",
+   "ids": [
+    "p-087-08"
+   ]
+  },
+  {
+   "concept": "Password spraying alert",
+   "ids": [
+    "p-087-01"
+   ]
+  },
+  {
+   "concept": "Quarantine",
+   "ids": [
+    "p-087-05"
+   ]
+  },
+  {
+   "concept": "Alert tuning, false positives and negatives",
+   "ids": [
+    "p-087-06"
+   ]
+  }
+ ]
+}

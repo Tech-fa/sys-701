@@ -1,0 +1,4448 @@
+[
+ {
+  "id": "p-002-01",
+  "type": "pbq",
+  "lesson": 2,
+  "at": "02:41",
+  "objective": "1.1",
+  "topic": "Control categories and types",
+  "stem": "An auditor is filling in a control register for a logistics company. For each control, select the category (what carries the control out) and the type (what the control is meant to achieve in the situation described). The register uses Technical only for controls that run on IT systems.",
+  "takeaway": "Ask two separate questions: what carries it out (category) and what is it for (type).",
+  "terms": [
+   {
+    "term": "Separation of duties",
+    "def": "Splitting a sensitive task between people so nobody can complete it alone."
+   },
+   {
+    "term": "Ransomware",
+    "def": "Malware that encrypts files and demands payment to unlock them."
+   }
+  ],
+  "kind": "fields",
+  "columns": [
+   "Category",
+   "Type"
+  ],
+  "rows": [
+   {
+    "label": "Firewall rule that drops file-sharing traffic arriving from the internet",
+    "cells": [
+     {
+      "options": [
+       "Technical",
+       "Managerial",
+       "Operational",
+       "Physical"
+      ],
+      "answer": "Technical",
+      "why": "A system, not a person or a document, enforces the rule."
+     },
+     {
+      "options": [
+       "Preventive",
+       "Deterrent",
+       "Detective",
+       "Corrective",
+       "Compensating",
+       "Directive"
+      ],
+      "answer": "Preventive",
+      "why": "The traffic is stopped before it reaches the target."
+     }
+    ]
+   },
+   {
+    "label": "Written HR policy: anyone caught taking customer data faces demotion or dismissal",
+    "cells": [
+     {
+      "options": [
+       "Technical",
+       "Managerial",
+       "Operational",
+       "Physical"
+      ],
+      "answer": "Managerial",
+      "why": "It is a policy set by management."
+     },
+     {
+      "options": [
+       "Preventive",
+       "Deterrent",
+       "Detective",
+       "Corrective",
+       "Compensating",
+       "Directive"
+      ],
+      "answer": "Deterrent",
+      "why": "The threat of a penalty makes someone think twice, but it does not physically or technically stop them."
+     }
+    ]
+   },
+   {
+    "label": "Guard walks the yard at night looking for cut fences and forced doors",
+    "cells": [
+     {
+      "options": [
+       "Technical",
+       "Managerial",
+       "Operational",
+       "Physical"
+      ],
+      "answer": "Operational",
+      "why": "A person carries out the control."
+     },
+     {
+      "options": [
+       "Preventive",
+       "Deterrent",
+       "Detective",
+       "Corrective",
+       "Compensating",
+       "Directive"
+      ],
+      "answer": "Detective",
+      "why": "The patrol looks for signs that a break-in has happened or is happening."
+     }
+    ]
+   },
+   {
+    "label": "Sensor mounted in a closed warehouse sounds an alarm when something moves",
+    "cells": [
+     {
+      "options": [
+       "Technical",
+       "Managerial",
+       "Operational",
+       "Physical"
+      ],
+      "answer": "Physical",
+      "why": "It is a device guarding a physical space."
+     },
+     {
+      "options": [
+       "Preventive",
+       "Deterrent",
+       "Detective",
+       "Corrective",
+       "Compensating",
+       "Directive"
+      ],
+      "answer": "Detective",
+      "why": "It reports movement; it does not block the intruder."
+     }
+    ]
+   },
+   {
+    "label": "Backup software automatically restores a server's files after ransomware encrypts them",
+    "cells": [
+     {
+      "options": [
+       "Technical",
+       "Managerial",
+       "Operational",
+       "Physical"
+      ],
+      "answer": "Technical",
+      "why": "An IT system, the backup software, carries out the restore."
+     },
+     {
+      "options": [
+       "Preventive",
+       "Deterrent",
+       "Detective",
+       "Corrective",
+       "Compensating",
+       "Directive"
+      ],
+      "answer": "Corrective",
+      "why": "It happens after the event and reverses the damage."
+     }
+    ]
+   },
+   {
+    "label": "Diesel generator runs the site while the utility company repairs the power line",
+    "cells": [
+     {
+      "options": [
+       "Technical",
+       "Managerial",
+       "Operational",
+       "Physical"
+      ],
+      "answer": "Physical",
+      "why": "The generator is a physical piece of equipment."
+     },
+     {
+      "options": [
+       "Preventive",
+       "Deterrent",
+       "Detective",
+       "Corrective",
+       "Compensating",
+       "Directive"
+      ],
+      "answer": "Compensating",
+      "why": "It is a temporary substitute for the normal power source, which the company cannot repair itself."
+     }
+    ]
+   },
+   {
+    "label": "Trainer holds a yearly class telling staff how confidential files must be stored",
+    "cells": [
+     {
+      "options": [
+       "Technical",
+       "Managerial",
+       "Operational",
+       "Physical"
+      ],
+      "answer": "Operational",
+      "why": "People deliver this control to other people."
+     },
+     {
+      "options": [
+       "Preventive",
+       "Deterrent",
+       "Detective",
+       "Corrective",
+       "Compensating",
+       "Directive"
+      ],
+      "answer": "Directive",
+      "why": "It tells staff what to do and relies on them to do it."
+     }
+    ]
+   },
+   {
+    "label": "Management rule splits payment entry and approval between two clerks because the old accounting software cannot limit permissions",
+    "cells": [
+     {
+      "options": [
+       "Technical",
+       "Managerial",
+       "Operational",
+       "Physical"
+      ],
+      "answer": "Managerial",
+      "why": "Separation of duties is set here as a management rule."
+     },
+     {
+      "options": [
+       "Preventive",
+       "Deterrent",
+       "Detective",
+       "Corrective",
+       "Compensating",
+       "Directive"
+      ],
+      "answer": "Compensating",
+      "why": "It stands in for the permission control that the software is missing."
+     }
+    ]
+   }
+  ],
+  "notes": {
+   "Technical": "Controls enforced by systems: firewalls, anti-malware, operating system settings, backups.",
+   "Managerial": "Controls expressed as policy, procedure and oversight: security policies, onboarding rules, standard operating procedures.",
+   "Operational": "Controls carried out by people: guards, awareness training, patrols.",
+   "Physical": "Controls that protect a building, room or device in the real world: fences, locks, sensors, extinguishers.",
+   "Preventive": "Blocks access or action before the event happens, such as a door lock or a firewall rule.",
+   "Deterrent": "Discourages an attacker without necessarily stopping them, such as warning signs or the threat of dismissal.",
+   "Detective": "Identifies and records an event, such as log review or motion detection. It may not stop anything.",
+   "Corrective": "Acts after an event is detected, to reverse or limit the damage, such as restoring from backup.",
+   "Compensating": "An alternative used when the preferred control is missing or not yet possible, often temporarily.",
+   "Directive": "Tells people to act securely, such as a policy or training. It is weak because it depends on people complying."
+  }
+ },
+ {
+  "id": "p-002-02",
+  "type": "mc",
+  "lesson": 2,
+  "at": "08:10",
+  "objective": "1.1",
+  "topic": "Compensating controls",
+  "stem": "A clinic's scheduling application has a serious flaw, and the developer says a patch will take six weeks. Until then, the clinic blocks the vulnerable function with a firewall rule. The auditor wants the control type that describes the rule's role as a stand-in for the missing patch. Which type should be recorded?",
+  "takeaway": "When a control fills in for a better one that is not possible yet, its type is compensating, even if it also prevents something.",
+  "terms": [
+   {
+    "term": "Patch",
+    "def": "A software update that fixes a bug or vulnerability."
+   },
+   {
+    "term": "Firewall rule",
+    "def": "An instruction telling a firewall which traffic to allow or block."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Compensating",
+    "correct": true,
+    "why": "A compensating control is another way of managing a risk when the preferred fix is not available. The preferred fix is the patch, and the firewall rule covers for it temporarily."
+   },
+   {
+    "text": "Corrective",
+    "correct": false,
+    "why": "A corrective control reverses or limits damage after an event is detected, such as restoring from backup. No incident has occurred here, and the flaw itself is still present."
+   },
+   {
+    "text": "Preventive",
+    "correct": false,
+    "why": "A preventive control stops an event before it happens. The rule does block traffic, but the auditor asked about its role as a substitute for the patch, which is a different type. Preventive would fit an ordinary firewall rule that is itself the intended control."
+   },
+   {
+    "text": "Directive",
+    "correct": false,
+    "why": "A directive control instructs people to behave securely, such as a file storage policy. This rule is enforced by a device and does not depend on anyone following instructions."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-002-03",
+  "type": "mc",
+  "lesson": 2,
+  "at": "04:35",
+  "objective": "1.1",
+  "topic": "Deterrent controls",
+  "stem": "A freight depot hangs signs on its outer wall reading \"Trespassers will be prosecuted\". There are no cameras, locks or guards on that side, and the manager's goal is to make intruders reconsider. Which control type do the signs represent?",
+  "takeaway": "Threat of consequences is deterrent; an instruction is directive; a barrier is preventive; an alarm or log is detective.",
+  "terms": [
+   {
+    "term": "Control type",
+    "def": "The purpose a control serves: preventive, deterrent, detective, corrective, compensating or directive."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Deterrent",
+    "correct": true,
+    "why": "A deterrent discourages an attack by raising the expected consequences. The sign threatens prosecution and cannot stop or record anyone, which matches the manager's goal."
+   },
+   {
+    "text": "Directive",
+    "correct": false,
+    "why": "A directive control tells people how to act, for example \"Authorized personnel only\" or \"Visitors must sign in\". This sign works through the threat of punishment instead of giving an instruction to follow."
+   },
+   {
+    "text": "Preventive",
+    "correct": false,
+    "why": "A preventive control actually blocks access, as a locked gate or fence does. A determined intruder can walk straight past a sign, so nothing is prevented."
+   },
+   {
+    "text": "Detective",
+    "correct": false,
+    "why": "A detective control notices and reports an event, as motion sensors or patrols do. A sign has no way to know that someone has entered."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-002-04",
+  "type": "mc",
+  "lesson": 2,
+  "at": "09:29",
+  "objective": "1.1",
+  "topic": "Directive controls",
+  "stem": "A review finds that an insurance firm has preventive, deterrent and detective controls for sensitive files, but no directive control. Which addition closes that gap?",
+  "takeaway": "Directive controls depend on people following an instruction; nothing enforces them.",
+  "terms": [
+   {
+    "term": "Encrypted folder",
+    "def": "A storage location whose contents are unreadable without the right key."
+   },
+   {
+    "term": "Logon banner",
+    "def": "A message shown before or during login, often a legal warning."
+   }
+  ],
+  "choices": [
+   {
+    "text": "A policy telling staff to save client files in the encrypted folder",
+    "correct": true,
+    "why": "A directive control instructs people to take the more secure action. Staff must judge which files are sensitive and then comply, which is why this type is considered weak."
+   },
+   {
+    "text": "A logon banner warning that misuse of client files will be prosecuted",
+    "correct": false,
+    "why": "A warning banner is a deterrent because it discourages misuse through consequences. It would be the right addition if the review had found no deterrent control."
+   },
+   {
+    "text": "A permission change that blocks interns from opening the client files",
+    "correct": false,
+    "why": "Restricting permissions is a preventive control because the system refuses the access. It enforces a limit without relying on a person's decision."
+   },
+   {
+    "text": "An alert sent to the security team when many client files are copied",
+    "correct": false,
+    "why": "Alerting on unusual activity is a detective control. It reports that something happened and does not tell staff how to handle files beforehand."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-002-05",
+  "type": "mc",
+  "lesson": 2,
+  "at": "01:50",
+  "objective": "1.1",
+  "topic": "Operational controls",
+  "stem": "An assessor reports that a school district has solid policies, locked rooms and well-configured systems, but nothing in its operational control category. Which proposal would BEST address the finding?",
+  "takeaway": "Operational means performed by people; managerial means written as policy or oversight.",
+  "terms": [
+   {
+    "term": "Acceptable use policy",
+    "def": "A document defining what users may and may not do with company systems."
+   },
+   {
+    "term": "Control category",
+    "def": "How a control is carried out: technical, managerial, operational or physical."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Monthly security talks given to teachers by help desk staff",
+    "correct": true,
+    "why": "Operational controls are carried out by people instead of by technology. Awareness sessions led by staff are a standard example, along with guards and patrols."
+   },
+   {
+    "text": "A revised acceptable use policy signed by the superintendent",
+    "correct": false,
+    "why": "A policy document is a managerial control, which the district already has. It would be the answer if governance documents were missing."
+   },
+   {
+    "text": "Automatic screen locking enforced on every school computer",
+    "correct": false,
+    "why": "A setting enforced by the operating system is a technical control. The finding says that systems are already well configured."
+   },
+   {
+    "text": "Steel cable locks fitted to the laptops in shared classrooms",
+    "correct": false,
+    "why": "Cable locks restrict physical removal of a device, so they are physical controls. The district already has controls in that category."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-002-06",
+  "type": "mc",
+  "lesson": 2,
+  "at": "06:11",
+  "objective": "1.1",
+  "topic": "Corrective controls",
+  "stem": "A data center manager is listing controls that act after an event has been detected and reduce or reverse its effect. Which of the following are corrective controls? (Choose TWO.)",
+  "takeaway": "Corrective controls come after detection and undo or contain the damage; compensating controls stand in for a preferred control that is missing.",
+  "terms": [
+   {
+    "term": "Known-good backup",
+    "def": "A copy of a system made before the problem and verified to be clean."
+   },
+   {
+    "term": "Badge reader",
+    "def": "A device that unlocks a door or gate when it recognizes an authorized card."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Rebuilding an infected server from a known-good backup",
+    "correct": true,
+    "why": "Restoring from backup reverses the damage after malware is found. This is a technical corrective control."
+   },
+   {
+    "text": "Putting out a small rack fire with a gas extinguisher",
+    "correct": true,
+    "why": "An extinguisher is used once the fire has started and keeps it from spreading. This is a physical corrective control."
+   },
+   {
+    "text": "Alerting the on-call engineer to motion in a locked room",
+    "correct": false,
+    "why": "Motion alerts are detective: they reveal that something is happening. Any later action to remove the intruder would be the corrective part."
+   },
+   {
+    "text": "Blocking unsigned scripts through a system-wide setting",
+    "correct": false,
+    "why": "Blocking code before it runs is preventive. It reduces the chance of an incident instead of dealing with one that has occurred."
+   },
+   {
+    "text": "Posting a guard at a gate that has no badge reader yet",
+    "correct": false,
+    "why": "This is a compensating control: the guard stands in for a badge reader that is not available. No incident has occurred, so there is no damage to reduce or reverse."
+   }
+  ],
+  "pick": 2
+ },
+ {
+  "id": "p-003-01",
+  "type": "pbq",
+  "lesson": 3,
+  "at": "01:26",
+  "objective": "1.2",
+  "topic": "CIA triad: property and control",
+  "stem": "A regional hospital reviews last year's incidents. For each one, select the security property that was lost and the control that would have MOST directly prevented or exposed it.",
+  "takeaway": "First decide whether data was seen, changed or unreachable; then choose the control that addresses that exact cause.",
+  "terms": [
+   {
+    "term": "CIA triad",
+    "def": "Confidentiality, integrity and availability, the three basic goals of security. Also called the AIC triad."
+   },
+   {
+    "term": "Fault tolerance",
+    "def": "The ability to keep working when a component fails."
+   }
+  ],
+  "kind": "fields",
+  "columns": [
+   "Property lost",
+   "Best control"
+  ],
+  "rows": [
+   {
+    "label": "Backup tapes were lost by a courier, and whoever finds them can read the patient files",
+    "cells": [
+     {
+      "options": [
+       "Confidentiality",
+       "Integrity",
+       "Availability"
+      ],
+      "answer": "Confidentiality",
+      "why": "Private data can be read by outsiders."
+     },
+     {
+      "options": [
+       "Encryption",
+       "Access permissions",
+       "Multi-factor authentication",
+       "Hashing",
+       "Redundant components",
+       "Patching"
+      ],
+      "answer": "Encryption",
+      "why": "The tapes left the building, so only making the contents unreadable would have helped."
+     }
+    ]
+   },
+   {
+    "label": "A marketing assistant, using her own account, browsed payroll files on a shared drive",
+    "cells": [
+     {
+      "options": [
+       "Confidentiality",
+       "Integrity",
+       "Availability"
+      ],
+      "answer": "Confidentiality",
+      "why": "Someone saw data that was not meant for her."
+     },
+     {
+      "options": [
+       "Encryption",
+       "Access permissions",
+       "Multi-factor authentication",
+       "Hashing",
+       "Redundant components",
+       "Patching"
+      ],
+      "answer": "Access permissions",
+      "why": "She was properly logged in; the fault is what her account was allowed to open."
+     }
+    ]
+   },
+   {
+    "label": "A file from a lab partner was changed in transit, and nobody noticed for a week",
+    "cells": [
+     {
+      "options": [
+       "Confidentiality",
+       "Integrity",
+       "Availability"
+      ],
+      "answer": "Integrity",
+      "why": "The data received was not the data sent."
+     },
+     {
+      "options": [
+       "Encryption",
+       "Access permissions",
+       "Multi-factor authentication",
+       "Hashing",
+       "Redundant components",
+       "Patching"
+      ],
+      "answer": "Hashing",
+      "why": "Comparing the sender's and receiver's hashes would have exposed the change at once."
+     }
+    ]
+   },
+   {
+    "label": "The booking system stopped for a day when its only power supply burned out",
+    "cells": [
+     {
+      "options": [
+       "Confidentiality",
+       "Integrity",
+       "Availability"
+      ],
+      "answer": "Availability",
+      "why": "Users could not reach the system."
+     },
+     {
+      "options": [
+       "Encryption",
+       "Access permissions",
+       "Multi-factor authentication",
+       "Hashing",
+       "Redundant components",
+       "Patching"
+      ],
+      "answer": "Redundant components",
+      "why": "A second power supply would have kept the server running."
+     }
+    ]
+   },
+   {
+    "label": "An outsider logged in to a doctor's mailbox with a guessed password and read messages",
+    "cells": [
+     {
+      "options": [
+       "Confidentiality",
+       "Integrity",
+       "Availability"
+      ],
+      "answer": "Confidentiality",
+      "why": "Private messages were read by an outsider."
+     },
+     {
+      "options": [
+       "Encryption",
+       "Access permissions",
+       "Multi-factor authentication",
+       "Hashing",
+       "Redundant components",
+       "Patching"
+      ],
+      "answer": "Multi-factor authentication",
+      "why": "A password alone would not have been enough to log in."
+     }
+    ]
+   },
+   {
+    "label": "A web portal kept crashing because of a bug the vendor had fixed months earlier",
+    "cells": [
+     {
+      "options": [
+       "Confidentiality",
+       "Integrity",
+       "Availability"
+      ],
+      "answer": "Availability",
+      "why": "The portal was repeatedly unreachable."
+     },
+     {
+      "options": [
+       "Encryption",
+       "Access permissions",
+       "Multi-factor authentication",
+       "Hashing",
+       "Redundant components",
+       "Patching"
+      ],
+      "answer": "Patching",
+      "why": "Installing the vendor's fix would have removed the cause of the crashes."
+     }
+    ]
+   }
+  ],
+  "notes": {
+   "Confidentiality": "Only the right people can see the information.",
+   "Integrity": "Data stays exactly as intended, and changes can be detected.",
+   "Availability": "Systems and data can be used when they are needed.",
+   "Encryption": "Makes data unreadable without the key. It protects data that is stolen, lost or intercepted.",
+   "Access permissions": "Limit which data each authenticated user can open. They apply when a legitimate user can see too much.",
+   "Multi-factor authentication": "Requires proof of a different kind in addition to a password. It applies when stolen or guessed passwords are the problem.",
+   "Hashing": "Produces a fingerprint of data, so any change shows up as a different value.",
+   "Redundant components": "Spare parts or systems that take over on failure (fault tolerance).",
+   "Patching": "Installing updates that improve stability and close security holes."
+  }
+ },
+ {
+  "id": "p-003-02",
+  "type": "mc",
+  "lesson": 3,
+  "at": "04:20",
+  "objective": "1.2",
+  "topic": "Availability",
+  "stem": "A design studio encrypts its archive with a single key kept on one USB token. The token fails and there is no copy of the key. The archive files are intact on the server, and no outsider has seen them. Which security property has the studio lost?",
+  "takeaway": "If the right people cannot use the data, availability is lost, even when the cause is a security control.",
+  "terms": [
+   {
+    "term": "USB token",
+    "def": "A small hardware device that stores keys or credentials."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Availability",
+    "correct": true,
+    "why": "Availability means authorized people can use the data when they need it. The files are safe and unchanged, but nobody can open them."
+   },
+   {
+    "text": "Confidentiality",
+    "correct": false,
+    "why": "Confidentiality means that only the right people can see the data. It is still in place here, and in fact the encryption is hiding the files from everyone, including the owners."
+   },
+   {
+    "text": "Integrity",
+    "correct": false,
+    "why": "Integrity means that data has not been changed. The stem says the files are intact, so this would only apply if their contents had been altered or corrupted."
+   },
+   {
+    "text": "Non-repudiation",
+    "correct": false,
+    "why": "Non-repudiation means a sender cannot deny having sent or signed something. Nobody's authorship is in dispute; the problem is access to the data."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-003-03",
+  "type": "mc",
+  "lesson": 3,
+  "at": "02:48",
+  "objective": "1.2",
+  "topic": "Integrity versus encryption",
+  "stem": "A bank branch sends encrypted payment files with no hash or signature attached. An attacker who cannot read the files alters some of the encrypted bytes, and the receiving system processes wrong amounts without any warning. Which property did the design fail to provide?",
+  "takeaway": "Encryption hides data; it does not prove the data is unchanged. Use hashing or signatures for integrity.",
+  "terms": [
+   {
+    "term": "Hash",
+    "def": "A short, fixed-length fingerprint calculated from data."
+   },
+   {
+    "term": "Digital signature",
+    "def": "A hash of the data encrypted with the sender's private key, proving origin and integrity."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Integrity",
+    "correct": true,
+    "why": "Integrity lets a recipient confirm that data is exactly what was sent. Encryption alone hides content but does not reliably reveal tampering, so a hash or digital signature was needed."
+   },
+   {
+    "text": "Confidentiality",
+    "correct": false,
+    "why": "Confidentiality keeps content private. The attacker could not read the files, so the encryption did its job on this property."
+   },
+   {
+    "text": "Availability",
+    "correct": false,
+    "why": "Availability keeps systems and data reachable. The files arrived and were processed, so there was no outage or loss of access."
+   },
+   {
+    "text": "Authorization",
+    "correct": false,
+    "why": "Authorization decides what an authenticated user may access. The failure was undetected modification of data in transit, not a user with too many rights."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-004-01",
+  "type": "pbq",
+  "lesson": 4,
+  "at": "05:23",
+  "objective": "1.2",
+  "topic": "Digital signature process",
+  "stem": "Alice sends Bob an unencrypted but digitally signed job offer. Put the steps in order, from Alice creating the signature to Bob reaching a conclusion.",
+  "takeaway": "Sign: hash, then encrypt the hash with the sender's private key. Verify: decrypt with the sender's public key, hash again, compare.",
+  "terms": [
+   {
+    "term": "Plaintext",
+    "def": "Readable data that has not been encrypted."
+   },
+   {
+    "term": "Private key",
+    "def": "The secret half of a key pair, known only to its owner."
+   },
+   {
+    "term": "Public key",
+    "def": "The half of a key pair that anyone may have."
+   }
+  ],
+  "kind": "order",
+  "steps": [
+   {
+    "text": "Alice's software runs the message through a hashing algorithm",
+    "why": "The signature is built on a hash of the plaintext, so the hash must exist first."
+   },
+   {
+    "text": "Alice's private key is used to encrypt that hash",
+    "why": "Only Alice has this key, which ties the hash to her. The encrypted hash is the digital signature."
+   },
+   {
+    "text": "The signature is attached to the message and both are sent to Bob",
+    "why": "Bob needs the plaintext and the signature in order to compare them."
+   },
+   {
+    "text": "Bob's software decrypts the signature with Alice's public key",
+    "why": "This recovers the hash that Alice calculated. Only something encrypted with her private key can be decrypted this way."
+   },
+   {
+    "text": "With Alice's hash recovered, Bob's software hashes the message it received",
+    "why": "Bob must use the same hashing algorithm to get a comparable value."
+   },
+   {
+    "text": "The two hash values are compared, and a match verifies the message",
+    "why": "A match shows that the message is unchanged and was signed with Alice's private key."
+   }
+  ]
+ },
+ {
+  "id": "p-004-02",
+  "type": "mc",
+  "lesson": 4,
+  "at": "06:16",
+  "objective": "1.2",
+  "topic": "Verifying a signature",
+  "stem": "Omar receives a bid that Dana signed digitally. The bid itself is not encrypted. Which key must Omar's software use to check the signature?",
+  "takeaway": "Signatures always use the sender's key pair: private to sign, public to verify.",
+  "terms": [
+   {
+    "term": "Key pair",
+    "def": "A public key and a private key that are created together and mathematically related."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Dana's public key",
+    "correct": true,
+    "why": "A signature is created with the sender's private key and checked with the matching public key. Dana's public key is available to anyone, so Omar or a third party can verify the bid."
+   },
+   {
+    "text": "Dana's private key",
+    "correct": false,
+    "why": "This key creates Dana's signatures, and only Dana should ever have it. If Omar needed it to verify, he could also forge bids in her name."
+   },
+   {
+    "text": "Omar's private key",
+    "correct": false,
+    "why": "Omar uses this key to decrypt messages that were encrypted for him or to sign his own. The bid was not encrypted to him, so it plays no part here."
+   },
+   {
+    "text": "Omar's public key",
+    "correct": false,
+    "why": "Other people use this key to encrypt messages to Omar or to verify Omar's signatures. It has no mathematical link to a signature made by Dana."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-004-03",
+  "type": "mc",
+  "lesson": 4,
+  "at": "01:31",
+  "objective": "1.2",
+  "topic": "What a matching hash proves",
+  "stem": "An engineer downloads a tool from a public mirror site. The SHA-256 value posted on the same page matches the value she calculates. What does the match prove?",
+  "takeaway": "A hash proves sameness (integrity), never who made the data or whether it is safe.",
+  "terms": [
+   {
+    "term": "SHA-256",
+    "def": "A common hashing algorithm that outputs a 256-bit value."
+   },
+   {
+    "term": "Mirror site",
+    "def": "A server that hosts copies of files published elsewhere."
+   },
+   {
+    "term": "Proof of origin",
+    "def": "Evidence of who created or sent the data."
+   }
+  ],
+  "choices": [
+   {
+    "text": "The download is identical to the file that was hashed for that page",
+    "correct": true,
+    "why": "A hash shows that two copies of data are the same. If someone replaced both the file and the posted value, they would still match."
+   },
+   {
+    "text": "The download was created by the developer whom the page names",
+    "correct": false,
+    "why": "This is proof of origin, which a plain hash cannot give because anyone can calculate one. A digital signature from the developer would provide it."
+   },
+   {
+    "text": "The download has been scanned and is free of malicious code",
+    "correct": false,
+    "why": "A hash says nothing about whether content is safe; malware has a hash too. Malware scanning or analysis would address this concern."
+   },
+   {
+    "text": "The download was encrypted on its way from the mirror site",
+    "correct": false,
+    "why": "Hashing does not hide data and does not show how it travelled. HTTPS is what would protect the transfer."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-004-04",
+  "type": "mc",
+  "lesson": 4,
+  "at": "02:25",
+  "objective": "1.2",
+  "topic": "Interpreting a hash mismatch",
+  "stem": "A librarian compares a downloaded archive with the details on the publisher's site. Which conclusion does the exhibit support?",
+  "exhibits": [
+   {
+    "title": "Published and calculated values",
+    "text": "Published  size: 8,493,466 bytes\nPublished  SHA-256: 77478070db12c36aba2c2ef80dd7343226b5a460312c8f7e1e0a14b1fccf6982\n\nDownloaded size: 8,493,466 bytes\nDownloaded SHA-256: 1a548f4d61bfa707be76320a522191c11db89f151e919750130cb8d55e999838"
+   }
+  ],
+  "takeaway": "Different hash means different data. The hash does not show the amount, location or author of the change.",
+  "terms": [
+   {
+    "term": "Diff",
+    "def": "A line-by-line or byte-by-byte comparison of two files."
+   },
+   {
+    "term": "Message digest",
+    "def": "Another name for a hash value."
+   }
+  ],
+  "choices": [
+   {
+    "text": "The content differs from the published file, so a fresh copy is needed",
+    "correct": true,
+    "why": "Any difference in content produces a different hash, even when the size is the same. The copy may be corrupted or modified, so she should download again or compare it with an original."
+   },
+   {
+    "text": "The content is the same, because both files are the same size",
+    "correct": false,
+    "why": "Changing one character for another leaves the size unchanged. Size is a weak check, which is the reason hashes are used."
+   },
+   {
+    "text": "The content differs in many places, because the hashes look unrelated",
+    "correct": false,
+    "why": "A tiny change makes the entire hash look different. The hash shows that something changed, but not how much or where; a file comparison (diff) would show that."
+   },
+   {
+    "text": "The content was signed by someone other than the original publisher",
+    "correct": false,
+    "why": "No signature appears in the exhibit. A plain hash does not involve a signer's key, so it cannot say who handled the file."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-004-05",
+  "type": "mc",
+  "lesson": 4,
+  "at": "03:58",
+  "objective": "1.2",
+  "topic": "Non-repudiation",
+  "stem": "A supplier denies having sent a large purchase order that a manufacturer received. The manufacturer wants future orders to carry evidence that an outside arbitrator could use to confirm which company created them. What should each order include?",
+  "takeaway": "Non-repudiation needs something only one party could have produced: a signature from that party's private key.",
+  "terms": [
+   {
+    "term": "Non-repudiation",
+    "def": "The sender cannot credibly deny having sent or signed something."
+   },
+   {
+    "term": "Arbitrator",
+    "def": "A neutral third party who settles a dispute."
+   }
+  ],
+  "choices": [
+   {
+    "text": "A digital signature made with the sender's private key",
+    "correct": true,
+    "why": "Only the sender holds the private key, and anyone can verify with the public key. That provides non-repudiation: the sender cannot reasonably deny the order, even to a third party."
+   },
+   {
+    "text": "A keyed hash made with a secret that both firms share",
+    "correct": false,
+    "why": "A keyed hash (HMAC) shows that a holder of the shared secret created the message. Both firms hold it, so either one could have made the order, and an arbitrator could not tell which. It suits integrity checks between two parties who trust each other."
+   },
+   {
+    "text": "A SHA-256 hash calculated from the text of the order",
+    "correct": false,
+    "why": "A plain hash shows whether the order changed, but anyone can compute one. It gives proof of integrity without proof of origin."
+   },
+   {
+    "text": "An AES-encrypted copy of the order in the same message",
+    "correct": false,
+    "why": "AES is symmetric encryption, which keeps the content private. Both sides hold the same key, so it does not show which of them wrote the order."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-005-01",
+  "type": "pbq",
+  "lesson": 5,
+  "at": "00:14",
+  "objective": "1.2",
+  "topic": "AAA functions",
+  "stem": "Review the remote access events and select the function that each one demonstrates.",
+  "exhibits": [
+   {
+    "title": "Remote access events",
+    "text": "08:58:11 vpn01  login form submitted, username=mhadid\n08:58:19 aaa01  user mhadid: password OK, one-time code OK\n08:58:20 vpn01  device LT-0442: certificate signed by Corp-CA, valid\n08:58:21 aaa01  mhadid in group Shipping: permit \\\\fs1\\ship, refuse \\\\fs1\\finance\n12:11:47 aaa01  mhadid stop: duration 3h13m, sent 212 MB, received 1.8 GB"
+   }
+  ],
+  "takeaway": "Claim it, prove it, get rights, get logged: identification, authentication, authorization, accounting.",
+  "terms": [
+   {
+    "term": "AAA",
+    "def": "Authentication, authorization and accounting: a framework for controlling and recording access."
+   },
+   {
+    "term": "VPN",
+    "def": "Virtual private network, an encrypted tunnel over another network."
+   }
+  ],
+  "kind": "fields",
+  "columns": [
+   "Function"
+  ],
+  "rows": [
+   {
+    "label": "08:58:11 - the username is entered",
+    "cells": [
+     {
+      "options": [
+       "Identification",
+       "Authentication",
+       "Authorization",
+       "Accounting"
+      ],
+      "answer": "Identification",
+      "why": "The user only claims to be mhadid. Nothing has been proven yet."
+     }
+    ]
+   },
+   {
+    "label": "08:58:19 - the password and code are checked",
+    "cells": [
+     {
+      "options": [
+       "Identification",
+       "Authentication",
+       "Authorization",
+       "Accounting"
+      ],
+      "answer": "Authentication",
+      "why": "The secret and the additional factor prove the claim."
+     }
+    ]
+   },
+   {
+    "label": "08:58:20 - the laptop certificate is checked",
+    "cells": [
+     {
+      "options": [
+       "Identification",
+       "Authentication",
+       "Authorization",
+       "Accounting"
+      ],
+      "answer": "Authentication",
+      "why": "The device proves that it is company-owned, just as the user proved identity."
+     }
+    ]
+   },
+   {
+    "label": "08:58:21 - shares are permitted and refused",
+    "cells": [
+     {
+      "options": [
+       "Identification",
+       "Authentication",
+       "Authorization",
+       "Accounting"
+      ],
+      "answer": "Authorization",
+      "why": "The user is already known; now the system decides what the account may reach."
+     }
+    ]
+   },
+   {
+    "label": "12:11:47 - session totals are saved",
+    "cells": [
+     {
+      "options": [
+       "Identification",
+       "Authentication",
+       "Authorization",
+       "Accounting"
+      ],
+      "answer": "Accounting",
+      "why": "Times and data volumes are recorded for later review."
+     }
+    ]
+   }
+  ],
+  "notes": {
+   "Identification": "Claiming an identity, usually with a username. It proves nothing by itself.",
+   "Authentication": "Proving the claimed identity with a password, extra factor or certificate.",
+   "Authorization": "Deciding what a proven identity is allowed to access.",
+   "Accounting": "Recording activity: login and logout times, data sent and received."
+  }
+ },
+ {
+  "id": "p-005-02",
+  "type": "mc",
+  "lesson": 5,
+  "at": "01:54",
+  "objective": "1.2",
+  "topic": "AAA server role",
+  "stem": "Since this morning, every VPN login at an architecture firm has been rejected, although users see the login prompt and type correct credentials. The VPN concentrator holds no user accounts of its own. What should the administrator check FIRST?",
+  "takeaway": "The concentrator asks and the AAA server answers. When all correct logins fail, look at the connection between them.",
+  "terms": [
+   {
+    "term": "VPN concentrator",
+    "def": "A device that ends many VPN tunnels and controls remote access to the network."
+   },
+   {
+    "term": "AAA server",
+    "def": "A central server that checks credentials and records access."
+   }
+  ],
+  "choices": [
+   {
+    "text": "The link between the concentrator and the AAA server",
+    "correct": true,
+    "why": "The concentrator passes credentials to a central AAA server and waits for its approval. If that server cannot be reached, everyone is rejected even with correct passwords."
+   },
+   {
+    "text": "The group membership of the users who cannot connect",
+    "correct": false,
+    "why": "Group membership controls authorization, meaning which resources a user reaches after login. It would explain missing access for some users, not failed logins for all of them."
+   },
+   {
+    "text": "The share permissions on the internal file servers",
+    "correct": false,
+    "why": "Share permissions matter only after the VPN session is established. A fault there would let users connect and then refuse them a folder."
+   },
+   {
+    "text": "The path between the users and the concentrator",
+    "correct": false,
+    "why": "Users already see the login prompt, so they can reach the concentrator. This would be the first check if the prompt never appeared."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-005-03",
+  "type": "mc",
+  "lesson": 5,
+  "at": "02:56",
+  "objective": "1.2",
+  "topic": "Authenticating devices",
+  "stem": "An engineering firm wants its VPN to accept only company-owned laptops, whoever is using them. The check must be hard to copy to a personal computer and must not depend on a password stored on the laptop. Which method fits BEST?",
+  "takeaway": "Certificates authenticate devices; passwords and one-time codes authenticate people.",
+  "terms": [
+   {
+    "term": "CA",
+    "def": "Certificate authority: the trusted system that creates and digitally signs certificates."
+   },
+   {
+    "term": "MAC address",
+    "def": "The hardware address of a network interface."
+   },
+   {
+    "term": "One-time code",
+    "def": "A short code that is valid once or for a short time."
+   }
+  ],
+  "choices": [
+   {
+    "text": "A device certificate signed by the company's own CA",
+    "correct": true,
+    "why": "A certificate placed on each laptop can be verified against the company's certificate authority. It identifies the machine, and no password has to be stored on it."
+   },
+   {
+    "text": "An allow list of the laptops' network card addresses",
+    "correct": false,
+    "why": "MAC addresses are sent in the clear and are easy to imitate, so a personal computer can pretend to be a company laptop. Such lists only discourage casual connections."
+   },
+   {
+    "text": "A one-time code from an app on the employee's phone",
+    "correct": false,
+    "why": "A one-time code helps to prove who the user is. An employee could enter it on any computer, so it says nothing about the device."
+   },
+   {
+    "text": "A long passphrase placed in each laptop's VPN profile",
+    "correct": false,
+    "why": "This is a password stored on a system in the field, which the firm ruled out. Anyone who copies the profile could use it on another machine."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-005-04",
+  "type": "mc",
+  "lesson": 5,
+  "at": "05:06",
+  "objective": "1.2",
+  "topic": "Validating a device certificate",
+  "stem": "A laptop presents its device certificate to a VPN gateway. How does the gateway decide that the certificate was really issued by the company?",
+  "takeaway": "Trust in a certificate comes from the CA's signature on it, checked with the CA's own certificate.",
+  "terms": [
+   {
+    "term": "Root CA",
+    "def": "The top certificate authority in a trust hierarchy; it signs the certificates of the CAs below it."
+   },
+   {
+    "term": "VPN gateway",
+    "def": "The device where remote users' encrypted tunnels end."
+   }
+  ],
+  "choices": [
+   {
+    "text": "It checks the certificate's signature against the CA certificate it trusts",
+    "correct": true,
+    "why": "The company CA digitally signs each device certificate. A gateway that holds and trusts the CA's certificate can verify that signature by itself."
+   },
+   {
+    "text": "It compares the laptop's private key with a copy that is held by the CA",
+    "correct": false,
+    "why": "The private key stays on the laptop and is never sent for comparison. Key copies are kept in escrow only so that encrypted data can be recovered."
+   },
+   {
+    "text": "It looks up the certificate's name in the AAA server's list of user accounts",
+    "correct": false,
+    "why": "An account database confirms usernames and passwords. Finding a name in a list would not prove that the certificate itself is genuine."
+   },
+   {
+    "text": "It decrypts the certificate by using the password of the user who logs in",
+    "correct": false,
+    "why": "Certificates are public documents and are not decrypted with a user's password. The user's login is a separate check from the device's."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-005-05",
+  "type": "mc",
+  "lesson": 5,
+  "at": "07:36",
+  "objective": "1.2",
+  "topic": "Authorization models",
+  "stem": "A distribution company is hiring 300 warehouse workers who all need the same 25 resources. Workers often change departments, and each person's activity must be traceable. Which approach scales BEST?",
+  "takeaway": "Put an abstraction such as a group or role between users and resources: set the rights once, then manage membership.",
+  "terms": [
+   {
+    "term": "Authorization model",
+    "def": "A method for deciding access using groups, roles, attributes or similar."
+   },
+   {
+    "term": "Abstraction",
+    "def": "A layer that separates two things so that each can change without affecting the other."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Assign the rights to a warehouse group and add each worker to it",
+    "correct": true,
+    "why": "A group separates users from resources. Rights are set once, and a transfer means changing one membership while every worker keeps an individual account."
+   },
+   {
+    "text": "Copy the rights of an existing worker to every new user account",
+    "correct": false,
+    "why": "Copying speeds up creation, but each account still carries its own 25 permissions. Any later change must be repeated 300 times, and copied accounts often bring excess rights."
+   },
+   {
+    "text": "Create one warehouse account that has the rights and is shared by all",
+    "correct": false,
+    "why": "A shared account needs little administration, but logs cannot show which person acted. That breaks the traceability requirement."
+   },
+   {
+    "text": "Open the resources to all authenticated users and review the logs",
+    "correct": false,
+    "why": "This is simple to run, but everyone in the company would gain warehouse access. Reviewing logs would find misuse only after it happened."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-006-01",
+  "type": "pbq",
+  "lesson": 6,
+  "at": "01:01",
+  "objective": "1.2",
+  "topic": "Gap analysis process",
+  "stem": "A transport company with seven offices is planning its first security gap analysis. Put the activities in the order they should happen.",
+  "takeaway": "Target first, then current state, comparison, plan, report and finally the changes.",
+  "terms": [
+   {
+    "term": "Gap analysis",
+    "def": "A study of where security is now compared with where it should be, and how to get there."
+   },
+   {
+    "term": "Baseline",
+    "def": "A defined set of security requirements to measure against."
+   }
+  ],
+  "kind": "order",
+  "steps": [
+   {
+    "text": "Select a baseline that defines the target level of security",
+    "why": "The baseline sets the goal. Without it, there is nothing to measure the offices against."
+   },
+   {
+    "text": "Gather facts on current staff skills, policies and systems",
+    "why": "This describes where the company is today and covers people as well as processes and technology."
+   },
+   {
+    "text": "Compare the gathered facts with each baseline requirement",
+    "why": "The comparison exposes the weaknesses, which are the gaps."
+   },
+   {
+    "text": "Estimate the time, money and equipment needed to close each gap",
+    "why": "The path to the target can be planned only after the gaps are known."
+   },
+   {
+    "text": "Issue the final report with current state, target and pathway",
+    "why": "The report brings together the findings, the recommendations and the plan."
+   },
+   {
+    "text": "Submit change requests for the offices rated furthest from target",
+    "why": "Implementation follows the report and goes through change control, starting with the largest gaps."
+   }
+  ]
+ },
+ {
+  "id": "p-006-02",
+  "type": "mc",
+  "lesson": 6,
+  "at": "01:17",
+  "objective": "1.2",
+  "topic": "Choosing a baseline: CUI",
+  "stem": "A private machine-parts maker has won a US government contract and will keep controlled unclassified information (CUI) on its own systems. Which publication is the MOST appropriate baseline for its gap analysis?",
+  "takeaway": "CUI plus a nonfederal organization points to NIST SP 800-171.",
+  "terms": [
+   {
+    "term": "CUI",
+    "def": "Controlled unclassified information: sensitive government information that is not classified but must be protected."
+   },
+   {
+    "term": "NIST",
+    "def": "National Institute of Standards and Technology, a US agency that publishes security guidance."
+   }
+  ],
+  "choices": [
+   {
+    "text": "NIST SP 800-171",
+    "correct": true,
+    "why": "This publication covers protecting CUI in nonfederal systems and organizations, which describes a private contractor holding CUI."
+   },
+   {
+    "text": "NIST SP 800-53",
+    "correct": false,
+    "why": "This is a large catalog of security and privacy controls, used mainly for the federal government's own information systems. It would fit an agency's system better than a contractor's."
+   },
+   {
+    "text": "ISO/IEC 27001",
+    "correct": false,
+    "why": "This international standard defines requirements for an information security management system. It suits a firm seeking a general, certifiable program, but it is not written for CUI."
+   },
+   {
+    "text": "PCI DSS",
+    "correct": false,
+    "why": "This standard applies to organizations that store, process or transmit payment card data. It would be relevant if the firm handled card payments."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-006-03",
+  "type": "mc",
+  "lesson": 6,
+  "at": "01:38",
+  "objective": "1.2",
+  "topic": "Choosing a baseline: ISMS",
+  "stem": "A software company with customers in Europe and Asia wants a baseline for its overall information security management system. It also wants an outside body to be able to certify the company against it. Which one should it choose?",
+  "takeaway": "ISO/IEC 27001 is the certifiable standard for an information security management system.",
+  "terms": [
+   {
+    "term": "ISMS",
+    "def": "Information security management system: the policies, processes and controls an organization uses to manage security."
+   },
+   {
+    "term": "ISO/IEC",
+    "def": "The International Organization for Standardization and the International Electrotechnical Commission."
+   }
+  ],
+  "choices": [
+   {
+    "text": "ISO/IEC 27001",
+    "correct": true,
+    "why": "This international standard sets the requirements for an information security management system (ISMS), and accredited bodies can certify an organization against it."
+   },
+   {
+    "text": "ISO/IEC 27002",
+    "correct": false,
+    "why": "This companion standard gives guidance on implementing individual controls. It helps when putting 27001 in place, but organizations are not certified against it."
+   },
+   {
+    "text": "NIST SP 800-171",
+    "correct": false,
+    "why": "This covers protection of controlled unclassified information in nonfederal systems. It would fit a contractor handling US government data."
+   },
+   {
+    "text": "NIST Cybersecurity Framework",
+    "correct": false,
+    "why": "This voluntary framework helps an organization describe and improve its handling of cyber risk. It is useful for planning, but NIST does not offer certification against it."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-006-04",
+  "type": "mc",
+  "lesson": 6,
+  "at": "04:55",
+  "objective": "1.2",
+  "topic": "Gap analysis versus other assessments",
+  "stem": "A new security director asks for a report that measures staff skills, policies and systems against a chosen standard. It must also lay out the time, cost and equipment needed to reach that standard. Which activity produces this report?",
+  "takeaway": "Current state, target state and a plan to move between them: that is a gap analysis.",
+  "terms": [
+   {
+    "term": "Standard",
+    "def": "An agreed set of requirements that an organization can be measured against."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Gap analysis",
+    "correct": true,
+    "why": "A gap analysis compares the current state with a baseline and provides the pathway between them. It covers people and processes as well as systems."
+   },
+   {
+    "text": "Vulnerability scan",
+    "correct": false,
+    "why": "A scan uses a tool to find known weaknesses such as missing patches. It can supply data on systems, but it does not assess staff skills or plan a route to a standard."
+   },
+   {
+    "text": "Penetration test",
+    "correct": false,
+    "why": "A penetration test simulates an attack to see which weaknesses can be exploited. It is the right choice for testing defenses, not for measuring progress toward a standard."
+   },
+   {
+    "text": "Business impact analysis",
+    "correct": false,
+    "why": "A BIA identifies critical functions and what an outage would cost. It is used for continuity planning and does not measure compliance with a security baseline."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-006-05",
+  "type": "mc",
+  "lesson": 6,
+  "at": "05:45",
+  "objective": "1.2",
+  "topic": "Reading a gap analysis summary",
+  "stem": "A retailer has completed a gap analysis at five sites and can fund one company-wide project now. The director wants to start where sites are furthest from the baseline. Based on the exhibit, which requirement should be addressed first?",
+  "exhibits": [
+   {
+    "title": "Gap analysis summary",
+    "text": "Requirement               S1  S2  S3  S4  S5\nUser access reviews       Y   Y   Y   Y   Y\nLog retention             G   R   G   G   G\nPrivileged access rights  R   R   G   R   G\nMedia disposal            Y   G   R   R   Y\n\nG = green   Y = yellow   R = red"
+   }
+  ],
+  "takeaway": "Red is furthest from the baseline, yellow is midway and green is close. Work in that order.",
+  "terms": [
+   {
+    "term": "Privileged access",
+    "def": "Rights that allow administrative actions, such as changing systems or accounts."
+   },
+   {
+    "term": "Media disposal",
+    "def": "Safely destroying or wiping storage devices that are no longer needed."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Privileged access rights",
+    "correct": true,
+    "why": "Red marks the locations that need the most work, and this row has three red sites, more than any other. Starting there has the biggest effect on security."
+   },
+   {
+    "text": "User access reviews",
+    "correct": false,
+    "why": "Every site falls short here, but yellow means midway to the baseline. It affects the most sites without being the largest shortfall, so it comes after the red items."
+   },
+   {
+    "text": "Media disposal",
+    "correct": false,
+    "why": "This row has two red sites, so it needs serious work. It ranks just behind the row with three red sites."
+   },
+   {
+    "text": "Log retention",
+    "correct": false,
+    "why": "One site is red and the others are green, meaning close to the baseline. A local fix at site 2 would suit this better than a company-wide project."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-007-01",
+  "type": "pbq",
+  "lesson": 7,
+  "at": "07:27",
+  "objective": "1.2",
+  "topic": "Zero trust components",
+  "stem": "A bank is mapping its new access platform to the zero trust model. Match each behavior to its component and the plane where it operates.",
+  "takeaway": "The Engine decides, the Administrator tells, the Enforcement Point acts.",
+  "terms": [
+   {
+    "term": "Zero trust",
+    "def": "A model in which nothing is trusted by default and every request is checked."
+   },
+   {
+    "term": "Policy Decision Point",
+    "def": "The Policy Engine and the Policy Administrator together."
+   }
+  ],
+  "kind": "fields",
+  "columns": [
+   "Component",
+   "Plane"
+  ],
+  "rows": [
+   {
+    "label": "Compares a request with predefined rules and decides to grant, deny or revoke it",
+    "cells": [
+     {
+      "options": [
+       "Policy Engine",
+       "Policy Administrator",
+       "Policy Enforcement Point",
+       "Subject or system",
+       "Enterprise resource"
+      ],
+      "answer": "Policy Engine",
+      "why": "This is where the decision is made."
+     },
+     {
+      "options": [
+       "Control plane",
+       "Data plane"
+      ],
+      "answer": "Control plane",
+      "why": "Deciding on policy is control work, separate from moving traffic."
+     }
+    ]
+   },
+   {
+    "label": "Sits in the traffic path, collects request details, and opens or blocks the connection",
+    "cells": [
+     {
+      "options": [
+       "Policy Engine",
+       "Policy Administrator",
+       "Policy Enforcement Point",
+       "Subject or system",
+       "Enterprise resource"
+      ],
+      "answer": "Policy Enforcement Point",
+      "why": "It is the gatekeeper that all traffic must pass through. It does not decide."
+     },
+     {
+      "options": [
+       "Control plane",
+       "Data plane"
+      ],
+      "answer": "Data plane",
+      "why": "It handles the live traffic."
+     }
+    ]
+   },
+   {
+    "label": "Turns the decision into an access token and passes the result to the gatekeeper",
+    "cells": [
+     {
+      "options": [
+       "Policy Engine",
+       "Policy Administrator",
+       "Policy Enforcement Point",
+       "Subject or system",
+       "Enterprise resource"
+      ],
+      "answer": "Policy Administrator",
+      "why": "It carries the decision to the enforcement point and creates tokens or credentials."
+     },
+     {
+      "options": [
+       "Control plane",
+       "Data plane"
+      ],
+      "answer": "Control plane",
+      "why": "It sends instructions and does not carry user data."
+     }
+    ]
+   },
+   {
+    "label": "A batch process in an untrusted zone asks to read account records",
+    "cells": [
+     {
+      "options": [
+       "Policy Engine",
+       "Policy Administrator",
+       "Policy Enforcement Point",
+       "Subject or system",
+       "Enterprise resource"
+      ],
+      "answer": "Subject or system",
+      "why": "Users, devices, applications and processes can all make requests."
+     },
+     {
+      "options": [
+       "Control plane",
+       "Data plane"
+      ],
+      "answer": "Data plane",
+      "why": "The request travels as normal traffic."
+     }
+    ]
+   },
+   {
+    "label": "The records database, reached only after the connection is approved",
+    "cells": [
+     {
+      "options": [
+       "Policy Engine",
+       "Policy Administrator",
+       "Policy Enforcement Point",
+       "Subject or system",
+       "Enterprise resource"
+      ],
+      "answer": "Enterprise resource",
+      "why": "This is what the subject wants to use, located in the trusted zone."
+     },
+     {
+      "options": [
+       "Control plane",
+       "Data plane"
+      ],
+      "answer": "Data plane",
+      "why": "The approved session with it is normal traffic."
+     }
+    ]
+   }
+  ],
+  "notes": {
+   "Policy Engine": "Evaluates each request against policy and makes the decision. It is part of the Policy Decision Point.",
+   "Policy Administrator": "Communicates the decision to the enforcement point and generates tokens or credentials. It is part of the Policy Decision Point.",
+   "Policy Enforcement Point": "The gatekeeper in the traffic path. It gathers information and carries out the decision.",
+   "Subject or system": "The user, device, application or process that asks for access.",
+   "Enterprise resource": "The data, application or service being protected.",
+   "Control plane": "Where policies, rules and decisions are managed.",
+   "Data plane": "Where the actual traffic is processed and forwarded."
+  }
+ },
+ {
+  "id": "p-007-02",
+  "type": "pbq",
+  "lesson": 7,
+  "at": "01:46",
+  "objective": "1.2",
+  "topic": "Control plane versus data plane",
+  "stem": "The activity list below comes from a combined switch, router and firewall. Click the FOUR entries that are control plane activity.",
+  "takeaway": "Setting or calculating the rules is the control plane; applying them to a packet is the data plane.",
+  "terms": [
+   {
+    "term": "ACL",
+    "def": "Access control list: ordered rules that permit or deny traffic."
+   },
+   {
+    "term": "NAT",
+    "def": "Network address translation: rewriting addresses as packets pass through a device."
+   },
+   {
+    "term": "Trunk",
+    "def": "A link that carries several VLANs."
+   },
+   {
+    "term": "VLAN",
+    "def": "A virtual LAN: a logically separate network on shared switches."
+   }
+  ],
+  "kind": "lines",
+  "lines": [
+   {
+    "text": "ACL 110 edited: new entry denies tcp/23 from any source",
+    "correct": true,
+    "why": "Creating or changing a rule is configuration, which belongs to the control plane."
+   },
+   {
+    "text": "Packet from 10.4.0.9 dropped, matched ACL 110 entry 3",
+    "correct": false,
+    "why": "Applying an existing rule to a live packet is data plane work. The control plane defined the rule beforehand."
+   },
+   {
+    "text": "Frame received on port 12 and forwarded out of port 4",
+    "correct": false,
+    "why": "Moving frames between interfaces is the basic job of the data plane."
+   },
+   {
+    "text": "Trunk on port 24 reconfigured: allowed VLANs 10,20,30",
+    "correct": true,
+    "why": "Changing how a trunk behaves is a device setting, so it is control plane activity."
+   },
+   {
+    "text": "Source 10.4.0.15 rewritten to 203.0.113.9 on an outbound packet",
+    "correct": false,
+    "why": "Performing address translation on live traffic happens in the data plane."
+   },
+   {
+    "text": "Routing table recalculated after a neighbor router went down",
+    "correct": true,
+    "why": "Building the routing table decides where traffic should go. That is control, not forwarding."
+   },
+   {
+    "text": "Packet for 172.16.8.0/24 routed out of interface gi0/2",
+    "correct": false,
+    "why": "The routing table is being used to forward a real packet, which is data plane work."
+   },
+   {
+    "text": "NAT pool redefined: 203.0.113.9 through 203.0.113.14",
+    "correct": true,
+    "why": "Defining how translation should be handled is control plane configuration."
+   }
+  ],
+  "pick": 4
+ },
+ {
+  "id": "p-007-03",
+  "type": "mc",
+  "lesson": 7,
+  "at": "03:55",
+  "objective": "1.2",
+  "topic": "Adaptive identity",
+  "stem": "A contractor enters the right password, but the request comes from a country where the company has no staff. The system combines the source address, the user's relationship to the company and the connection type, then demands a stronger login. Which zero trust concept is this?",
+  "takeaway": "Context changes how hard the login is: that is adaptive identity.",
+  "terms": [
+   {
+    "term": "Context",
+    "def": "Facts surrounding a request, such as location, device, time and connection type."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Adaptive identity",
+    "correct": true,
+    "why": "Adaptive identity looks at context around a login, such as location and employment relationship, and strengthens authentication when the risk looks higher."
+   },
+   {
+    "text": "Threat scope reduction",
+    "correct": false,
+    "why": "This limits the number of ways into the network, for example only from inside the building or through a VPN. Here the entry path was accepted and the login itself was made stricter."
+   },
+   {
+    "text": "Federated identity",
+    "correct": false,
+    "why": "Federation lets a user log in with an identity managed by another organization. It would fit if the contractor used his own employer's login."
+   },
+   {
+    "text": "Implicit trust zone",
+    "correct": false,
+    "why": "Implicit trust means traffic between certain zones is accepted without further checks. This system does the opposite by adding a check."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-007-04",
+  "type": "mc",
+  "lesson": 7,
+  "at": "05:06",
+  "objective": "1.2",
+  "topic": "Threat scope reduction",
+  "stem": "During a zero trust project, an energy company closes its partner modem lines and its public remote desktop gateway. Staff can now reach the network only from inside a building or through the VPN. Which zero trust principle does this change apply?",
+  "takeaway": "Fewer ways in means a smaller threat scope.",
+  "terms": [
+   {
+    "term": "Remote desktop gateway",
+    "def": "A server that lets outside users open desktop sessions on internal machines."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Threat scope reduction",
+    "correct": true,
+    "why": "Reducing the number of entry points leaves fewer places to attack and fewer paths to monitor. The change removes two of them."
+   },
+   {
+    "text": "Adaptive identity",
+    "correct": false,
+    "why": "Adaptive identity adjusts the login based on context such as location or role. Nothing about how users prove their identity has changed here."
+   },
+   {
+    "text": "Policy-driven access control",
+    "correct": false,
+    "why": "This combines data points about a request and applies policy to decide on access. It would be involved once a user connects, but the change described is about removing paths."
+   },
+   {
+    "text": "Separation of planes",
+    "correct": false,
+    "why": "This divides a device into a data plane that moves traffic and a control plane that manages it. Closing entry points does not alter that division."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-007-05",
+  "type": "mc",
+  "lesson": 7,
+  "at": "05:24",
+  "objective": "1.2",
+  "topic": "Policy-driven access control",
+  "stem": "A payroll application used to open for anyone with the HR role. It now evaluates role, device condition, location and time for each request, and written rules determine whether to allow, refuse or ask for more proof. What has the company adopted?",
+  "takeaway": "Many signals plus written rules for each request means policy-driven access control.",
+  "terms": [
+   {
+    "term": "HR role",
+    "def": "A group of permissions given to people who work in human resources."
+   },
+   {
+    "term": "Device condition",
+    "def": "Whether a device meets requirements such as being patched and encrypted."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Policy-driven access control",
+    "correct": true,
+    "why": "It brings many data points together and applies predefined policy to every request. In zero trust, this replaces a decision based on a single fact."
+   },
+   {
+    "text": "Role-based access control",
+    "correct": false,
+    "why": "RBAC grants rights according to job role alone. That describes the old setup, and it remains only one of the inputs in the new one."
+   },
+   {
+    "text": "Discretionary access control",
+    "correct": false,
+    "why": "DAC lets the owner of a resource choose who can use it. It would fit if the payroll manager handed out access personally."
+   },
+   {
+    "text": "Mandatory access control",
+    "correct": false,
+    "why": "MAC compares the clearance of a user with a label on the data, such as secret or top secret. The scenario has no labels or clearances."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-007-06",
+  "type": "mc",
+  "lesson": 7,
+  "at": "05:52",
+  "objective": "1.2",
+  "topic": "Security zones and implicit trust",
+  "stem": "An insurer is moving to zero trust and reviews its zone rules. Which rule conflicts MOST with that goal?",
+  "exhibits": [
+   {
+    "title": "Zone rules",
+    "text": "From       To         Action  Condition\nUntrusted  Internal   deny    none\nTrusted    Internal   allow   none\nVPN        Internal   allow   authenticate each request, check device\nInternal   External   allow   via proxy, inspected, logged by user"
+   }
+  ],
+  "takeaway": "A rule that allows traffic because of where it comes from, with no further check, is implicit trust.",
+  "terms": [
+   {
+    "term": "Security zone",
+    "def": "A part of the network grouped by trust level or purpose, such as trusted, untrusted, internal or external."
+   },
+   {
+    "term": "Proxy",
+    "def": "A server that makes requests on behalf of users and can inspect them."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Trusted to Internal",
+    "correct": true,
+    "why": "Anyone in the corporate office reaches the data center without another check. That is implicit trust based on location, which zero trust aims to remove."
+   },
+   {
+    "text": "Untrusted to Internal",
+    "correct": false,
+    "why": "Automatically denying traffic from an untrusted zone is a sound rule. It would be a problem only if it allowed the traffic."
+   },
+   {
+    "text": "VPN to Internal",
+    "correct": false,
+    "why": "This rule authenticates each request and checks the device, so access depends on proof instead of on the zone alone."
+   },
+   {
+    "text": "Internal to External",
+    "correct": false,
+    "why": "Outbound traffic is allowed, but it is inspected and logged by user. A check takes place, so it is not implicitly trusted."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-007-07",
+  "type": "mc",
+  "lesson": 7,
+  "at": "00:01",
+  "objective": "1.2",
+  "topic": "Zero trust principle",
+  "stem": "Malware on one receptionist's PC spread to servers across a university because the network behind the firewall is open. Which change BEST applies zero trust to limit this kind of movement?",
+  "takeaway": "Zero trust removes the assumption that inside means safe: every request is verified.",
+  "terms": [
+   {
+    "term": "Lateral movement",
+    "def": "An attacker or malware moving from one internal system to another."
+   },
+   {
+    "term": "Perimeter",
+    "def": "The boundary between an internal network and the outside."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Require verification for every request to a server, including internal ones",
+    "correct": true,
+    "why": "Zero trust checks each user, device and process whenever a resource is requested. A compromised PC could then not reach other systems simply because it is inside."
+   },
+   {
+    "text": "Add a second firewall from a different vendor at the internet connection",
+    "correct": false,
+    "why": "Two perimeter firewalls add depth against outside attacks. Traffic between internal machines would still pass without any check."
+   },
+   {
+    "text": "Require multi-factor authentication for users connecting through the VPN",
+    "correct": false,
+    "why": "MFA at the VPN is a good control for remote access. The receptionist's PC is already inside, so its connections to servers never meet that check."
+   },
+   {
+    "text": "Place the servers and office computers together in one trusted zone",
+    "correct": false,
+    "why": "A shared trusted zone keeps the implicit trust that let the malware spread. Zones help when they separate systems and restrict traffic between them."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-008-01",
+  "type": "pbq",
+  "lesson": 8,
+  "at": "06:47",
+  "objective": "1.2",
+  "topic": "Sensor types",
+  "stem": "A museum group is choosing detection technology for four locations. Match each requirement to the sensor type that fits it BEST.",
+  "takeaway": "Heat is infrared, force is pressure, radio waves over a large area are microwave, reflected sound is ultrasonic.",
+  "terms": [
+   {
+    "term": "Sensor",
+    "def": "A device that detects a physical change and can trigger an alert."
+   }
+  ],
+  "kind": "fields",
+  "columns": [
+   "Sensor"
+  ],
+  "rows": [
+   {
+    "label": "Small, unlit storeroom: detect the body heat of a person moving",
+    "cells": [
+     {
+      "options": [
+       "Infrared",
+       "Pressure",
+       "Microwave",
+       "Ultrasonic"
+      ],
+      "answer": "Infrared",
+      "why": "Infrared detects heat radiation without light and suits a limited area."
+     }
+    ]
+   },
+   {
+    "label": "Floor in front of a display case: alert when someone's weight is on it",
+    "cells": [
+     {
+      "options": [
+       "Infrared",
+       "Pressure",
+       "Microwave",
+       "Ultrasonic"
+      ],
+      "answer": "Pressure",
+      "why": "The sensor reacts to the change in force when someone steps on it."
+     }
+    ]
+   },
+   {
+    "label": "Very large storage hall: use radio waves to detect movement across the whole space",
+    "cells": [
+     {
+      "options": [
+       "Infrared",
+       "Pressure",
+       "Microwave",
+       "Ultrasonic"
+      ],
+      "answer": "Microwave",
+      "why": "Microwave sensors use radio waves and cover a much larger area than infrared."
+     }
+    ]
+   },
+   {
+    "label": "Loading dock: use reflected sound to warn reversing trucks of obstacles",
+    "cells": [
+     {
+      "options": [
+       "Infrared",
+       "Pressure",
+       "Microwave",
+       "Ultrasonic"
+      ],
+      "answer": "Ultrasonic",
+      "why": "Reflected sound waves reveal motion and distance, so they also support collision detection."
+     }
+    ]
+   }
+  ],
+  "notes": {
+   "Infrared": "Detects heat radiation in light or darkness. Common in motion detectors for smaller areas and in night cameras.",
+   "Pressure": "Detects a change in force, for example on a floor mat.",
+   "Microwave": "Sends radio waves and detects movement across large areas.",
+   "Ultrasonic": "Sends sound waves above human hearing and measures the reflections. Used for motion and collision detection."
+  }
+ },
+ {
+  "id": "p-008-02",
+  "type": "mc",
+  "lesson": 8,
+  "at": "01:07",
+  "objective": "1.2",
+  "topic": "Access control vestibule",
+  "stem": "At a data center, people without badges enter by walking in closely behind employees who have unlocked the door. Management wants the entrance itself to stop this. Which control is BEST?",
+  "takeaway": "Interlocked doors that admit people under control are the answer to following through a door.",
+  "terms": [
+   {
+    "term": "Tailgating",
+    "def": "Following an authorized person through a secured entrance without authorization."
+   },
+   {
+    "term": "Interlocked doors",
+    "def": "Doors linked so that only one can be open at a time."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Access control vestibule",
+    "correct": true,
+    "why": "A vestibule is a small room with interlocked doors: while one is open, the other cannot be opened. People can be admitted singly and checked before the inner door opens, which stops followers."
+   },
+   {
+    "text": "Badge reader on the door",
+    "correct": false,
+    "why": "A badge reader controls who can unlock a door and logs the event. Once the door is open, a second person can still walk through behind the badge holder."
+   },
+   {
+    "text": "CCTV with object detection",
+    "correct": false,
+    "why": "Closed circuit television can record and recognize people, and it can alert staff. It detects a follower but does not physically stop one."
+   },
+   {
+    "text": "Bollards at the entrance",
+    "correct": false,
+    "why": "Bollards are posts that block vehicles while people pass between them. They would be right if the threat were a car driven into the entrance."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-008-03",
+  "type": "mc",
+  "lesson": 8,
+  "at": "00:10",
+  "objective": "1.2",
+  "topic": "Bollards",
+  "stem": "A city library has a wide pedestrian plaza in front of its glass doors. Planners must stop vehicles from reaching the building while visitors keep walking in freely from any side. Which control fits BEST?",
+  "takeaway": "Bollards block vehicles, let pedestrians through and can also guide people to an entry point.",
+  "terms": [
+   {
+    "term": "Barricade",
+    "def": "Any barrier that blocks or channels movement, from concrete blocks to water around a building."
+   }
+  ],
+  "choices": [
+   {
+    "text": "A line of concrete bollards",
+    "correct": true,
+    "why": "Bollards are strong posts spaced so that people can pass between them but cars and trucks cannot. They meet both requirements."
+   },
+   {
+    "text": "A tall fence with one gate",
+    "correct": false,
+    "why": "A fence keeps people as well as vehicles out and sends everyone through the gate. It suits a site that wants to restrict pedestrians."
+   },
+   {
+    "text": "An access control vestibule",
+    "correct": false,
+    "why": "A vestibule controls individuals entering a building through interlocked doors. It would slow visitors and would not keep vehicles off the plaza."
+   },
+   {
+    "text": "A staffed guard station",
+    "correct": false,
+    "why": "Guards can check identification and respond to events. A person at a desk or booth cannot physically stop a moving truck."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-008-04",
+  "type": "mc",
+  "lesson": 8,
+  "at": "04:56",
+  "objective": "1.2",
+  "topic": "Two-person control",
+  "stem": "A guard working alone at night let a friend into a cash vault. Management wants to make sure that one guard cannot bypass the entry policy during a shift. Which change addresses this BEST?",
+  "takeaway": "When one trusted person could abuse a position, require two people to be present.",
+  "terms": [
+   {
+    "term": "Two-person integrity",
+    "def": "A rule that a sensitive area or task always needs two authorized people."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Post two guards together on each shift",
+    "correct": true,
+    "why": "This is two-person integrity, or two-person control. Each guard acts as a check on the other, so one dishonest guard cannot break the policy unnoticed."
+   },
+   {
+    "text": "Rotate guards to a new post each week",
+    "correct": false,
+    "why": "Rotation makes long-term schemes harder and can expose past fraud. During any single shift, however, a guard would still be alone with full control."
+   },
+   {
+    "text": "Make guards wear visible photo badges",
+    "correct": false,
+    "why": "A photo badge shows at a glance that someone is allowed to be in an area. The guard was authorized to be there, so a badge would not have stopped him."
+   },
+   {
+    "text": "Record every vault entry in a database",
+    "correct": false,
+    "why": "A central log helps an investigation after the event. It is detective and would not keep a lone guard from opening the vault."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-008-05",
+  "type": "mc",
+  "lesson": 8,
+  "at": "06:21",
+  "objective": "1.2",
+  "topic": "Lighting for cameras",
+  "stem": "Infrared cameras in a hospital parking lot show clearly when someone is present at night. Investigators still cannot identify anyone, because the only lamp stands behind the people and their faces are in shadow. Which change would help MOST?",
+  "takeaway": "Infrared shows that someone is there; well-placed lighting lets a camera show who it is.",
+  "terms": [
+   {
+    "term": "CCTV",
+    "def": "Closed circuit television: a private network of cameras, usually recording to a central point."
+   },
+   {
+    "term": "Infrared camera",
+    "def": "A camera that detects infrared radiation and can see in darkness."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Add lamps angled to light faces evenly",
+    "correct": true,
+    "why": "Light levels and angles matter for recognizing faces. The cameras already detect presence, so better lighting solves the remaining problem and also discourages intruders."
+   },
+   {
+    "text": "Add motion detection to the cameras",
+    "correct": false,
+    "why": "Motion detection alerts staff when something moves. It answers whether someone is there, which the cameras already show, and not who it is."
+   },
+   {
+    "text": "Add microwave sensors around the lot",
+    "correct": false,
+    "why": "Microwave sensors detect movement over large areas. They produce no image, so they cannot help to identify a face."
+   },
+   {
+    "text": "Add storage to keep the video longer",
+    "correct": false,
+    "why": "Sending video from all cameras to one recorder with long retention helps when events are found late. It would only preserve more images with unusable faces."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-008-06",
+  "type": "mc",
+  "lesson": 8,
+  "at": "05:38",
+  "objective": "1.2",
+  "topic": "Badges and electronic locks",
+  "stem": "Equipment vanished from a research lab one evening. The lab door has a keypad with one code that all staff know, so nobody can tell who went in. Which replacement would have answered that question?",
+  "takeaway": "Individual credentials plus central logging show who opened a door and when.",
+  "terms": [
+   {
+    "term": "Electronic lock",
+    "def": "A lock that opens with a credential such as a badge and can record its use."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Electronic locks opened with each person's ID badge",
+    "correct": true,
+    "why": "A badge linked to electronic locks identifies its holder, and each use is written to a central database. Investigators could list who opened the door that evening."
+   },
+   {
+    "text": "A keypad lock with a longer code changed every month",
+    "correct": false,
+    "why": "A longer code that changes is harder to guess and shuts out former staff. It is still shared, so the lock cannot tell one person from another."
+   },
+   {
+    "text": "Photo ID badges worn on lanyards by all of the staff",
+    "correct": false,
+    "why": "Visible badges let people see at a glance who belongs in an area. Without a link to the lock, they leave no record of entry."
+   },
+   {
+    "text": "A pressure sensor on the floor just inside the lab door",
+    "correct": false,
+    "why": "A pressure sensor reports that someone stepped on it. It could show the time of entry but not the person's identity."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-008-07",
+  "type": "mc",
+  "lesson": 8,
+  "at": "02:40",
+  "objective": "1.2",
+  "topic": "Fence design",
+  "stem": "A power company wants a barrier around a substation. Patrols on the road must be able to see inside, and climbing over must be very difficult. Which design meets both needs?",
+  "takeaway": "Choose transparent or opaque by who needs to see through; use height and razor wire against climbing.",
+  "terms": [
+   {
+    "term": "Substation",
+    "def": "A site that changes the voltage of electricity for distribution."
+   },
+   {
+    "term": "Razor wire",
+    "def": "Wire with sharp edges placed on fences to stop climbing."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Tall chain-link fence with razor wire on top",
+    "correct": true,
+    "why": "Chain-link is a transparent fence, so patrols can see through it. The height and the razor wire make climbing difficult."
+   },
+   {
+    "text": "Tall solid-panel fence with razor wire on top",
+    "correct": false,
+    "why": "This opaque fence resists climbing equally well, but it hides the site from the patrols. It is preferred when outsiders should not see what is inside."
+   },
+   {
+    "text": "Waist-high chain-link fence with warning signs",
+    "correct": false,
+    "why": "It gives a clear view and marks the boundary, and the signs discourage some people. Anyone could step over it."
+   },
+   {
+    "text": "Tall solid-panel fence with motion detectors",
+    "correct": false,
+    "why": "The detectors would report an intruder, which adds detection. The panels still block the view, and nothing makes the top harder to cross."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-009-01",
+  "type": "pbq",
+  "lesson": 9,
+  "at": "00:17",
+  "objective": "1.2",
+  "topic": "Deception technologies",
+  "stem": "A security team is planning several traps. Select the deception technology that each plan describes.",
+  "takeaway": "One system is a honeypot, many are a honeynet, a baited document is a honeyfile, and trackable data is a honeytoken.",
+  "terms": [
+   {
+    "term": "API credentials",
+    "def": "A key or secret that lets a program use a service."
+   },
+   {
+    "term": "Decoy",
+    "def": "Something fake that is meant to attract an attacker."
+   }
+  ],
+  "kind": "fields",
+  "columns": [
+   "Technology"
+  ],
+  "rows": [
+   {
+    "label": "One fake server is placed online to study the automated attacks aimed at it",
+    "cells": [
+     {
+      "options": [
+       "Honeypot",
+       "Honeynet",
+       "Honeyfile",
+       "Honeytoken"
+      ],
+      "answer": "Honeypot",
+      "why": "It is a single decoy system that attracts attackers so their methods can be observed."
+     }
+    ]
+   },
+   {
+    "label": "Fake workstations, servers, routers and a firewall are linked into one environment",
+    "cells": [
+     {
+      "options": [
+       "Honeypot",
+       "Honeynet",
+       "Honeyfile",
+       "Honeytoken"
+      ],
+      "answer": "Honeynet",
+      "why": "Several decoys combined into an infrastructure look more believable."
+     }
+    ]
+   },
+   {
+    "label": "A document named passwords.txt sits on a file share and alerts the team when opened",
+    "cells": [
+     {
+      "options": [
+       "Honeypot",
+       "Honeynet",
+       "Honeyfile",
+       "Honeytoken"
+      ],
+      "answer": "Honeyfile",
+      "why": "It is a tempting fake file, and nobody has a valid reason to open it."
+     }
+    ]
+   },
+   {
+    "label": "Made-up API credentials are left in a public cloud share to see who tries them",
+    "cells": [
+     {
+      "options": [
+       "Honeypot",
+       "Honeynet",
+       "Honeyfile",
+       "Honeytoken"
+      ],
+      "answer": "Honeytoken",
+      "why": "It is traceable fake data that leads back to whoever took it."
+     }
+    ]
+   },
+   {
+    "label": "Email addresses that nobody uses are added to a customer table, and the web is watched for them",
+    "cells": [
+     {
+      "options": [
+       "Honeypot",
+       "Honeynet",
+       "Honeyfile",
+       "Honeytoken"
+      ],
+      "answer": "Honeytoken",
+      "why": "If the addresses appear elsewhere, the team knows which data was copied."
+     }
+    ]
+   }
+  ],
+  "notes": {
+   "Honeypot": "A single decoy system that attracts attackers and lets defenders observe their techniques.",
+   "Honeynet": "A network of decoys, including servers, workstations and network devices.",
+   "Honeyfile": "A fake file that looks valuable and raises an alert when someone opens it.",
+   "Honeytoken": "A piece of traceable fake data, such as credentials, email addresses, database records or cookies."
+  }
+ },
+ {
+  "id": "p-009-02",
+  "type": "mc",
+  "lesson": 9,
+  "at": "02:47",
+  "objective": "1.2",
+  "topic": "Responding to a honeyfile alert",
+  "stem": "At 02:10, a honeyfile named passwords.txt on a production file share is opened by a payroll clerk's account. The file holds only invented data. What should the analyst do FIRST?",
+  "takeaway": "Any access to a honeyfile is suspicious, because normal work never touches it.",
+  "terms": [
+   {
+    "term": "Production",
+    "def": "The live environment used for real business."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Treat it as a likely intrusion and investigate the clerk's account",
+    "correct": true,
+    "why": "No one has a business reason to open a honeyfile, so an alert is a strong sign of snooping or a stolen account. The account and the computer it used need investigation."
+   },
+   {
+    "text": "Close the alert as harmless because the file holds no real data",
+    "correct": false,
+    "why": "The value of a honeyfile is in the alert, not in its contents. Someone was searching for passwords, which matters even though the file is fake."
+   },
+   {
+    "text": "Reset all of the passwords that are listed inside the honeyfile",
+    "correct": false,
+    "why": "The listed passwords are invented and open nothing. Resetting would be right if a file with real credentials had been exposed."
+   },
+   {
+    "text": "Delete the honeyfile so that no other account is able to open it",
+    "correct": false,
+    "why": "Removing the file destroys a working detection tool and possible evidence. Deleting would be sensible for a real file that was left exposed."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-009-03",
+  "type": "mc",
+  "lesson": 9,
+  "at": "03:16",
+  "objective": "1.2",
+  "topic": "Tracing leaked data",
+  "stem": "A publisher gives the same subscriber list to three marketing partners, and copies keep appearing online. It wants to learn which partner is the source of the next leak. Which technique is BEST?",
+  "takeaway": "To trace data after it leaves your control, plant unique fake records in it.",
+  "terms": [
+   {
+    "term": "Subscriber list",
+    "def": "A table of customer contact details."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Put a different honeytoken in each partner's list",
+    "correct": true,
+    "why": "A honeytoken is traceable fake data. If each list contains its own invented subscriber, a leaked copy shows which partner's list it came from."
+   },
+   {
+    "text": "Put a honeypot on the network used by each partner",
+    "correct": false,
+    "why": "A honeypot is a decoy system for observing attacks. It would not reveal where a legitimately shared list was copied."
+   },
+   {
+    "text": "Record a different hash value for each partner's list",
+    "correct": false,
+    "why": "A hash verifies that a whole file is unchanged. A leaked copy that has been edited or cut would no longer match, and three identical lists would share the same hash."
+   },
+   {
+    "text": "Encrypt each partner's list with a different key",
+    "correct": false,
+    "why": "Encryption protects a list from outsiders while it is stored or sent. Each partner must decrypt it to use it, so a leaked plaintext copy would show no trace of the key."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-009-04",
+  "type": "mc",
+  "lesson": 9,
+  "at": "01:36",
+  "objective": "1.2",
+  "topic": "Making deception believable",
+  "stem": "Researchers notice that attackers leave their single decoy server within seconds, after finding no other systems around it. The researchers want to keep attackers busy for longer without exposing real systems. What should they do?",
+  "takeaway": "Attackers try to recognize traps, so defenders add realism, and a honeynet does that at network scale.",
+  "terms": [
+   {
+    "term": "Host",
+    "def": "Any computer or device on a network."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Build a honeynet with several decoy hosts and network devices",
+    "correct": true,
+    "why": "A honeynet surrounds the decoy with fake workstations, servers, routers and firewalls. The more realistic environment is harder to recognize as a trap."
+   },
+   {
+    "text": "Move the honeypot into the network that holds production servers",
+    "correct": false,
+    "why": "The attacker would find neighbors there, but they would be real ones. A compromised decoy could then be used to attack production."
+   },
+   {
+    "text": "Place honeytokens in the databases that customers use each day",
+    "correct": false,
+    "why": "Honeytokens help to trace stolen data. They would not make the lonely decoy server look more realistic."
+   },
+   {
+    "text": "Install the latest patches on the decoy to make it look maintained",
+    "correct": false,
+    "why": "Patching closes the weaknesses that attract attackers in the first place. It also leaves the decoy as isolated as before."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-010-01",
+  "type": "pbq",
+  "lesson": 10,
+  "at": "02:01",
+  "objective": "1.3",
+  "topic": "Change control process",
+  "stem": "A company is documenting how a normal production change moves through change control. Put the steps in order.",
+  "takeaway": "Request, analyze, approve, back up, implement, verify, document.",
+  "terms": [
+   {
+    "term": "Change control board (CAB)",
+    "def": "The group that reviews change requests and approves or rejects them."
+   },
+   {
+    "term": "Maintenance window",
+    "def": "An agreed period in which a change may be made."
+   }
+  ],
+  "kind": "order",
+  "steps": [
+   {
+    "text": "The owner submits a change request with the reason and scope",
+    "why": "The process begins with a formal request, so that everyone understands why the change is needed and what it covers."
+   },
+   {
+    "text": "The affected systems, impact and risk are analyzed from the request",
+    "why": "The analysis needs the scope from the form, and the board needs the analysis to decide."
+   },
+   {
+    "text": "The change control board reviews the analysis and approves the change",
+    "why": "The board weighs the risk of making the change against the risk of not making it."
+   },
+   {
+    "text": "At the start of the approved window, the technician takes a full backup",
+    "why": "The backup is taken just before the change, so it holds the latest working state."
+   },
+   {
+    "text": "The technician applies the change to production",
+    "why": "Work on production starts only after approval and backup."
+   },
+   {
+    "text": "The owner's users test the system and confirm that it works",
+    "why": "The owner is responsible for verifying the result after the change."
+   },
+   {
+    "text": "Diagrams and procedures are updated and the request is closed",
+    "why": "Documentation records the confirmed final state."
+   }
+  ]
+ },
+ {
+  "id": "p-010-02",
+  "type": "pbq",
+  "lesson": 10,
+  "at": "02:11",
+  "objective": "1.3",
+  "topic": "Reviewing a change request",
+  "stem": "You sit on the change control board and are reviewing the request below. Click the THREE entries that must be fixed before the change can be approved.",
+  "takeaway": "Check a request for reason, scope, all stakeholders, a low-impact window, testing, risk, backout and owner verification.",
+  "terms": [
+   {
+    "term": "Stakeholder",
+    "def": "Any person or department affected by a change."
+   },
+   {
+    "term": "Backout plan",
+    "def": "Documented steps that return a system to its state before the change."
+   },
+   {
+    "term": "Sandbox",
+    "def": "An isolated test environment that cannot affect production."
+   }
+  ],
+  "kind": "lines",
+  "lines": [
+   {
+    "text": "Requested by: Shipping and Receiving (application owner)",
+    "correct": false,
+    "why": "The owner of the application normally starts the request, so this is correct."
+   },
+   {
+    "text": "Reason: carrier requires a new label format from March 1",
+    "correct": false,
+    "why": "A clear reason tells everyone why the change is needed."
+   },
+   {
+    "text": "Scope: label software on 14 packing stations, plus the label database",
+    "correct": false,
+    "why": "The scope names exactly which systems will change."
+   },
+   {
+    "text": "Also reads the label database: Accounting (monthly shipment report)",
+    "correct": false,
+    "why": "Listing dependent users is good practice. It also shows that Accounting is affected."
+   },
+   {
+    "text": "Stakeholders informed: Shipping and Receiving only",
+    "correct": true,
+    "why": "Accounting reads the same database, so it is a stakeholder too. It must be informed and given a chance to comment."
+   },
+   {
+    "text": "Window: Tuesday 10:00-12:00 (packing stations run 07:00-18:00)",
+    "correct": true,
+    "why": "The window falls in the middle of working hours. It should move to a time when the stations are not in use."
+   },
+   {
+    "text": "Testing: none, the vendor describes the update as minor",
+    "correct": true,
+    "why": "Changes that look minor can still cause outages. The update should be tried in a sandbox that matches production."
+   },
+   {
+    "text": "Risk: medium, labels cannot be printed if the update fails",
+    "correct": false,
+    "why": "The request gives a risk level and says what could go wrong, which the board needs."
+   },
+   {
+    "text": "Backout: uninstall steps attached, full backup taken before starting",
+    "correct": false,
+    "why": "There is a documented way back and a backup in case the backout fails."
+   },
+   {
+    "text": "After the change: the owner prints and checks labels at each station",
+    "correct": false,
+    "why": "The owner verifies that everything works after the change, which is expected."
+   }
+  ],
+  "pick": 3
+ },
+ {
+  "id": "p-010-03",
+  "type": "mc",
+  "lesson": 10,
+  "at": "03:32",
+  "objective": "1.3",
+  "topic": "Ownership of a change",
+  "stem": "The customer service department requested an upgrade to its call-logging application. The change board approved it, and a server technician installed it last night. Who is responsible for confirming that the application now works properly?",
+  "takeaway": "Owners request and verify, the board approves, and technicians implement.",
+  "terms": [
+   {
+    "term": "Owner",
+    "def": "The person or department responsible for an application or its data."
+   }
+  ],
+  "choices": [
+   {
+    "text": "The customer service department",
+    "correct": true,
+    "why": "The department owns the application. The owner starts the request, is kept informed and tests the result, while IT makes the technical change."
+   },
+   {
+    "text": "The server technician",
+    "correct": false,
+    "why": "The technician performs the change and may run basic checks. The technician does not own the business process and is not the one who accepts the result."
+   },
+   {
+    "text": "The change control board",
+    "correct": false,
+    "why": "The board evaluates the risk and approves or rejects the request. It does not test individual applications after the work is done."
+   },
+   {
+    "text": "The application's vendor",
+    "correct": false,
+    "why": "The vendor supplies the software and support. It cannot judge whether the upgrade works with this department's data and tasks."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-010-04",
+  "type": "mc",
+  "lesson": 10,
+  "at": "04:27",
+  "objective": "1.3",
+  "topic": "Identifying stakeholders",
+  "stem": "The Shipping department owns the label application. A change will alter the layout of the label table; the server will not restart and no other table changes. Based on the exhibit, which departments besides Shipping are stakeholders in this change? (Choose TWO.)",
+  "exhibits": [
+   {
+    "title": "Database usage",
+    "text": "Application    Department        Server    Table      Access\nlabel-app      Shipping          db-srv2   labels     read/write\nship-report    Accounting        db-srv2   labels     read, nightly\ndriver-app     Delivery          db-srv2   labels     read, live\nweb-catalog    Marketing         db-srv2   products   read, live\nbadge-log      Facilities        db-srv2   badges     write\nhr-portal      Human Resources   hr-srv1   staff      read/write"
+   }
+  ],
+  "takeaway": "Stakeholders are found by following who uses the thing being changed, not by looking only at the requester.",
+  "terms": [
+   {
+    "term": "Table layout",
+    "def": "The columns and data types in a database table."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Accounting",
+    "correct": true,
+    "why": "Its shipment report reads the label table each night. A new layout could break the report, so Accounting is affected although it never prints a label."
+   },
+   {
+    "text": "Delivery",
+    "correct": true,
+    "why": "The driver app reads the label table live, so a layout change could stop deliveries. Delivery should have a say in the timing."
+   },
+   {
+    "text": "Marketing",
+    "correct": false,
+    "why": "Its web catalog uses the same server but a different table. It would be a stakeholder if the server were restarted or the products table changed."
+   },
+   {
+    "text": "Human Resources",
+    "correct": false,
+    "why": "The HR portal runs on its own server and database, so this change does not touch it. HR would be a stakeholder in a change to hr-srv1."
+   },
+   {
+    "text": "Facilities",
+    "correct": false,
+    "why": "The badge system only writes to its own table on the same server. It would be affected by an outage of the server, but none is planned."
+   }
+  ],
+  "pick": 2
+ },
+ {
+  "id": "p-010-05",
+  "type": "mc",
+  "lesson": 10,
+  "at": "03:01",
+  "objective": "1.3",
+  "topic": "Analyzing risk of a change",
+  "stem": "A travel agency's board is deciding whether to patch its booking server during the busiest week of the year. The patch fixes a vulnerability that attackers are already using. Which comparison should drive the decision?",
+  "takeaway": "Doing nothing is also a choice with risk. Compare it with the risk of making the change.",
+  "terms": [
+   {
+    "term": "Vulnerability",
+    "def": "A weakness that an attacker can use."
+   },
+   {
+    "term": "Impact analysis",
+    "def": "Working out what a change, or the lack of it, could affect."
+   }
+  ],
+  "choices": [
+   {
+    "text": "The risk of applying the patch against the risk of leaving it off",
+    "correct": true,
+    "why": "Both choices carry risk. A patch can break something, but not patching leaves a vulnerability open that attackers are using, so the board must weigh the two."
+   },
+   {
+    "text": "The length of the patch job against the length of the change window",
+    "correct": false,
+    "why": "This helps with scheduling once the change is approved. It does not say whether the change is worth making."
+   },
+   {
+    "text": "The number of affected servers against the number of technicians",
+    "correct": false,
+    "why": "This matters when planning resources for the work. It ignores what could go wrong with or without the patch."
+   },
+   {
+    "text": "The age of the patch request against the other requests in the queue",
+    "correct": false,
+    "why": "Queue order is reasonable for routine requests of equal importance. A vulnerability under active attack should not simply wait its turn."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-010-06",
+  "type": "mc",
+  "lesson": 10,
+  "at": "08:57",
+  "objective": "1.3",
+  "topic": "Backout plan and backup",
+  "stem": "During an upgrade, a hotel's reservation system stops working. The team follows its backout plan, but the uninstaller fails halfway and leaves a mix of old and new files. What will let the team return to the state before the change MOST reliably?",
+  "takeaway": "Plan a backout, and take a full backup before the change in case the backout fails.",
+  "terms": [
+   {
+    "term": "Uninstaller",
+    "def": "A program that removes installed software."
+   }
+  ],
+  "choices": [
+   {
+    "text": "The full backup taken right before the change",
+    "correct": true,
+    "why": "A complete backup is the safety net when the change and the backout both fail. It restores the system as it was just before the work began."
+   },
+   {
+    "text": "The sandbox copy that was used to test the upgrade",
+    "correct": false,
+    "why": "A sandbox is for testing safely before production. Its copy lacks the latest reservations and may already contain the upgrade."
+   },
+   {
+    "text": "The change request that lists the original scope",
+    "correct": false,
+    "why": "The request says what was planned and approved. It holds no system files or data that could be restored."
+   },
+   {
+    "text": "The vendor's newest installer for the application",
+    "correct": false,
+    "why": "A new installer may fix the software, but it moves the system forward to another version. It does not bring back the earlier files and data."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-010-07",
+  "type": "mc",
+  "lesson": 10,
+  "at": "07:47",
+  "objective": "1.3",
+  "topic": "Sandbox testing",
+  "stem": "An upgrade has passed every functional test in a sandbox that matches production. Policy says that a failed change must be reversed within one hour. Which activity should still be done in the sandbox before the production change?",
+  "takeaway": "Use the sandbox to test the change and the way back.",
+  "terms": [
+   {
+    "term": "Functional test",
+    "def": "A check that software does what it is supposed to do."
+   },
+   {
+    "term": "Load test",
+    "def": "A test of how a system behaves under heavy use."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Carry out the documented backout steps and time them",
+    "correct": true,
+    "why": "The upgrade is proven, but the way back is not. Testing the backout in the sandbox shows whether it works and whether it fits in one hour."
+   },
+   {
+    "text": "Repeat the same functional tests and compare the results",
+    "correct": false,
+    "why": "Repeating tests can expose unstable behavior. Here it would add little, since the open question is whether the change can be reversed in time."
+   },
+   {
+    "text": "Run a vulnerability scan and record the open findings",
+    "correct": false,
+    "why": "A scan can show whether the new version brings in known weaknesses. It does not address the reversal requirement in the policy."
+   },
+   {
+    "text": "Measure how the upgrade performs with many users at once",
+    "correct": false,
+    "why": "A load test is useful when capacity is a concern. It gives no information about returning to the old version."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-010-08",
+  "type": "mc",
+  "lesson": 10,
+  "at": "10:06",
+  "objective": "1.3",
+  "topic": "Change freeze",
+  "stem": "A toy retailer freezes all production systems from November 15 to January 2. On December 5, a manager asks for a point-of-sale update that adds a new sales report. What should the change team do?",
+  "takeaway": "During a freeze, changes that are not urgent wait, however small or well timed they are.",
+  "terms": [
+   {
+    "term": "Change freeze",
+    "def": "A period when no changes to production are allowed."
+   },
+   {
+    "term": "Point of sale",
+    "def": "The system that processes purchases in a store."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Schedule the update for a window after January 2",
+    "correct": true,
+    "why": "The freeze protects the busiest season, and a new report is not urgent. The request can go through normal change control when the freeze ends."
+   },
+   {
+    "text": "Schedule the update for 03:00, when the stores are closed",
+    "correct": false,
+    "why": "Off-hours work reduces disruption and is a good choice in normal times. A freeze covers every hour, because a failure could still affect the next day's sales."
+   },
+   {
+    "text": "Install the update in one store as a limited pilot",
+    "correct": false,
+    "why": "A pilot limits the damage if something goes wrong. It is still a change to a production system during the freeze."
+   },
+   {
+    "text": "Process the update as an emergency change request",
+    "correct": false,
+    "why": "Emergency procedures are for urgent problems such as an outage or an attack in progress. A reporting feature does not qualify."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-011-01",
+  "type": "mc",
+  "lesson": 11,
+  "at": "00:49",
+  "objective": "1.3",
+  "topic": "Allow list and deny list",
+  "stem": "Kiosk computers at an airport run the same three applications all year. The security team wants to stop every other program, including malware nobody has seen before, from starting. Which technical change is BEST?",
+  "takeaway": "Allow list: only named programs run. Deny list: everything except named programs runs.",
+  "terms": [
+   {
+    "term": "Kiosk",
+    "def": "A public computer limited to a few tasks."
+   },
+   {
+    "term": "Signature",
+    "def": "A known pattern that identifies a specific piece of malware."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Create an application allow list",
+    "correct": true,
+    "why": "An allow list permits only the programs that are named and blocks everything else. With three fixed applications it is easy to maintain, and unknown malware is blocked by default."
+   },
+   {
+    "text": "Create an application deny list",
+    "correct": false,
+    "why": "A deny list lets everything run except named programs. It suits users who need flexibility, but a program nobody has seen before would not be on the list."
+   },
+   {
+    "text": "Update anti-malware signatures hourly",
+    "correct": false,
+    "why": "Signature-based anti-malware works like a very large deny list. Frequent updates shorten the gap, but new malware can run until a signature exists."
+   },
+   {
+    "text": "Remove local administrator rights",
+    "correct": false,
+    "why": "This stops many installations and system changes. Users can often still start programs that do not need administrator rights."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-011-02",
+  "type": "mc",
+  "lesson": 11,
+  "at": "01:57",
+  "objective": "1.3",
+  "topic": "Restricted activities",
+  "stem": "A technician has an approved two-hour window to upgrade printer drivers and finishes in 40 minutes. A colleague asks her to update the PDF reader on the same computers while the window is open. What should she do?",
+  "takeaway": "An approved window belongs to one approved scope, not to anything that fits in the time.",
+  "terms": [
+   {
+    "term": "Scope",
+    "def": "The exact systems and actions covered by a change approval."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Have the PDF update submitted as a separate change request",
+    "correct": true,
+    "why": "Approval covers only the scope in the change document. The PDF reader is not needed to complete the driver upgrade, so it needs its own review."
+   },
+   {
+    "text": "Install the PDF update, since the window has already been approved",
+    "correct": false,
+    "why": "The board approved a specific change, not free use of the time. An unreviewed update could cause problems that nobody planned for."
+   },
+   {
+    "text": "Install the PDF update on one computer to see whether it is safe",
+    "correct": false,
+    "why": "Testing first is a good habit, but it belongs in a sandbox. A user's computer is production, and the change is not approved."
+   },
+   {
+    "text": "Install the PDF update and add it to the driver change afterward",
+    "correct": false,
+    "why": "Adding it later hides the fact that nobody assessed its risk. Recording extra work is acceptable only when policy allows it and the work is needed to finish the approved change."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-011-03",
+  "type": "mc",
+  "lesson": 11,
+  "at": "02:28",
+  "objective": "1.3",
+  "topic": "Expanding scope",
+  "stem": "While upgrading printer drivers, a technician finds that the new driver works only if one line in a local configuration file is changed. The request did not mention this. Company policy lets technicians make minor edits that are required to complete an approved change, as long as they are recorded. What should he do?",
+  "takeaway": "Scope may grow only as far as the documented process allows, and the growth must be recorded.",
+  "terms": [
+   {
+    "term": "Configuration file",
+    "def": "A file that holds a program's settings."
+   },
+   {
+    "term": "Driver",
+    "def": "Software that lets an operating system use a device."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Edit the file, finish the upgrade and record the extra step",
+    "correct": true,
+    "why": "The edit is small, it is required for the approved goal and policy permits it. Recording it keeps the documentation accurate."
+   },
+   {
+    "text": "Back out the upgrade and submit a new request for the file edit",
+    "correct": false,
+    "why": "This is right when the extra work is large, risky or not covered by policy. Here the policy already gives him authority to continue."
+   },
+   {
+    "text": "Edit the file, finish the upgrade and leave the request unchanged",
+    "correct": false,
+    "why": "The edit is allowed, but the policy requires a record. An undocumented change makes later troubleshooting harder."
+   },
+   {
+    "text": "Install the driver now and request the file edit for another day",
+    "correct": false,
+    "why": "The driver does not work without the edit, so users would be unable to print until the second change was approved."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-011-04",
+  "type": "mc",
+  "lesson": 11,
+  "at": "03:55",
+  "objective": "1.3",
+  "topic": "Avoiding downtime",
+  "stem": "An emergency dispatch service runs around the clock on a primary system with an identical secondary. It needs an application upgrade with almost no downtime and a very quick way back if the new version misbehaves. Which approach is BEST?",
+  "takeaway": "For 24/7 services, move users to one system while you change the other, and keep one unchanged for fallback.",
+  "terms": [
+   {
+    "term": "Primary and secondary",
+    "def": "Two matching systems, where one can take over from the other."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Switch users to the secondary, upgrade the primary, then switch back",
+    "correct": true,
+    "why": "Users keep working during the upgrade. If the new version has a problem, they are pointed to the secondary again, which has not been changed."
+   },
+   {
+    "text": "Upgrade both systems together in the quietest hour, then test them",
+    "correct": false,
+    "why": "This makes the window short, but the service is down during the work. With both systems changed, there is no untouched system to return to."
+   },
+   {
+    "text": "Upgrade the primary in place at night and keep the secondary powered off",
+    "correct": false,
+    "why": "The secondary stays unchanged, but users lose service while the primary is upgraded. This suits an office that closes at night."
+   },
+   {
+    "text": "Take a full backup, upgrade the primary and restore it if a test fails",
+    "correct": false,
+    "why": "A backup is a necessary safety net. Restoring can take hours, which is too slow for this service, and the upgrade itself causes downtime."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-011-05",
+  "type": "mc",
+  "lesson": 11,
+  "at": "05:12",
+  "objective": "1.3",
+  "topic": "Service restart",
+  "stem": "An administrator changes a setting for the web server daemon on a busy Linux host that also runs a mail service. The documentation says that the daemon reads its settings only when it starts. Which action applies the change with the LEAST disruption?",
+  "takeaway": "Restart the smallest thing that loads the change: application, service, operating system, then hardware.",
+  "terms": [
+   {
+    "term": "Daemon",
+    "def": "A background service on Linux or Unix."
+   },
+   {
+    "term": "Kernel",
+    "def": "The core of an operating system."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Restart the web server daemon",
+    "correct": true,
+    "why": "Only the web service stops for a moment, and it reads the new setting when it starts. The mail service keeps running."
+   },
+   {
+    "text": "Reboot the operating system",
+    "correct": false,
+    "why": "A reboot would also apply the setting, but it stops every service on the host. It is needed for changes such as a new kernel."
+   },
+   {
+    "text": "Power cycle the physical host",
+    "correct": false,
+    "why": "Turning the machine off and on takes longest and stops everything. It is a last step when a system does not respond."
+   },
+   {
+    "text": "Ask users to reopen their browsers",
+    "correct": false,
+    "why": "Closing and reopening an application applies updates to that application on the user's computer. It does not affect a service on the server."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-011-06",
+  "type": "pbq",
+  "lesson": 11,
+  "at": "07:31",
+  "objective": "1.3",
+  "topic": "Dependencies",
+  "stem": "A technician must install a new reporting plug-in for the firewall management system. Use the dependency table to put the work in order.",
+  "exhibits": [
+   {
+    "title": "Dependency table",
+    "text": "Component                  Requires\nReporting plug-in 4.0      Management server 9.0\nManagement server 9.0      Firewall OS 7.2 on every firewall\nFirewall OS 7.2            Boot loader 3.1\nBoot loader 3.1            Verified configuration backup\nVersion documentation      All installations complete"
+   }
+  ],
+  "takeaway": "Follow each requirement back to the item that needs nothing else, then work forward.",
+  "terms": [
+   {
+    "term": "Dependency",
+    "def": "Something that must be in place before another component can be installed or run."
+   },
+   {
+    "term": "Boot loader",
+    "def": "Software that starts a device's operating system."
+   }
+  ],
+  "kind": "order",
+  "steps": [
+   {
+    "text": "Take and verify backups of the firewall configurations",
+    "why": "The boot loader update requires a verified backup, and nothing else is needed first."
+   },
+   {
+    "text": "Update the boot loader on all firewalls to 3.1",
+    "why": "It needs only the backup, and the new firewall OS cannot be installed without it."
+   },
+   {
+    "text": "Update the firewall OS on all firewalls to 7.2",
+    "why": "It requires boot loader 3.1. The new management server will work only with firewalls on this version."
+   },
+   {
+    "text": "Upgrade the management server to 9.0",
+    "why": "It requires all firewalls to run 7.2, so a dependency on other systems controls its place."
+   },
+   {
+    "text": "Install reporting plug-in 4.0",
+    "why": "It runs only on management server 9.0. This was the original goal of the change."
+   },
+   {
+    "text": "Record the new versions in the network documentation",
+    "why": "The final versions can be recorded only when all of the work is finished."
+   }
+  ]
+ },
+ {
+  "id": "p-011-07",
+  "type": "mc",
+  "lesson": 11,
+  "at": "06:18",
+  "objective": "1.3",
+  "topic": "Legacy applications",
+  "stem": "A factory depends on a 17-year-old scheduling application whose developer has closed. Nobody on the IT team understands it, and a note on the server says not to touch it. Management wants it brought into the normal support cycle. What should the team do FIRST?",
+  "takeaway": "Document a legacy system before you change it.",
+  "terms": [
+   {
+    "term": "Legacy application",
+    "def": "An old application that is still in use, often without support from its developer."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Document how the application is installed and how it works",
+    "correct": true,
+    "why": "Understanding comes before change. Good documentation reduces the risk, builds expertise in the team and lets others support the application."
+   },
+   {
+    "text": "Move the application to a server with a current operating system",
+    "correct": false,
+    "why": "A move may be a good later step. Doing it without knowing the application's dependencies could stop production."
+   },
+   {
+    "text": "Install all missing operating system patches on the server",
+    "correct": false,
+    "why": "Patching matters, but old applications can depend on old components. Without documentation and testing, the team could break it and have no way to repair it."
+   },
+   {
+    "text": "Exclude the application from the change management process",
+    "correct": false,
+    "why": "Many teams treat legacy systems this way out of fear. It keeps the application unsupported, which is what management wants to end."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-011-08",
+  "type": "mc",
+  "lesson": 11,
+  "at": "08:47",
+  "objective": "1.3",
+  "topic": "Updating documentation",
+  "stem": "During an outage, engineers lose an hour because the network diagram still shows a subnet that was removed in an approved change four months ago. Which requirement would have prevented this delay?",
+  "takeaway": "A change is not finished until the documentation matches the new environment.",
+  "terms": [
+   {
+    "term": "Subnet",
+    "def": "A range of IP addresses that forms a smaller section of a network."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Updating diagrams before a change can be closed",
+    "correct": true,
+    "why": "Every change makes some documentation out of date. Making the update part of the change process keeps diagrams and address lists accurate."
+   },
+   {
+    "text": "Posting each planned change on a shared calendar",
+    "correct": false,
+    "why": "A change calendar and emails warn people about upcoming work and possible downtime. They do not correct a diagram afterward."
+   },
+   {
+    "text": "Testing each change in a sandbox before approval",
+    "correct": false,
+    "why": "A sandbox shows whether a change works safely. This change worked; only the records were wrong."
+   },
+   {
+    "text": "Recording a backout plan with every change request",
+    "correct": false,
+    "why": "A backout plan is used to reverse a failed change. The subnet was removed on purpose, and nothing needed to be reversed."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-011-09",
+  "type": "mc",
+  "lesson": 11,
+  "at": "09:28",
+  "objective": "1.3",
+  "topic": "Version control",
+  "stem": "A router began dropping traffic at some point this week, and three engineers edited its configuration in that time. The team wants to see each edit, when it was made and by whom, and to return to any earlier version. Which practice provides this?",
+  "takeaway": "Version control tells you what changed, when and by whom, and lets you go back.",
+  "terms": [
+   {
+    "term": "Revision",
+    "def": "One saved version of a file or configuration."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Version control for configurations",
+    "correct": true,
+    "why": "Version control stores every revision with its details, so the team can compare versions and go back to a chosen one."
+   },
+   {
+    "text": "Nightly backups of configurations",
+    "correct": false,
+    "why": "A nightly backup can restore the configuration from a given night. It misses edits made between backups and does not say who made them."
+   },
+   {
+    "text": "A central change control calendar",
+    "correct": false,
+    "why": "A calendar shows when approved work is planned. It does not record the actual lines that were changed."
+   },
+   {
+    "text": "A sandbox with a matching router",
+    "correct": false,
+    "why": "A sandbox lets engineers test edits before using them in production. It keeps no history of the production configuration."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-012-01",
+  "type": "mc",
+  "lesson": 12,
+  "at": "00:01",
+  "objective": "1.4",
+  "topic": "Public key infrastructure",
+  "stem": "A manufacturer must issue digital certificates to 4,000 devices and later distribute, renew and revoke them. Which term covers the complete set of policies, procedures, hardware and software for this work?",
+  "takeaway": "The CA signs certificates; PKI is everything that makes the certificates usable and trustworthy.",
+  "terms": [
+   {
+    "term": "Digital certificate",
+    "def": "A signed file that connects a public key to a person, device or website."
+   },
+   {
+    "term": "Revoke",
+    "def": "To cancel a certificate before it expires."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Public key infrastructure",
+    "correct": true,
+    "why": "PKI is the whole arrangement for creating, distributing, managing, storing and revoking digital certificates. It links certificates to people and devices so they can be trusted."
+   },
+   {
+    "text": "Certificate authority",
+    "correct": false,
+    "why": "A CA creates and signs certificates and is a central part of the arrangement. The question asks for everything around it too, including policies and procedures."
+   },
+   {
+    "text": "Key management system",
+    "correct": false,
+    "why": "This tool manages many kinds of keys from one console, including SSH and disk encryption keys. It can support the work but is not the name for the full certificate framework."
+   },
+   {
+    "text": "Key escrow service",
+    "correct": false,
+    "why": "Escrow keeps copies of private keys so that data can be recovered later. It does not issue or revoke certificates."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-012-02",
+  "type": "mc",
+  "lesson": 12,
+  "at": "02:02",
+  "objective": "1.4",
+  "topic": "Scaling symmetric keys",
+  "stem": "Forty researchers want to exchange files using only symmetric encryption. Each pair must have its own secret key, so that no other member can read the pair's files. How many keys must be created and shared?",
+  "takeaway": "Symmetric keys for every pair: n(n-1)/2. Asymmetric keys: 2n.",
+  "terms": [
+   {
+    "term": "Symmetric encryption",
+    "def": "Encryption that uses the same key to encrypt and decrypt. Also called secret key or shared secret encryption."
+   }
+  ],
+  "choices": [
+   {
+    "text": "780",
+    "correct": true,
+    "why": "Each pair needs one key, so the number is n(n-1)/2 = 40 x 39 / 2 = 780. This fast growth is why symmetric encryption alone does not scale."
+   },
+   {
+    "text": "1,560",
+    "correct": false,
+    "why": "This is 40 x 39, which counts each pair twice. Both people in a pair use the same key, so the result must be divided by two."
+   },
+   {
+    "text": "80",
+    "correct": false,
+    "why": "This is the number of keys in an asymmetric system: 40 people with one public and one private key each. It would be right if the group used key pairs."
+   },
+   {
+    "text": "40",
+    "correct": false,
+    "why": "One secret key per person would mean giving that key to everyone who writes to the person. Those people could then read each other's files, which breaks the requirement."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-012-03",
+  "type": "mc",
+  "lesson": 12,
+  "at": "03:55",
+  "objective": "1.4",
+  "topic": "Encrypting for a recipient",
+  "stem": "Several suppliers send confidential price offers to Priya, a purchasing manager. Each supplier must be able to encrypt an offer so that only Priya can read it, even if a competitor intercepts it. Which key should a supplier use to encrypt?",
+  "takeaway": "For confidentiality, encrypt with the recipient's public key.",
+  "terms": [
+   {
+    "term": "Asymmetric encryption",
+    "def": "Encryption that uses a pair of mathematically related keys, one public and one private."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Priya's public key",
+    "correct": true,
+    "why": "Anyone can encrypt with a public key, and only the matching private key can decrypt. Competitors may have the same public key, but it does not let them read the offers."
+   },
+   {
+    "text": "Priya's private key",
+    "correct": false,
+    "why": "This key decrypts the offers and must stay with Priya. If suppliers had it, they could read each other's prices."
+   },
+   {
+    "text": "The supplier's private key",
+    "correct": false,
+    "why": "Encrypting a hash with one's own private key creates a digital signature. That would prove who sent the offer, but anyone with the supplier's public key could decrypt it, so it hides nothing."
+   },
+   {
+    "text": "The supplier's public key",
+    "correct": false,
+    "why": "Only the supplier's own private key could decrypt the offer. Priya would be unable to read it. She would use this key to send something confidential to the supplier."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-012-04",
+  "type": "mc",
+  "lesson": 12,
+  "at": "02:25",
+  "objective": "1.4",
+  "topic": "Combining symmetric and asymmetric encryption",
+  "stem": "A backup product encrypts large files with a symmetric key and uses asymmetric encryption only to protect that symmetric key. What is the MAIN reason for not using asymmetric encryption on the files themselves?",
+  "takeaway": "Symmetric for speed, asymmetric for exchanging keys and signing.",
+  "terms": [
+   {
+    "term": "Bulk data",
+    "def": "Large amounts of data, such as files, disks or network sessions."
+   },
+   {
+    "term": "Overhead",
+    "def": "Extra processing time and resources."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Asymmetric encryption needs far more processing for bulk data",
+    "correct": true,
+    "why": "Symmetric algorithms are fast and have little overhead. Products therefore encrypt the data with symmetric keys and use slower asymmetric encryption for small items such as keys."
+   },
+   {
+    "text": "Asymmetric encryption relies on algorithms that must be kept secret",
+    "correct": false,
+    "why": "Both kinds use algorithms that are public and well studied. Secrecy depends on the key, not on hiding the method."
+   },
+   {
+    "text": "Asymmetric encryption requires a secret to be shared beforehand",
+    "correct": false,
+    "why": "This describes symmetric encryption, where both sides need the same secret key. Avoiding that problem is a strength of asymmetric encryption."
+   },
+   {
+    "text": "Asymmetric encryption gives proof of origin but not confidentiality",
+    "correct": false,
+    "why": "It can do both: signatures give proof of origin, and encrypting with the recipient's public key gives confidentiality."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-012-05",
+  "type": "mc",
+  "lesson": 12,
+  "at": "07:45",
+  "objective": "1.4",
+  "topic": "Key escrow",
+  "stem": "An accountant leaves a firm. Three years of client files are encrypted with her public key, and her laptop with the private key has been wiped. Which measure, if it had been in place, would let the firm read the files now?",
+  "takeaway": "If the business may need to decrypt data without the user, it needs a controlled copy of the private key.",
+  "terms": [
+   {
+    "term": "Third party",
+    "def": "An outside organization that provides a service."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Key escrow",
+    "correct": true,
+    "why": "With key escrow, the firm or a trusted third party keeps copies of private keys. The firm could retrieve her key and decrypt the files."
+   },
+   {
+    "text": "Key rotation",
+    "correct": false,
+    "why": "Rotation replaces keys at intervals, which limits the harm of a stolen key. A new key does not decrypt files that were encrypted with the old one."
+   },
+   {
+    "text": "Key stretching",
+    "correct": false,
+    "why": "Stretching repeats a process such as hashing many times to slow down guessing. It protects passwords and does not recover lost keys."
+   },
+   {
+    "text": "Certificate revocation",
+    "correct": false,
+    "why": "Revocation announces that a certificate should no longer be trusted, which suits a departing employee. It does nothing to decrypt existing files."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-012-06",
+  "type": "mc",
+  "lesson": 12,
+  "at": "04:32",
+  "objective": "1.4",
+  "topic": "What a public key reveals",
+  "stem": "An attacker has Nora's public key, a message that was encrypted with it, and the name of the algorithm. The key length meets current standards. What can the attacker do with these items?",
+  "takeaway": "A public key can encrypt and verify. Only the private key can decrypt and sign.",
+  "terms": [
+   {
+    "term": "Ciphertext",
+    "def": "Encrypted, unreadable data."
+   },
+   {
+    "term": "Algorithm",
+    "def": "The mathematical method used to encrypt and decrypt."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Encrypt new messages that Nora can decrypt",
+    "correct": true,
+    "why": "Anyone with a public key can encrypt to its owner; that is its purpose. It gives no ability to read messages that already exist."
+   },
+   {
+    "text": "Decrypt the message with Nora's public key",
+    "correct": false,
+    "why": "Data encrypted with a public key can be decrypted only with the matching private key. The key that encrypted it cannot reverse the process."
+   },
+   {
+    "text": "Calculate Nora's private key from the public one",
+    "correct": false,
+    "why": "The keys are mathematically related, but with a proper key length there is no practical way to derive the private key from the public key."
+   },
+   {
+    "text": "Create a signature that verifies as Nora's own",
+    "correct": false,
+    "why": "Signing requires Nora's private key. Her public key can only check signatures that she made."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-012-07",
+  "type": "pbq",
+  "lesson": 12,
+  "at": "05:22",
+  "objective": "1.4",
+  "topic": "Handling a key pair",
+  "stem": "Lena set up her first key pair so that suppliers can send her encrypted files and check her signatures. She also needs to send them confidential files. Click the THREE entries in her activity log that are mistakes.",
+  "takeaway": "Share the public key freely; keep the private key protected, with approved escrow as the only exception.",
+  "terms": [
+   {
+    "term": "PGP and GPG",
+    "def": "Common programs that individuals use to create key pairs and to encrypt or sign files."
+   }
+  ],
+  "kind": "lines",
+  "lines": [
+   {
+    "text": "Generated the public and private keys together on her own laptop",
+    "correct": false,
+    "why": "Both keys are created in one process, and generating them locally means the private key never has to travel."
+   },
+   {
+    "text": "Posted her public key on the company website",
+    "correct": false,
+    "why": "A public key is meant to be available to everyone."
+   },
+   {
+    "text": "Emailed her private key to a supplier so it could encrypt files for her",
+    "correct": true,
+    "why": "The supplier needs only her public key to encrypt. With the private key it could read everything sent to her and sign in her name."
+   },
+   {
+    "text": "Set a strong password on the private key file",
+    "correct": false,
+    "why": "A password adds protection in case someone obtains the file."
+   },
+   {
+    "text": "Encrypted a confidential file for a supplier with her own public key",
+    "correct": true,
+    "why": "Only her own private key can decrypt that file, so the supplier cannot read it. She should have used the supplier's public key."
+   },
+   {
+    "text": "Signed a contract with her private key",
+    "correct": false,
+    "why": "This is the correct key for creating a digital signature."
+   },
+   {
+    "text": "Gave a copy of her private key to the company's escrow service, as policy requires",
+    "correct": false,
+    "why": "Escrow is a controlled exception that lets the company recover encrypted data."
+   },
+   {
+    "text": "Saved a copy of her private key without a password in the team's shared folder",
+    "correct": true,
+    "why": "Everyone with access to the folder could now decrypt her files and sign as her."
+   }
+  ],
+  "pick": 3
+ },
+ {
+  "id": "p-013-01",
+  "type": "pbq",
+  "lesson": 13,
+  "at": "00:26",
+  "objective": "1.4",
+  "topic": "Choosing an encryption technology",
+  "stem": "A consulting firm lists its encryption needs. Select the technology that BEST meets each one.",
+  "takeaway": "Decide first whether the data is stored or moving, then how much of it must be covered.",
+  "terms": [
+   {
+    "term": "Data at rest",
+    "def": "Data saved on a storage device."
+   },
+   {
+    "term": "Data in transit",
+    "def": "Data moving across a network."
+   },
+   {
+    "term": "NTFS",
+    "def": "The standard Windows file system."
+   },
+   {
+    "term": "Tunnel",
+    "def": "An encrypted path through another network."
+   }
+  ],
+  "kind": "fields",
+  "columns": [
+   "Technology"
+  ],
+  "rows": [
+   {
+    "label": "Everything on the drive of a Windows laptop must be unreadable if it is stolen",
+    "cells": [
+     {
+      "options": [
+       "BitLocker",
+       "FileVault",
+       "EFS",
+       "Transparent database encryption",
+       "Column-level encryption",
+       "HTTPS",
+       "IPsec VPN",
+       "SSL/TLS client VPN"
+      ],
+      "answer": "BitLocker",
+      "why": "It is the Windows feature for encrypting a full disk or volume."
+     }
+    ]
+   },
+   {
+    "label": "Everything on the drive of a macOS laptop must be unreadable if it is stolen",
+    "cells": [
+     {
+      "options": [
+       "BitLocker",
+       "FileVault",
+       "EFS",
+       "Transparent database encryption",
+       "Column-level encryption",
+       "HTTPS",
+       "IPsec VPN",
+       "SSL/TLS client VPN"
+      ],
+      "answer": "FileVault",
+      "why": "It is the full disk encryption feature of macOS."
+     }
+    ]
+   },
+   {
+    "label": "One folder on a Windows NTFS volume must be encrypted, but not the rest",
+    "cells": [
+     {
+      "options": [
+       "BitLocker",
+       "FileVault",
+       "EFS",
+       "Transparent database encryption",
+       "Column-level encryption",
+       "HTTPS",
+       "IPsec VPN",
+       "SSL/TLS client VPN"
+      ],
+      "answer": "EFS",
+      "why": "It encrypts individual files and folders on NTFS."
+     }
+    ]
+   },
+   {
+    "label": "All tables in a database must be encrypted in storage without changing the application",
+    "cells": [
+     {
+      "options": [
+       "BitLocker",
+       "FileVault",
+       "EFS",
+       "Transparent database encryption",
+       "Column-level encryption",
+       "HTTPS",
+       "IPsec VPN",
+       "SSL/TLS client VPN"
+      ],
+      "answer": "Transparent database encryption",
+      "why": "The database encrypts and decrypts with a symmetric key as data is stored and read."
+     }
+    ]
+   },
+   {
+    "label": "Staff search a customer table by name all day; only the tax number needs encryption",
+    "cells": [
+     {
+      "options": [
+       "BitLocker",
+       "FileVault",
+       "EFS",
+       "Transparent database encryption",
+       "Column-level encryption",
+       "HTTPS",
+       "IPsec VPN",
+       "SSL/TLS client VPN"
+      ],
+      "answer": "Column-level encryption",
+      "why": "Names stay searchable in plaintext without decryption, and the tax number is protected."
+     }
+    ]
+   },
+   {
+    "label": "Customers fill in forms on the firm's public website",
+    "cells": [
+     {
+      "options": [
+       "BitLocker",
+       "FileVault",
+       "EFS",
+       "Transparent database encryption",
+       "Column-level encryption",
+       "HTTPS",
+       "IPsec VPN",
+       "SSL/TLS client VPN"
+      ],
+      "answer": "HTTPS",
+      "why": "It encrypts traffic between a browser and a website, and visitors need no extra software."
+     }
+    ]
+   },
+   {
+    "label": "Two branch offices need a permanent encrypted link across the internet",
+    "cells": [
+     {
+      "options": [
+       "BitLocker",
+       "FileVault",
+       "EFS",
+       "Transparent database encryption",
+       "Column-level encryption",
+       "HTTPS",
+       "IPsec VPN",
+       "SSL/TLS client VPN"
+      ],
+      "answer": "IPsec VPN",
+      "why": "IPsec is the usual choice for connecting one site to another."
+     }
+    ]
+   },
+   {
+    "label": "A traveling employee's software must tunnel all laptop traffic to the head office",
+    "cells": [
+     {
+      "options": [
+       "BitLocker",
+       "FileVault",
+       "EFS",
+       "Transparent database encryption",
+       "Column-level encryption",
+       "HTTPS",
+       "IPsec VPN",
+       "SSL/TLS client VPN"
+      ],
+      "answer": "SSL/TLS client VPN",
+      "why": "Client software on one device commonly uses SSL/TLS to build the tunnel."
+     }
+    ]
+   }
+  ],
+  "notes": {
+   "BitLocker": "Full disk or volume encryption in Windows. Protects data at rest.",
+   "FileVault": "Full disk encryption in macOS. Protects data at rest.",
+   "EFS": "Encrypting File System: file and folder encryption built into NTFS on Windows.",
+   "Transparent database encryption": "Encrypts an entire database with a symmetric key without changes to applications. Everything read must be decrypted, which adds overhead.",
+   "Column-level encryption": "Encrypts selected columns only, so other columns stay fast to search.",
+   "HTTPS": "Web traffic protected by TLS between a browser and a server.",
+   "IPsec VPN": "An encrypted tunnel at the network layer, commonly used between two sites.",
+   "SSL/TLS client VPN": "An encrypted tunnel from one user's device to the organization."
+  }
+ },
+ {
+  "id": "p-013-02",
+  "type": "mc",
+  "lesson": 13,
+  "at": "03:03",
+  "objective": "1.4",
+  "topic": "Data at rest and data in transit",
+  "stem": "A lawyer's laptop uses full disk encryption. While working at a cafe, she uploads a contract to a site that uses plain HTTP, and someone on the Wi-Fi captures a readable copy. Why did the disk encryption not protect the contract?",
+  "takeaway": "Encryption at rest and encryption in transit solve different problems; most data needs both.",
+  "terms": [
+   {
+    "term": "HTTP",
+    "def": "The web protocol without encryption."
+   },
+   {
+    "term": "Full disk encryption",
+    "def": "Encryption of everything on a drive."
+   }
+  ],
+  "choices": [
+   {
+    "text": "It protects stored data, and the contract was sent as plaintext",
+    "correct": true,
+    "why": "Full disk encryption covers data at rest. When an application reads a file it is decrypted, so the network connection needs its own protection, such as HTTPS or a VPN."
+   },
+   {
+    "text": "It protects system files, and the contract was a user document",
+    "correct": false,
+    "why": "Full disk encryption covers everything on the volume, including user documents. Encrypting only chosen files is what EFS does."
+   },
+   {
+    "text": "It uses a symmetric key, and the attacker received the same key",
+    "correct": false,
+    "why": "Disk encryption does use a symmetric key, but the key stays on the laptop. The attacker did not need it, because the upload was not encrypted."
+   },
+   {
+    "text": "It was weakened, because the laptop had joined a public network",
+    "correct": false,
+    "why": "Joining a network does not change how the disk is encrypted. The drive stayed protected, while the traffic did not."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-013-03",
+  "type": "mc",
+  "lesson": 13,
+  "at": "04:03",
+  "objective": "1.4",
+  "topic": "Matching algorithms",
+  "stem": "A new VPN tunnel between two offices does not come up. Both firewalls can reach each other over the internet. Based on the exhibit, what should be corrected?",
+  "exhibits": [
+   {
+    "title": "VPN settings",
+    "text": "Setting              Site A           Site B\nLocal address        198.51.100.10    203.0.113.20\nPeer address         203.0.113.20     198.51.100.10\nEncryption           AES-256          3DES\nIntegrity            SHA-256          SHA-256\nKey exchange group   14               14\nPre-shared key       (matches)        (matches)"
+   }
+  ],
+  "takeaway": "Both ends of an encrypted conversation must agree on the algorithm.",
+  "terms": [
+   {
+    "term": "AES",
+    "def": "Advanced Encryption Standard, the current common symmetric algorithm."
+   },
+   {
+    "term": "3DES",
+    "def": "Triple DES: an outdated algorithm that applies the old Data Encryption Standard three times."
+   },
+   {
+    "term": "Key exchange group",
+    "def": "The set of numbers used by both sides in a Diffie-Hellman key exchange."
+   }
+  ],
+  "choices": [
+   {
+    "text": "The encryption setting",
+    "correct": true,
+    "why": "Site A offers AES-256 and Site B accepts only 3DES. Both sides must use the same algorithm, so Site B should be changed to AES-256, the stronger of the two."
+   },
+   {
+    "text": "The integrity setting",
+    "correct": false,
+    "why": "Both sites use SHA-256, so they can check that packets are unchanged. This would be the cause if the two values differed."
+   },
+   {
+    "text": "The peer address setting",
+    "correct": false,
+    "why": "Each site correctly lists the other site's address. The values are supposed to be opposites, not equal."
+   },
+   {
+    "text": "The key exchange group",
+    "correct": false,
+    "why": "Both sites use group 14, so they can build the same key material. A mismatch here would also stop the tunnel."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-013-04",
+  "type": "mc",
+  "lesson": 13,
+  "at": "06:23",
+  "objective": "1.4",
+  "topic": "Public algorithms, secret keys",
+  "stem": "A vendor says its storage product is safer than its rivals because its encryption algorithm is a company secret. Which response from the security team is MOST accurate?",
+  "takeaway": "Everyone may know how the lock works; only the key must be secret.",
+  "terms": [
+   {
+    "term": "Proprietary",
+    "def": "Owned by one company and often not published."
+   }
+  ],
+  "choices": [
+   {
+    "text": "A published algorithm is preferable, since experts can examine it",
+    "correct": true,
+    "why": "Openly studied algorithms such as AES earn trust because weaknesses would be found. Security should rest on keeping the key secret."
+   },
+   {
+    "text": "A secret algorithm is preferable, since attackers cannot study it",
+    "correct": false,
+    "why": "Secrecy may delay an attacker, but software can be analyzed and secrets leak. A hidden method may contain flaws that nobody outside has noticed."
+   },
+   {
+    "text": "A published algorithm is preferable, since its keys can be public",
+    "correct": false,
+    "why": "Publishing the method does not mean publishing the keys. Only the public key of an asymmetric pair may be shared; symmetric and private keys stay secret."
+   },
+   {
+    "text": "A secret algorithm is preferable, since it removes the need for a key",
+    "correct": false,
+    "why": "Encryption needs a key whether or not the method is known. If the method were the only secret, anyone who learned it could read all the data."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-013-05",
+  "type": "mc",
+  "lesson": 13,
+  "at": "08:28",
+  "objective": "1.4",
+  "topic": "Key length",
+  "stem": "An auditor sees that a company uses 128-bit AES keys for files and 3072-bit RSA keys for certificates. He asks why the two lengths are so different. Which explanation is correct?",
+  "takeaway": "Compare key lengths only within the same type of encryption; longer keys resist brute force better.",
+  "terms": [
+   {
+    "term": "RSA",
+    "def": "A widely used asymmetric algorithm based on large prime numbers."
+   },
+   {
+    "term": "Brute force",
+    "def": "Trying every possible key or password until one works."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Asymmetric keys must be much longer for similar strength",
+    "correct": true,
+    "why": "RSA relies on the mathematics of large prime numbers, which can be attacked faster than by trying every key. A key of about 3072 bits gives strength comparable to a 128-bit symmetric key."
+   },
+   {
+    "text": "Asymmetric keys are longer because they encrypt larger files",
+    "correct": false,
+    "why": "Large files are normally encrypted with symmetric keys because they are faster. RSA is used for small items such as keys and hashes."
+   },
+   {
+    "text": "Symmetric keys are shorter because each is used only once",
+    "correct": false,
+    "why": "Some symmetric keys are temporary, such as session keys, but file encryption keys may be used for years. Length depends on resistance to attack, not on how often a key is used."
+   },
+   {
+    "text": "Symmetric keys are shorter because brute force cannot affect them",
+    "correct": false,
+    "why": "Every key can be attacked by brute force in theory. A 128-bit key is considered safe because trying all the possible values would take far too long."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-013-06",
+  "type": "mc",
+  "lesson": 13,
+  "at": "08:53",
+  "objective": "1.4",
+  "topic": "Key stretching",
+  "stem": "A developer worries that a stolen password database could be cracked with fast hardware. She already adds a unique random value to each password before hashing. She now wants each individual guess to cost the attacker much more time. What should she add?",
+  "takeaway": "Salt makes each hash unique; stretching makes each guess slow.",
+  "terms": [
+   {
+    "term": "Hashing",
+    "def": "Turning data into a fixed-length value that cannot be reversed."
+   },
+   {
+    "term": "Precomputed table",
+    "def": "A prepared list of passwords and their hashes, such as a rainbow table."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Key stretching",
+    "correct": true,
+    "why": "Stretching repeats the hash many times, for example thousands of rounds. The attacker must repeat all of that work for every guess, which slows brute force."
+   },
+   {
+    "text": "Salting",
+    "correct": false,
+    "why": "A salt is the unique random value that she already uses. It makes identical passwords hash differently and defeats precomputed tables, but each guess is still quick."
+   },
+   {
+    "text": "Key escrow",
+    "correct": false,
+    "why": "Escrow stores copies of keys for later recovery. It is useful when encrypted data must stay accessible, and it does not slow password guessing."
+   },
+   {
+    "text": "Digital signing",
+    "correct": false,
+    "why": "A signature proves who created data and that it is unchanged. It could reveal tampering with the database, but not slow down guesses."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-014-01",
+  "type": "pbq",
+  "lesson": 14,
+  "at": "01:52",
+  "objective": "1.4",
+  "topic": "Session key transport",
+  "stem": "A client and a server set up a protected session by using asymmetric encryption to deliver a symmetric key. Put the steps in order.",
+  "takeaway": "Asymmetric encryption delivers the key, symmetric encryption protects the data, and the key is then thrown away.",
+  "terms": [
+   {
+    "term": "Session key",
+    "def": "A temporary symmetric key used for one session."
+   },
+   {
+    "term": "In-band",
+    "def": "Sent over the same network that carries the data."
+   },
+   {
+    "term": "Ephemeral",
+    "def": "Lasting only a short time."
+   }
+  ],
+  "kind": "order",
+  "steps": [
+   {
+    "text": "The client obtains the server's public key",
+    "why": "The client needs this key before it can encrypt anything for the server."
+   },
+   {
+    "text": "With that key available, the client generates a random session key",
+    "why": "The session key is a temporary symmetric key made for this session."
+   },
+   {
+    "text": "The client encrypts the session key with the server's public key",
+    "why": "Now only the holder of the server's private key can read it."
+   },
+   {
+    "text": "The client sends the encrypted session key across the network",
+    "why": "This is an in-band exchange, and it is safe because the session key is encrypted."
+   },
+   {
+    "text": "The server decrypts the session key with its private key",
+    "why": "Both sides now hold the same symmetric key."
+   },
+   {
+    "text": "Both sides encrypt the session's data with the shared session key",
+    "why": "Symmetric encryption is used here because it is fast."
+   },
+   {
+    "text": "The session ends and both sides discard the session key",
+    "why": "Session keys are ephemeral, so the next session gets a new one."
+   }
+  ]
+ },
+ {
+  "id": "p-014-02",
+  "type": "mc",
+  "lesson": 14,
+  "at": "02:20",
+  "objective": "1.4",
+  "topic": "Key agreement",
+  "stem": "Bob and Alice want to create the same symmetric key without sending it across the network, even in encrypted form. They have already exchanged public keys. Which keys does Bob combine to calculate it?",
+  "takeaway": "My private key plus your public key gives the same result as your private key plus my public key.",
+  "terms": [
+   {
+    "term": "Key exchange algorithm",
+    "def": "A method that lets two parties arrive at the same secret key over an insecure network."
+   },
+   {
+    "term": "Eavesdropper",
+    "def": "Someone who secretly listens to a conversation or network traffic."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Bob's private key and Alice's public key",
+    "correct": true,
+    "why": "Alice combines her private key with Bob's public key and gets the same result, because the keys are mathematically related. This is how Diffie-Hellman key exchange works."
+   },
+   {
+    "text": "Bob's public key and Alice's public key",
+    "correct": false,
+    "why": "Both public keys can be seen by anyone. If they were enough, an eavesdropper could calculate the symmetric key as well."
+   },
+   {
+    "text": "Bob's private key and Alice's private key",
+    "correct": false,
+    "why": "Bob should never have Alice's private key. Sending it to him would create a bigger risk than sending the symmetric key."
+   },
+   {
+    "text": "Bob's private key and Bob's public key",
+    "correct": false,
+    "why": "These are both Bob's, so nothing would connect the result to Alice. She would have no way to reach the same value."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-014-03",
+  "type": "mc",
+  "lesson": 14,
+  "at": "00:28",
+  "objective": "1.4",
+  "topic": "Out-of-band key exchange",
+  "stem": "Two administrators must share a pre-shared key for a new link between their offices. They suspect that someone is monitoring all of their internet traffic. Which method is an out-of-band exchange?",
+  "takeaway": "Out-of-band is about the channel, not about whether the key is encrypted.",
+  "terms": [
+   {
+    "term": "Pre-shared key",
+    "def": "A secret that is set up on both ends before a connection is made."
+   },
+   {
+    "term": "Out-of-band",
+    "def": "Through a different channel from the one used for the data."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Reading the key aloud in a call over the public telephone network",
+    "correct": true,
+    "why": "Out-of-band means using a channel other than the monitored network. A telephone call, a courier or a meeting in person all qualify."
+   },
+   {
+    "text": "Sending the key in two halves through separate email messages",
+    "correct": false,
+    "why": "Splitting the key makes it harder to notice, but both halves cross the same monitored internet connection. That is still in-band."
+   },
+   {
+    "text": "Encrypting the key with the other administrator's public key",
+    "correct": false,
+    "why": "This is a secure way to send a key across an untrusted network and is widely used. It is an in-band method, because the key still travels over the internet."
+   },
+   {
+    "text": "Placing the key in a cloud folder that both offices can open",
+    "correct": false,
+    "why": "Uploading and downloading the file uses the internet, so it is in-band. Permissions on the folder do not change the channel."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-014-04",
+  "type": "mc",
+  "lesson": 14,
+  "at": "02:09",
+  "objective": "1.4",
+  "topic": "Ephemeral session keys",
+  "stem": "A web service creates a new, unrelated session key for every connection and discards it afterward. An attacker who has recorded a month of encrypted traffic manages to obtain one session key. What can the attacker read?",
+  "takeaway": "Short-lived keys limit the damage: one key, one session.",
+  "terms": [
+   {
+    "term": "Certificate",
+    "def": "A signed file that connects a public key to its owner."
+   }
+  ],
+  "choices": [
+   {
+    "text": "The traffic of the one session that used the key",
+    "correct": true,
+    "why": "Each session has its own key, so one stolen key exposes one session. Limiting the damage in this way is the purpose of ephemeral keys."
+   },
+   {
+    "text": "All recorded sessions between that client and server",
+    "correct": false,
+    "why": "This would be true if the client and server used the same symmetric key each time. Here, every connection had a different one."
+   },
+   {
+    "text": "All later sessions until the certificate is renewed",
+    "correct": false,
+    "why": "A certificate's life has no effect on session keys. Each later session creates a new key that is unrelated to the stolen one."
+   },
+   {
+    "text": "All sessions, after deriving the server's private key",
+    "correct": false,
+    "why": "A symmetric session key does not reveal the server's private key. The session key is a separate temporary value."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-015-01",
+  "type": "pbq",
+  "lesson": 15,
+  "at": "00:01",
+  "objective": "1.4",
+  "topic": "Key storage technologies",
+  "stem": "A financial company is documenting where its cryptographic keys are created, stored and managed. Select the technology that each description fits.",
+  "takeaway": "One computer: TPM. A whole data center: HSM. Managing all keys: KMS. Separate privacy processor: secure enclave.",
+  "terms": [
+   {
+    "term": "Boot ROM",
+    "def": "Read-only code that a processor runs when it starts."
+   },
+   {
+    "term": "Key rotation",
+    "def": "Replacing keys with new ones at regular intervals."
+   }
+  ],
+  "kind": "fields",
+  "columns": [
+   "Technology"
+  ],
+  "rows": [
+   {
+    "label": "Chip on one PC's motherboard; creates and holds the BitLocker keys for that PC only",
+    "cells": [
+     {
+      "options": [
+       "TPM",
+       "HSM",
+       "Key management system",
+       "Secure enclave"
+      ],
+      "answer": "TPM",
+      "why": "It is standardized cryptographic hardware that serves a single computer."
+     }
+    ]
+   },
+   {
+    "label": "Clustered hardware appliances holding the private keys of 1,000 web servers",
+    "cells": [
+     {
+      "options": [
+       "TPM",
+       "HSM",
+       "Key management system",
+       "Secure enclave"
+      ],
+      "answer": "HSM",
+      "why": "It provides central, tamper-resistant key storage at data center scale."
+     }
+    ]
+   },
+   {
+    "label": "Console where SSH, TLS and BitLocker keys are linked to users and rotated automatically",
+    "cells": [
+     {
+      "options": [
+       "TPM",
+       "HSM",
+       "Key management system",
+       "Secure enclave"
+      ],
+      "answer": "Key management system",
+      "why": "It manages many kinds of keys throughout their life."
+     }
+    ]
+   },
+   {
+    "label": "Separate processor in a phone with its own boot ROM; encrypts data moving to and from memory",
+    "cells": [
+     {
+      "options": [
+       "TPM",
+       "HSM",
+       "Key management system",
+       "Secure enclave"
+      ],
+      "answer": "Secure enclave",
+      "why": "It is a security processor that works apart from the main CPU."
+     }
+    ]
+   },
+   {
+    "label": "Accelerator card that performs encryption in real time for the whole data center",
+    "cells": [
+     {
+      "options": [
+       "TPM",
+       "HSM",
+       "Key management system",
+       "Secure enclave"
+      ],
+      "answer": "HSM",
+      "why": "These devices can include dedicated hardware for fast cryptography."
+     }
+    ]
+   },
+   {
+    "label": "Report listing which keys are inactive and which certificates will expire soon",
+    "cells": [
+     {
+      "options": [
+       "TPM",
+       "HSM",
+       "Key management system",
+       "Secure enclave"
+      ],
+      "answer": "Key management system",
+      "why": "Logging and reporting on keys is one of its main functions."
+     }
+    ]
+   }
+  ],
+  "notes": {
+   "TPM": "Trusted Platform Module: hardware on a motherboard that generates random numbers and keys and stores keys unique to that computer.",
+   "HSM": "Hardware security module: a dedicated device for storing keys and performing fast cryptography for many systems, often in redundant clusters.",
+   "Key management system": "Software, on site or in the cloud, that creates, assigns, rotates and reports on keys from one console.",
+   "Secure enclave": "An isolated security processor in phones and computers with its own boot ROM, random number generator and built-in root keys."
+  }
+ },
+ {
+  "id": "p-015-02",
+  "type": "mc",
+  "lesson": 15,
+  "at": "00:32",
+  "objective": "1.4",
+  "topic": "Trusted Platform Module",
+  "stem": "A thief removes the BitLocker-encrypted drive from a stolen desktop and connects it to another computer. The drive does not unlock, although the thief did nothing to damage it. The desktop used its TPM to hold the key. Why does the drive stay locked?",
+  "takeaway": "A TPM ties the encryption key to a single machine, so a stolen drive is useless by itself.",
+  "terms": [
+   {
+    "term": "BitLocker",
+    "def": "The full disk encryption feature in Windows."
+   },
+   {
+    "term": "Recovery key",
+    "def": "A backup code that unlocks an encrypted drive when the normal method fails."
+   }
+  ],
+  "choices": [
+   {
+    "text": "The key is held in a chip on the original motherboard",
+    "correct": true,
+    "why": "The TPM stores keys that are tied to one computer. Without that chip, or a separate recovery key, the drive cannot be decrypted elsewhere."
+   },
+   {
+    "text": "The key is held in an area of the drive that has been locked",
+    "correct": false,
+    "why": "Moving the drive would bring such a key along, so it would be a weak design. The purpose of the TPM is to keep the key apart from the encrypted drive."
+   },
+   {
+    "text": "The key is held in the company's HSM in the data center",
+    "correct": false,
+    "why": "An HSM serves many systems, such as a group of web servers. The stem says that this desktop used its own TPM."
+   },
+   {
+    "text": "The key is held in the user account and needs the password",
+    "correct": false,
+    "why": "EFS links file encryption to a Windows user account. BitLocker with a TPM links the drive to the computer instead."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-015-03",
+  "type": "mc",
+  "lesson": 15,
+  "at": "03:01",
+  "objective": "1.4",
+  "topic": "Separating keys from data",
+  "stem": "An audit finds that a clinic's AES-256 database encryption key is saved in a file on the database server itself. The key has never been changed, and nobody can say who has used it. Which action resolves the findings BEST?",
+  "takeaway": "Do not store the key beside the lock: manage keys centrally, away from the data.",
+  "terms": [
+   {
+    "term": "AES-256",
+    "def": "The AES algorithm with a 256-bit key."
+   }
+  ],
+  "choices": [
+   {
+    "text": "Move the key to a central key management system",
+    "correct": true,
+    "why": "A key management system keeps keys separate from the data they protect. It can also rotate them automatically and log their use, which answers all three findings."
+   },
+   {
+    "text": "Encrypt the server's drive with full disk encryption",
+    "correct": false,
+    "why": "This protects the key file if the drive is stolen. While the server is running, the key and the data are still together, and there is no rotation or logging."
+   },
+   {
+    "text": "Replace the key with a longer key on the same server",
+    "correct": false,
+    "why": "AES-256 is already strong and has no longer key size. Anyone who gets into the server would find the new key beside the data."
+   },
+   {
+    "text": "Hand a copy of the key to an outside escrow provider",
+    "correct": false,
+    "why": "Escrow ensures that the key can be recovered if it is lost. The original would remain on the server, unchanged and unmonitored."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-015-04",
+  "type": "mc",
+  "lesson": 15,
+  "at": "01:04",
+  "objective": "1.4",
+  "topic": "Hardware security module",
+  "stem": "An online bank runs 600 web servers. Their private keys are stored as ordinary files, and the servers are slowed by constant cryptographic work. The bank wants central, tamper-resistant key storage and dedicated hardware to speed up the cryptography. What should it deploy?",
+  "takeaway": "Many servers, protected hardware and acceleration together point to an HSM.",
+  "terms": [
+   {
+    "term": "Tamper-resistant",
+    "def": "Built so that physical or logical attempts to extract secrets fail or are detected."
+   },
+   {
+    "term": "Cryptographic accelerator",
+    "def": "Hardware designed to perform encryption calculations quickly."
+   }
+  ],
+  "choices": [
+   {
+    "text": "A redundant cluster of HSMs",
+    "correct": true,
+    "why": "HSMs store keys for many systems in protected hardware and can use cryptographic accelerators. Clustering keeps them available if one unit fails."
+   },
+   {
+    "text": "A TPM in each web server",
+    "correct": false,
+    "why": "A TPM protects keys for the one machine that contains it. It is not central, and it is not designed to speed up large volumes of encryption."
+   },
+   {
+    "text": "A cloud key management console",
+    "correct": false,
+    "why": "A key management system handles creation, rotation and reports centrally. A console alone does not take over the web servers' heavy cryptographic work."
+   },
+   {
+    "text": "A secure enclave in each server",
+    "correct": false,
+    "why": "A secure enclave is a separate processor that protects data on one device, such as a phone. It does not provide central storage for hundreds of servers."
+   }
+  ],
+  "pick": 1
+ },
+ {
+  "id": "p-015-05",
+  "type": "mc",
+  "lesson": 15,
+  "at": "05:16",
+  "objective": "1.4",
+  "topic": "Secure enclave",
+  "stem": "A security team explains to staff why a phone's secure enclave can protect data even if the main operating system is compromised. Which TWO characteristics support that explanation? (Choose TWO.)",
+  "takeaway": "A secure enclave is isolated hardware: its own processor, boot ROM, random number generator and fixed root keys.",
+  "terms": [
+   {
+    "term": "Root key",
+    "def": "The first key that other keys are built on or protected by."
+   },
+   {
+    "term": "CPU",
+    "def": "The main processor of a device."
+   }
+  ],
+  "choices": [
+   {
+    "text": "It is a separate processor that starts from its own boot ROM",
+    "correct": true,
+    "why": "The enclave does not depend on the main CPU or its operating system to start or run. A compromise of the main system does not automatically reach it."
+   },
+   {
+    "text": "It holds built-in root keys that cannot be changed by software",
+    "correct": true,
+    "why": "These keys are set in the hardware and are the starting point for the phone's other cryptography. Malware cannot replace them."
+   },
+   {
+    "text": "It runs the phone's everyday apps so that the main CPU is isolated",
+    "correct": false,
+    "why": "Everyday apps run on the main CPU. The enclave does only security work, which keeps it small and separate."
+   },
+   {
+    "text": "It sends the phone's keys to a central console that rotates them",
+    "correct": false,
+    "why": "Central rotation and reporting are functions of a key management system. An enclave is meant to keep its keys inside the device."
+   },
+   {
+    "text": "It joins other units in a cluster so that keys survive a failure",
+    "correct": false,
+    "why": "Clustering for redundancy describes HSMs in a data center. A secure enclave serves a single device."
+   }
+  ],
+  "pick": 2
+ }
+]

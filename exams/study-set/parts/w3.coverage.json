@@ -1,0 +1,1124 @@
+{
+ "33": [
+  {
+   "concept": "Firmware is the embedded OS and only the manufacturer can update it",
+   "ids": [
+    "p-033-01"
+   ]
+  },
+  {
+   "concept": "IoT and embedded devices widen the attack surface",
+   "ids": [
+    "p-033-01"
+   ]
+  },
+  {
+   "concept": "EOL: sales stop but patches continue",
+   "ids": [
+    "p-033-02"
+   ]
+  },
+  {
+   "concept": "EOSL: security patches stop, replace first",
+   "ids": [
+    "p-033-02"
+   ]
+  },
+  {
+   "concept": "Paid extended support after EOSL",
+   "ids": [
+    "p-033-02"
+   ]
+  },
+  {
+   "concept": "Legacy platforms: weigh risk against business need",
+   "ids": [
+    "p-033-03"
+   ]
+  },
+  {
+   "concept": "Compensating controls for legacy: firewall rules and IPS signatures",
+   "ids": [
+    "p-033-03"
+   ]
+  },
+  {
+   "concept": "Manufacturers of embedded devices patch slowly (known flaw, no patch)",
+   "ids": [
+    "p-033-04"
+   ]
+  }
+ ],
+ "34": [
+  {
+   "concept": "VM escape: breaking isolation between VMs on a hypervisor",
+   "ids": [
+    "p-034-01"
+   ]
+  },
+  {
+   "concept": "Ordinary OS flaws (privilege escalation, command injection, information disclosure) also exist in VMs",
+   "ids": [
+    "p-034-01"
+   ]
+  },
+  {
+   "concept": "VM escape example: chain from browser to sandbox to kernel to hypervisor",
+   "ids": [
+    "p-034-02"
+   ]
+  },
+  {
+   "concept": "Resource reuse: data exposed through shared memory",
+   "ids": [
+    "p-034-03"
+   ]
+  },
+  {
+   "concept": "Overcommitted resources are shared by the hypervisor",
+   "ids": [
+    "p-034-03"
+   ]
+  },
+  {
+   "concept": "Fix for resource reuse is a hypervisor update",
+   "ids": [
+    "p-034-03"
+   ]
+  },
+  {
+   "concept": "Rapidly created VMs with varied configurations are hard to keep secure",
+   "ids": [
+    "p-034-04"
+   ]
+  },
+  {
+   "concept": "VMs need the same security best practices as physical systems",
+   "ids": [
+    "p-034-04"
+   ]
+  }
+ ],
+ "35": [
+  {
+   "concept": "Lack of MFA on the cloud management console",
+   "ids": [
+    "p-035-01"
+   ]
+  },
+  {
+   "concept": "Public cloud apps are exposed to DoS and DDoS from anywhere",
+   "ids": [
+    "p-035-02"
+   ]
+  },
+  {
+   "concept": "Weak or misconfigured authentication exposes cloud data",
+   "ids": [
+    "p-035-02"
+   ]
+  },
+  {
+   "concept": "Directory traversal on cloud web servers",
+   "ids": [
+    "p-035-02"
+   ]
+  },
+  {
+   "concept": "XSS through missing input validation",
+   "ids": [
+    "p-035-02"
+   ]
+  },
+  {
+   "concept": "SQL injection against cloud data",
+   "ids": [
+    "p-035-02"
+   ]
+  },
+  {
+   "concept": "Remote code execution on unpatched systems",
+   "ids": [
+    "p-035-03"
+   ]
+  },
+  {
+   "concept": "Log4j and Spring Cloud Function: patch application components too",
+   "ids": [
+    "p-035-03"
+   ]
+  },
+  {
+   "concept": "Unpatched cloud systems with CVSS 7 or higher",
+   "ids": [
+    "p-035-04"
+   ]
+  },
+  {
+   "concept": "Out-of-bounds write can lead to code execution or a crash",
+   "ids": [
+    "p-035-05"
+   ]
+  }
+ ],
+ "36": [
+  {
+   "concept": "Service providers with access to data are a supply chain risk",
+   "ids": [
+    "p-036-01"
+   ]
+  },
+  {
+   "concept": "Ongoing security audits written into the provider contract",
+   "ids": [
+    "p-036-01"
+   ]
+  },
+  {
+   "concept": "Target breach: HVAC vendor access plus an unsegmented network",
+   "ids": [
+    "p-036-02"
+   ]
+  },
+  {
+   "concept": "Non-IT suppliers can also provide access",
+   "ids": [
+    "p-036-02"
+   ]
+  },
+  {
+   "concept": "Counterfeit hardware in the supply chain",
+   "ids": [
+    "p-036-03"
+   ]
+  },
+  {
+   "concept": "Use a small group of trusted vendors",
+   "ids": [
+    "p-036-03"
+   ]
+  },
+  {
+   "concept": "SolarWinds: malicious code added before signing",
+   "ids": [
+    "p-036-04"
+   ]
+  },
+  {
+   "concept": "A valid signature proves origin and integrity, not safety",
+   "ids": [
+    "p-036-04"
+   ]
+  },
+  {
+   "concept": "Supply chain compromises can go undetected for months",
+   "ids": [
+    "p-036-04"
+   ]
+  },
+  {
+   "concept": "Digital signature validation when installing software",
+   "ids": [
+    "p-036-05"
+   ]
+  },
+  {
+   "concept": "Automatic updates require trust in the publisher",
+   "ids": [
+    "p-036-06"
+   ]
+  },
+  {
+   "concept": "Open source can still receive malicious changes",
+   "ids": [
+    "p-036-06"
+   ]
+  },
+  {
+   "concept": "Every step of the supply chain can be attacked",
+   "ids": [
+    "p-036-07"
+   ]
+  },
+  {
+   "concept": "Treat new hardware as untrusted until verified",
+   "ids": [
+    "p-036-07"
+   ]
+  }
+ ],
+ "37": [
+  {
+   "concept": "Open permissions on cloud storage expose data",
+   "ids": [
+    "p-037-01"
+   ]
+  },
+  {
+   "concept": "Attackers search for open data during reconnaissance",
+   "ids": [
+    "p-037-01"
+   ]
+  },
+  {
+   "concept": "Telnet, FTP, SMTP, IMAP and HTTP send data in the clear",
+   "ids": [
+    "p-037-02"
+   ]
+  },
+  {
+   "concept": "Use the secure versions of protocols (SSH, SFTP, HTTPS, IMAPS)",
+   "ids": [
+    "p-037-02"
+   ]
+  },
+  {
+   "concept": "Default credentials on devices",
+   "ids": [
+    "p-037-03"
+   ]
+  },
+  {
+   "concept": "Mirai botnet uses a list of default logins",
+   "ids": [
+    "p-037-03"
+   ]
+  },
+  {
+   "concept": "Open ports give outsiders access and should be limited",
+   "ids": [
+    "p-037-04"
+   ]
+  },
+  {
+   "concept": "Complex firewall rule sets need periodic audits",
+   "ids": [
+    "p-037-04"
+   ]
+  },
+  {
+   "concept": "Unsecured root or administrator accounts with weak passwords",
+   "ids": [
+    "p-037-05"
+   ]
+  },
+  {
+   "concept": "Limit the number of privileged accounts and elevate only when needed",
+   "ids": [
+    "p-037-05"
+   ]
+  },
+  {
+   "concept": "Packet captures reveal whether traffic is encrypted (Wall of Sheep)",
+   "ids": [
+    "p-037-06"
+   ]
+  }
+ ],
+ "38": [
+  {
+   "concept": "Jailbreaking (iOS) and rooting (Android)",
+   "ids": [
+    "p-038-01"
+   ]
+  },
+  {
+   "concept": "Jailbreaking or rooting circumvents MDM controls",
+   "ids": [
+    "p-038-01"
+   ]
+  },
+  {
+   "concept": "Sideloading apps from outside the app store",
+   "ids": [
+    "p-038-02"
+   ]
+  },
+  {
+   "concept": "Malicious apps and MDM restrictions on app sources",
+   "ids": [
+    "p-038-02"
+   ]
+  },
+  {
+   "concept": "Acceptable use policy as an administrative control for mobile devices",
+   "ids": [
+    "p-038-03"
+   ]
+  },
+  {
+   "concept": "Mobile devices are small, mobile, always connected and hold sensitive data",
+   "ids": [
+    "p-038-04"
+   ]
+  }
+ ],
+ "39": [
+  {
+   "concept": "Zero-day: exploited while the vendor is unaware and no patch exists",
+   "ids": [
+    "p-039-01"
+   ]
+  },
+  {
+   "concept": "Undiscovered vulnerabilities exist in all software",
+   "ids": [
+    "p-039-01"
+   ]
+  },
+  {
+   "concept": "Patches, scans and signatures cannot stop unknown flaws",
+   "ids": [
+    "p-039-02"
+   ]
+  },
+  {
+   "concept": "Researchers and attackers race to find vulnerabilities; attackers do not tell the vendor",
+   "ids": [
+    "p-039-03"
+   ]
+  }
+ ],
+ "40": [
+  {
+   "concept": "Drive-by downloads",
+   "ids": [
+    "p-040-01"
+   ]
+  },
+  {
+   "concept": "Malware needs a way to run: email links, pop-ups, web pages",
+   "ids": [
+    "p-040-01"
+   ]
+  },
+  {
+   "concept": "Offline backups are the defence against ransomware",
+   "ids": [
+    "p-040-02"
+   ]
+  },
+  {
+   "concept": "Ransomware encrypts user data but leaves the OS running",
+   "ids": [
+    "p-040-03"
+   ]
+  },
+  {
+   "concept": "Attackers profit because data has value; key is sold for cryptocurrency",
+   "ids": [
+    "p-040-03"
+   ]
+  },
+  {
+   "concept": "Malware types work together: worm, then backdoor, then more malware",
+   "ids": [
+    "p-040-04"
+   ]
+  },
+  {
+   "concept": "Keep the OS and applications patched to block malware",
+   "ids": [
+    "p-040-05"
+   ]
+  },
+  {
+   "concept": "Anti-malware depends on current signatures",
+   "ids": [
+    "p-040-05"
+   ]
+  }
+ ],
+ "41": [
+  {
+   "concept": "Virus needs user action to start; worm does not",
+   "ids": [
+    "p-041-01"
+   ]
+  },
+  {
+   "concept": "Worms spread at network speed",
+   "ids": [
+    "p-041-01"
+   ]
+  },
+  {
+   "concept": "Virus types: program, boot sector, script, macro",
+   "ids": [
+    "p-041-02"
+   ]
+  },
+  {
+   "concept": "Fileless virus runs in memory and evades file-based antivirus",
+   "ids": [
+    "p-041-03"
+   ]
+  },
+  {
+   "concept": "Fileless persistence through a registry autostart entry",
+   "ids": [
+    "p-041-03"
+   ]
+  },
+  {
+   "concept": "WannaCry: worm using EternalBlue that installs a backdoor and ransomware",
+   "ids": [
+    "p-041-04"
+   ]
+  },
+  {
+   "concept": "Firewalls and IPS can stop worm propagation",
+   "ids": [
+    "p-041-05"
+   ]
+  },
+  {
+   "concept": "Antivirus watches executables and depends on updated signatures",
+   "ids": [
+    "p-041-06"
+   ]
+  }
+ ],
+ "42": [
+  {
+   "concept": "Spyware: monitors browsing, shows ads, steals data, affiliate fraud",
+   "ids": [
+    "p-042-01"
+   ]
+  },
+  {
+   "concept": "Spyware arrives through fake security software, peer-to-peer downloads and links",
+   "ids": [
+    "p-042-01"
+   ]
+  },
+  {
+   "concept": "Anti-malware tools can find and remove spyware, but a known good backup is the reliable recovery",
+   "ids": [
+    "p-042-02"
+   ]
+  },
+  {
+   "concept": "Bloatware: preinstalled by the manufacturer for payment",
+   "ids": [
+    "p-042-03"
+   ]
+  },
+  {
+   "concept": "Bloatware concerns: storage, performance and vulnerabilities",
+   "ids": [
+    "p-042-03"
+   ]
+  },
+  {
+   "concept": "Bloatware removal order: OS list, own uninstaller, third-party tool last",
+   "ids": [
+    "p-042-04"
+   ]
+  }
+ ],
+ "43": [
+  {
+   "concept": "Keyloggers capture keystrokes, clipboard, screenshots and chats",
+   "ids": [
+    "p-043-01"
+   ]
+  },
+  {
+   "concept": "Encryption does not protect keyboard input",
+   "ids": [
+    "p-043-01"
+   ]
+  },
+  {
+   "concept": "Logic bomb: triggered by a date or event, often from an insider",
+   "ids": [
+    "p-043-02"
+   ]
+  },
+  {
+   "concept": "Logic bombs have no antivirus signature",
+   "ids": [
+    "p-043-02"
+   ]
+  },
+  {
+   "concept": "Defences against logic bombs: file monitoring, change procedures and least privilege",
+   "ids": [
+    "p-043-03"
+   ]
+  },
+  {
+   "concept": "Rootkit hides in the kernel and is invisible to antivirus and process lists",
+   "ids": [
+    "p-043-04"
+   ]
+  },
+  {
+   "concept": "Secure Boot verifies the OS signature at startup",
+   "ids": [
+    "p-043-05"
+   ]
+  },
+  {
+   "concept": "Remote access Trojan (DarkComet) gives remote control",
+   "ids": [
+    "p-043-06"
+   ]
+  },
+  {
+   "concept": "Logic bomb example: scheduled wipe of bank ATMs",
+   "ids": [
+    "p-043-06"
+   ]
+  },
+  {
+   "concept": "Trojan horse: disguised as useful software",
+   "ids": [
+    "p-043-06"
+   ]
+  },
+  {
+   "concept": "Rootkit-specific removal tools",
+   "ids": [
+    "p-043-07"
+   ]
+  }
+ ],
+ "44": [
+  {
+   "concept": "RFID badge cloning is quick and cheap",
+   "ids": [
+    "p-044-01"
+   ]
+  },
+  {
+   "concept": "Multi-factor authentication defeats a cloned badge",
+   "ids": [
+    "p-044-02"
+   ]
+  },
+  {
+   "concept": "Environmental attacks: power, HVAC and fire suppression",
+   "ids": [
+    "p-044-03"
+   ]
+  },
+  {
+   "concept": "Physical brute force against doors and windows",
+   "ids": [
+    "p-044-04"
+   ]
+  },
+  {
+   "concept": "Physical access allows an attacker to bypass the operating system",
+   "ids": [
+    "p-044-05"
+   ]
+  }
+ ],
+ "45": [
+  {
+   "concept": "Accidental DoS: switching loop without spanning tree, bandwidth use, water damage",
+   "ids": [
+    "p-045-01"
+   ]
+  },
+  {
+   "concept": "Amplification: small requests, large responses (DNS, NTP, ICMP)",
+   "ids": [
+    "p-045-02"
+   ]
+  },
+  {
+   "concept": "DoS motives: competitive advantage and distraction",
+   "ids": [
+    "p-045-03"
+   ]
+  },
+  {
+   "concept": "DNS amplification DDoS process with spoofed source and open resolvers",
+   "ids": [
+    "p-045-04"
+   ]
+  },
+  {
+   "concept": "DDoS uses botnets under one controller",
+   "ids": [
+    "p-045-05"
+   ]
+  },
+  {
+   "concept": "Asymmetric threat: few resources against a large target",
+   "ids": [
+    "p-045-05"
+   ]
+  },
+  {
+   "concept": "Open resolvers are the misconfiguration behind DNS amplification",
+   "ids": [
+    "p-045-06"
+   ]
+  },
+  {
+   "concept": "DoS by overload versus DoS by exploiting a vulnerability",
+   "ids": [
+    "p-045-07"
+   ]
+  }
+ ],
+ "46": [
+  {
+   "concept": "Hosts file modification overrides DNS on one client",
+   "ids": [
+    "p-046-01"
+   ]
+  },
+  {
+   "concept": "Domain hijacking through the registrar account",
+   "ids": [
+    "p-046-02"
+   ]
+  },
+  {
+   "concept": "Brazil bank example: all domains redirected at the registrar",
+   "ids": [
+    "p-046-02"
+   ]
+  },
+  {
+   "concept": "DNS poisoning by changing records on the DNS server",
+   "ids": [
+    "p-046-03"
+   ]
+  },
+  {
+   "concept": "Client DNS caching delays the effect of a poisoned record",
+   "ids": [
+    "p-046-03"
+   ]
+  },
+  {
+   "concept": "Typosquatting variants: misspelling, missing or extra letter, different TLD",
+   "ids": [
+    "p-046-04"
+   ]
+  },
+  {
+   "concept": "Intercepting DNS queries on-path and returning false answers",
+   "ids": [
+    "p-046-05"
+   ]
+  },
+  {
+   "concept": "Ways registrar accounts are taken: brute force, social engineering, leaked credentials",
+   "ids": [
+    "p-046-06"
+   ]
+  },
+  {
+   "concept": "URL hijacking and its purposes: ads, sale, competitor, phishing, malware",
+   "ids": [
+    "p-046-07"
+   ]
+  }
+ ],
+ "47": [
+  {
+   "concept": "Deauthentication attack: DoS using unprotected management frames",
+   "ids": [
+    "p-047-01"
+   ]
+  },
+  {
+   "concept": "Attacker needs the MAC address of the target device",
+   "ids": [
+    "p-047-01"
+   ]
+  },
+  {
+   "concept": "Newer 802.11 standards protect management frames",
+   "ids": [
+    "p-047-02"
+   ]
+  },
+  {
+   "concept": "Which management frames are protected and which remain in the clear",
+   "ids": [
+    "p-047-03"
+   ]
+  },
+  {
+   "concept": "RF jamming lowers the signal-to-noise ratio for everyone",
+   "ids": [
+    "p-047-04"
+   ]
+  },
+  {
+   "concept": "Jamming types: constant, random, legitimate frames, reactive",
+   "ids": [
+    "p-047-04"
+   ]
+  },
+  {
+   "concept": "Fox hunt with directional antenna and attenuator",
+   "ids": [
+    "p-047-05"
+   ]
+  },
+  {
+   "concept": "Wireless jamming requires the attacker to be nearby",
+   "ids": [
+    "p-047-05"
+   ]
+  },
+  {
+   "concept": "Unintentional interference from microwaves and lights",
+   "ids": [
+    "p-047-06"
+   ]
+  }
+ ],
+ "48": [
+  {
+   "concept": "ARP poisoning: on-path attack on the local subnet",
+   "ids": [
+    "p-048-01"
+   ]
+  },
+  {
+   "concept": "On-path attacker can view and change traffic without the victims noticing",
+   "ids": [
+    "p-048-01"
+   ]
+  },
+  {
+   "concept": "ARP has no authentication or encryption",
+   "ids": [
+    "p-048-02"
+   ]
+  },
+  {
+   "concept": "ARP poisoning requires the attacker to be on the same subnet",
+   "ids": [
+    "p-048-02"
+   ]
+  },
+  {
+   "concept": "On-path browser attack: malware as a proxy on the victim's device",
+   "ids": [
+    "p-048-03"
+   ]
+  },
+  {
+   "concept": "Network encryption does not stop an on-path browser attack",
+   "ids": [
+    "p-048-03"
+   ]
+  },
+  {
+   "concept": "Normal ARP request and reply process with caching",
+   "ids": [
+    "p-048-04"
+   ]
+  },
+  {
+   "concept": "Both the client and the router are poisoned in an ARP on-path attack",
+   "ids": [
+    "p-048-04"
+   ]
+  }
+ ],
+ "49": [
+  {
+   "concept": "Pass the hash: replaying a captured username and hash",
+   "ids": [
+    "p-049-01"
+   ]
+  },
+  {
+   "concept": "Per-session salt or nonce prevents replay",
+   "ids": [
+    "p-049-02"
+   ]
+  },
+  {
+   "concept": "Session hijacking with a stolen session ID",
+   "ids": [
+    "p-049-03"
+   ]
+  },
+  {
+   "concept": "Prevent session hijacking with end-to-end HTTPS",
+   "ids": [
+    "p-049-04"
+   ]
+  },
+  {
+   "concept": "VPN to a concentrator protects only part of the path",
+   "ids": [
+    "p-049-04"
+   ]
+  },
+  {
+   "concept": "Replay is not itself an on-path attack",
+   "ids": [
+    "p-049-05"
+   ]
+  },
+  {
+   "concept": "Ways to collect replay data: tap, ARP poisoning, malware",
+   "ids": [
+    "p-049-05"
+   ]
+  },
+  {
+   "concept": "Cookies store session data, are not executable, and are a privacy risk",
+   "ids": [
+    "p-049-06"
+   ]
+  },
+  {
+   "concept": "XSS and header capture tools can steal session IDs",
+   "ids": [
+    "p-049-06"
+   ]
+  }
+ ],
+ "50": [
+  {
+   "concept": "Layered defence against malicious code: anti-malware, firewall, patches, training",
+   "ids": [
+    "p-050-01"
+   ]
+  },
+  {
+   "concept": "Malicious code comes in many forms (executables, scripts, macros, Trojans)",
+   "ids": [
+    "p-050-01"
+   ]
+  },
+  {
+   "concept": "XSS example: injected JavaScript on a checkout page steals cards",
+   "ids": [
+    "p-050-02"
+   ]
+  },
+  {
+   "concept": "SMBv1 vulnerability allowed arbitrary code execution (WannaCry)",
+   "ids": [
+    "p-050-03"
+   ]
+  },
+  {
+   "concept": "SQL injection example: breach of a whole database",
+   "ids": [
+    "p-050-04"
+   ]
+  },
+  {
+   "concept": "Malicious code versus social engineering, default credentials and misconfiguration",
+   "ids": [
+    "p-050-05"
+   ]
+  }
+ ],
+ "51": [
+  {
+   "concept": "Injection types: SQL, HTML, XML, LDAP",
+   "ids": [
+    "p-051-01"
+   ]
+  },
+  {
+   "concept": "Buffer overflow: input exceeds the reserved memory",
+   "ids": [
+    "p-051-02"
+   ]
+  },
+  {
+   "concept": "Useful buffer overflows are hard to find; most crash the application",
+   "ids": [
+    "p-051-02"
+   ]
+  },
+  {
+   "concept": "Horizontal privilege escalation: user A reaches user B's access",
+   "ids": [
+    "p-051-03"
+   ]
+  },
+  {
+   "concept": "DEP limits where code can execute",
+   "ids": [
+    "p-051-04"
+   ]
+  },
+  {
+   "concept": "ASLR randomizes memory locations",
+   "ids": [
+    "p-051-04"
+   ]
+  },
+  {
+   "concept": "CSRF: the site trusts the user's browser (one-click attack, session riding)",
+   "ids": [
+    "p-051-05"
+   ]
+  },
+  {
+   "concept": "Anti-forgery cryptographic tokens stop CSRF",
+   "ids": [
+    "p-051-06"
+   ]
+  },
+  {
+   "concept": "Directory traversal: reading files outside the web root with ../",
+   "ids": [
+    "p-051-07"
+   ]
+  },
+  {
+   "concept": "Traversal can come from misconfiguration, web server software or the application",
+   "ids": [
+    "p-051-07"
+   ]
+  },
+  {
+   "concept": "Privilege escalation to administrator or SYSTEM",
+   "ids": [
+    "p-051-08"
+   ]
+  },
+  {
+   "concept": "Mitigate privilege escalation by patching first, then updating anti-malware",
+   "ids": [
+    "p-051-08"
+   ]
+  },
+  {
+   "concept": "Win32k elevation of privilege example",
+   "ids": [
+    "p-051-08"
+   ]
+  },
+  {
+   "concept": "Client-side code versus server-side code",
+   "ids": [
+    "p-051-09"
+   ]
+  },
+  {
+   "concept": "Missing input validation enables injection and overflow attacks",
+   "ids": [
+    "p-051-09"
+   ]
+  },
+  {
+   "concept": "Cross-site requests are normal web behaviour",
+   "ids": [
+    "p-051-10"
+   ]
+  }
+ ],
+ "52": [
+  {
+   "concept": "Birthday attack and the birthday probability",
+   "ids": [
+    "p-052-01"
+   ]
+  },
+  {
+   "concept": "Hash collision: two inputs, one hash",
+   "ids": [
+    "p-052-01"
+   ]
+  },
+  {
+   "concept": "Larger hash output reduces collisions",
+   "ids": [
+    "p-052-02"
+   ]
+  },
+  {
+   "concept": "MD5 collisions and the forged CA certificate",
+   "ids": [
+    "p-052-03"
+   ]
+  },
+  {
+   "concept": "SSL stripping: on-path plus downgrade, HTTP to the victim and HTTPS to the server",
+   "ids": [
+    "p-052-04"
+   ]
+  },
+  {
+   "concept": "Downgrade attack forces weaker or no encryption",
+   "ids": [
+    "p-052-05"
+   ]
+  },
+  {
+   "concept": "Cryptographic algorithms are public and tested; the key is what must stay secret",
+   "ids": [
+    "p-052-06"
+   ]
+  },
+  {
+   "concept": "Poor implementation is usually the weakest link in cryptography",
+   "ids": [
+    "p-052-07"
+   ]
+  },
+  {
+   "concept": "SSL stripping depends on an initial HTTP request",
+   "ids": [
+    "p-052-08"
+   ]
+  }
+ ],
+ "53": [
+  {
+   "concept": "Password spraying: common passwords on many accounts, avoiding lockout",
+   "ids": [
+    "p-053-01"
+   ]
+  },
+  {
+   "concept": "Offline brute force avoids lockouts",
+   "ids": [
+    "p-053-02"
+   ]
+  },
+  {
+   "concept": "Online brute force is slow and triggers lockouts",
+   "ids": [
+    "p-053-02"
+   ]
+  },
+  {
+   "concept": "Never store passwords in plaintext; stop using applications that do",
+   "ids": [
+    "p-053-03"
+   ]
+  },
+  {
+   "concept": "Hashes are fixed-length, one-way, and very different for different inputs",
+   "ids": [
+    "p-053-04"
+   ]
+  },
+  {
+   "concept": "Brute force tries every combination and compares hashes",
+   "ids": [
+    "p-053-05"
+   ]
+  },
+  {
+   "concept": "Long passwords and strong hashing slow brute force attacks",
+   "ids": [
+    "p-053-06"
+   ]
+  }
+ ]
+}

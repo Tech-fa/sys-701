@@ -1,0 +1,26 @@
+{
+ "39": [
+  {
+   "concept": "CVE list identifies published vulnerabilities",
+   "ids": [
+    "p-039-04"
+   ]
+  }
+ ],
+ "87": [
+  {
+   "concept": "Actionable reports; devices not in compliance",
+   "ids": [
+    "p-087-09"
+   ]
+  }
+ ],
+ "115": [
+  {
+   "concept": "NDA types by number of parties; BPA purpose",
+   "ids": [
+    "p-115-05"
+   ]
+  }
+ ]
+}

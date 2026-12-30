@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<style>
+:root{--bg:#f4f5f7;--card:#fff;--ink:#1b2330;--soft:#5a6475;--line:#d9dee6;--accent:#1f5fbf;--accent-ink:#fff;--tint:#e9f0fb;--ok:#17703f;--ok-bg:#e6f5ec;--bad:#ab2a2a;--bad-bg:#fbeaea;--flag:#9a6200;--mono:#f0f2f5;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#12161c;--card:#1b212a;--ink:#e6eaf0;--soft:#9ba6b7;--line:#323b48;--accent:#7eb0ff;--accent-ink:#0d1420;--tint:#22304a;--ok:#6fd49b;--ok-bg:#17301f;--bad:#ff9b9b;--bad-bg:#3a1f21;--flag:#f0b95a;--mono:#12171e;color-scheme:dark}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer}
+button:disabled{cursor:default}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;padding:10px 20px}
+header h1{font-size:16px;margin:0}
+#stat{color:var(--soft);font-size:14px;font-variant-numeric:tabular-nums}
+#clock{font-weight:700;font-size:20px;font-variant-numeric:tabular-nums}
+#clock.low{color:var(--bad)}
+.sp{flex:1}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:8px 14px}
+.btn:hover:not(:disabled){border-color:var(--accent)}
+.btn:disabled{opacity:.45}
+.main{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:600}
+#wrap{display:grid;grid-template-columns:290px minmax(0,1fr);gap:24px;max-width:1240px;margin:0 auto;padding:20px}
+#wrap.solo{grid-template-columns:minmax(0,820px);justify-content:center}
+aside{position:sticky;top:76px;align-self:start;max-height:calc(100vh - 96px);overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+aside label{display:block;font-size:13px;color:var(--soft);margin-bottom:10px}
+aside select{display:block;width:100%;margin-top:3px;padding:7px;border:1px solid var(--line);border-radius:7px;background:var(--card)}
+aside h2{font-size:13px;margin:16px 0 4px;color:var(--soft)}
+.lesson{display:flex;width:100%;gap:8px;text-align:left;border:0;background:none;padding:5px 7px;border-radius:6px;font-size:14px;line-height:1.35}
+.lesson:hover,.lesson[aria-current]{background:var(--tint)}
+.lesson span:first-child{flex:1}
+.lesson span:last-child{color:var(--soft);font-variant-numeric:tabular-nums}
+.nums{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.num{min-width:34px;height:32px;padding:0 6px;border:1px solid var(--line);border-radius:7px;background:var(--card);font-size:13px;font-variant-numeric:tabular-nums}
+.num.ans{background:var(--tint);border-color:var(--accent)}
+.num.ok{background:var(--ok-bg);border-color:var(--ok);color:var(--ok)}
+.num.bad{background:var(--bad-bg);border-color:var(--bad);color:var(--bad)}
+.num.flag{box-shadow:inset 0 -4px 0 var(--flag)}
+.num[aria-current]{outline:2px solid var(--ink);outline-offset:1px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+.meta{color:var(--soft);font-size:14px;margin:0 0 10px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.stem{font-size:18px;margin:0 0 16px;white-space:pre-line}
+.ask{font-size:14px;color:var(--soft);margin:0 0 10px}
+.ex{margin:0 0 16px;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.ex figcaption{padding:6px 12px;font-size:13px;font-weight:600;border-bottom:1px solid var(--line)}
+.ex pre{margin:0;padding:12px;background:var(--mono);overflow-x:auto;font:13px/1.55 ui-monospace,Menlo,Consolas,monospace}
+.opt{border:1px solid var(--line);border-radius:9px;margin-bottom:10px;overflow:hidden}
+.opt>button{display:flex;gap:12px;width:100%;text-align:left;background:none;border:0;padding:12px 14px}
+.opt>button:hover:not(:disabled){background:var(--tint)}
+.opt.sel{border-color:var(--accent);background:var(--tint)}
+.opt b{min-width:18px}
+.opt.ok,.cell.ok{border-color:var(--ok);background:var(--ok-bg)}
+.opt.bad,.cell.bad{border-color:var(--bad);background:var(--bad-bg)}
+.why{margin:0;padding:0 14px 12px 44px;font-size:15px}
+.tag{font-weight:700}
+.ok .tag,.tag.ok{color:var(--ok)}.bad .tag,.tag.bad{color:var(--bad)}
+.mono .opt>button{font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin-bottom:8px;font-size:15px}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--soft)}
+td select{width:100%;min-width:130px;padding:8px;border:1px solid var(--line);border-radius:7px;background:var(--card)}
+.cell{border:1px solid var(--line);border-radius:8px;padding:8px 10px;min-width:150px}
+.cell p{margin:4px 0 0;font-size:14px}
+.steps{list-style:none;margin:0;padding:0}
+.steps li{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:9px;padding:9px 12px;margin-bottom:8px;background:var(--card)}
+.steps li>span{flex:1}
+.steps li.ok{border-color:var(--ok);background:var(--ok-bg)}
+.steps li.bad{border-color:var(--bad);background:var(--bad-bg)}
+.steps p{margin:4px 0 0;font-size:14px}
+.steps .btn{padding:4px 10px}
+.verdict{font-size:18px;font-weight:700;margin:20px 0 6px}
+.learn{border-top:1px solid var(--line);margin-top:18px;padding-top:4px}
+.learn h3{font-size:15px;margin:16px 0 6px}
+.learn p{margin:0 0 8px}
+dl{margin:0}dt{font-weight:600}dd{margin:0 0 8px;color:var(--ink)}
+a{color:var(--accent)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;align-items:center}
+.msg{color:var(--bad);margin:10px 0 0}
+.big{font-size:44px;font-weight:700;margin:0;line-height:1.2;font-variant-numeric:tabular-nums}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;min-width:110px}
+.bar i{display:block;height:100%;background:var(--accent)}
+#ask{margin-top:16px;padding:16px 24px}
+#ask h2{font-size:15px;margin:0 0 6px}
+#ask form{display:flex;gap:10px}
+#ask input{flex:1;min-width:0;font:inherit;color:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+#ask .line{margin:0 0 8px;white-space:pre-wrap;overflow-wrap:anywhere}
+#ask .note{font-size:14px;color:var(--soft);margin:8px 0 0}
+kbd{font:12px ui-monospace,monospace;border:1px solid var(--line);border-radius:4px;padding:1px 5px}
+@media(max-width:860px){#wrap{grid-template-columns:minmax(0,1fr);padding:12px}aside{position:static;max-height:230px;order:-1}.card{padding:16px}.why{padding-left:14px}header{padding:8px 12px}}
+</style>
+</head>
+<body>
+<header><a href="../site/index.html" id="home" hidden>All exams</a><h1>__TITLE__</h1><span id="stat"></span><span class="sp"></span><span id="clock" role="timer" hidden></span><button class="btn" id="finish" hidden>Finish exam</button><button class="btn" id="reset" hidden>Start over</button></header>
+<div id="wrap"><aside id="side"></aside><main id="main"></main></div>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const X = JSON.parse(document.getElementById("data").textContent);
+const Q = X.questions, MOCK = X.mode === "mock", KEY = "secplus-study:" + X.mode, LIMIT = 90 * 60e3;
+const DOM = {1:"General security concepts",2:"Threats, vulnerabilities, mitigations",3:"Security architecture",4:"Security operations",5:"Program management and oversight"};
+const $ = id => document.getElementById(id), L = "ABCDE";
+const h = (tag, props = {}, ...kids) => {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (v == null || v === false) continue;
+    if (k.startsWith("on")) n.addEventListener(k.slice(2), v);
+    else if (k in n && k !== "list") n[k] = v; else n.setAttribute(k, v === true ? "" : v);
+  }
+  n.append(...kids.flat(Infinity).filter(k => k != null && k !== false)); return n;
+};
+const fresh = () => ({cur: Q[0].id, a: {}, flags: {}, dom: "", status: "", order: "course", start: null, end: null, history: []});
+let S = fresh(), msg = "", timer = null;
+try { S = Object.assign(fresh(), JSON.parse(localStorage.getItem(KEY) || "{}")); } catch {}
+Q.forEach((q, i) => { q.n = i + 1; q.d = q.objective[0]; const a = S.a[q.id]; if (a && a.h !== q.h) delete S.a[q.id]; });
+if (!Q.some(q => q.id === S.cur)) S.cur = Q[0].id;
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} };
+const A = q => S.a[q.id];
+const setV = (q, v) => { S.a[q.id] = {h: q.h, v, done: false}; msg = ""; save(); };
+const shown = q => MOCK ? !!S.end : !!(A(q) && A(q).done);
+const same = (a, b) => a.length === b.length && a.every(x => b.includes(x));
+
+function complete(q) {
+  const v = A(q) && A(q).v; if (!v) return q.kind === "order" ? !MOCK : false;
+  if (q.type === "mc" || q.kind === "lines") return v.length === q.pick;
+  if (q.kind === "fields") return Object.keys(v).length === q.rows.length * q.columns.length;
+  return true;
+}
+function grade(q) { // 0..1, partial credit on performance questions
+  const v = A(q) && A(q).v; 
+  if (q.type === "mc") return v && same(v, q.choices.flatMap((c, i) => c.correct ? [i] : [])) ? 1 : 0;
+  if (q.kind === "order") { const o = v || (MOCK ? null : q.start); return o ? o.filter((s, i) => s === i).length / o.length : 0; }
+  if (!v) return 0;
+  if (q.kind === "lines") return v.filter(i => q.lines[i].correct).length / q.pick;
+  let ok = 0; q.rows.forEach((r, i) => r.cells.forEach((c, j) => ok += v[i + "," + j] === c.answer)); return ok / (q.rows.length * q.columns.length);
+}
+const rnd = id => { let x = 2166136261; for (const c of id) x = Math.imul(x ^ c.charCodeAt(0), 16777619); return x >>> 0; };
+function list() {
+  let r = Q.filter(q => (!S.dom || q.d === S.dom) && (!S.status ||
+    (S.status === "new" && !(A(q) && (MOCK ? A(q).v : A(q).done))) || (S.status === "wrong" && shown(q) && grade(q) < 1) ||
+    (S.status === "flag" && S.flags[q.id]) || (S.status === "pbq" && q.type === "pbq") || q.id === S.keep));
+  if (S.order === "mixed") r = r.slice().sort((a, b) => rnd(a.id) - rnd(b.id));
+  return r;
+}
+function go(id) { S.cur = id; S.keep = null; msg = ""; save(); render(); scrollTo(0, 0); }
+
+/* ---------- question ---------- */
+function mc(q, lock) {
+  const v = (A(q) && A(q).v) || [], items = q.choices || q.lines, lines = !!q.lines;
+  return h("div", {className: lines ? "mono" : ""}, items.map((c, i) => {
+    const sel = v.includes(i), cls = lock ? (c.correct ? "ok" : sel ? "bad" : "") : sel ? "sel" : "";
+    const tag = c.correct ? (sel ? "Correct, you chose this. " : "Correct answer. ") : (sel ? "Your choice, incorrect. " : "Incorrect. ");
+    return h("div", {className: "opt " + cls},
+      h("button", {type: "button", disabled: lock, "aria-pressed": String(sel), onclick: () => pick(q, i)}, h("b", {}, lines ? String(i + 1) : L[i]), h("span", {}, c.text)),
+      lock && h("p", {className: "why"}, h("span", {className: "tag"}, lines && !c.correct && !sel ? "Not relevant. " : tag), c.why));
+  }));
+}
+function pick(q, i) {
+  let v = ((A(q) && A(q).v) || []).slice();
+  if (q.pick === 1) v = [i];
+  else if (v.includes(i)) v = v.filter(x => x !== i);
+  else if (v.length < q.pick) v.push(i);
+  else { msg = `Only ${q.pick} can be selected. Clear one first.`; return render(); }
+  setV(q, v); render();
+}
+function fields(q, lock) {
+  const v = (A(q) && A(q).v) || {};
+  return h("div", {className: "scroll"}, h("table", {}, h("thead", {}, h("tr", {}, h("th", {}, q.rowTitle || "Item"), q.columns.map(c => h("th", {}, c)))),
+    h("tbody", {}, q.rows.map((r, i) => h("tr", {}, h("td", {}, r.label), r.cells.map((c, j) => {
+      const k = i + "," + j;
+      if (lock) { const ok = v[k] === c.answer; return h("td", {}, h("div", {className: "cell " + (ok ? "ok" : "bad")},
+        h("span", {className: "tag"}, c.answer), !ok && h("p", {}, "You chose: " + (v[k] || "nothing")), h("p", {}, c.why))); }
+      return h("td", {}, h("select", {"aria-label": `${r.label}: ${q.columns[j]}`, onchange: e => {
+        const n = {...((A(q) && A(q).v) || {})}; if (e.target.value) n[k] = e.target.value; else delete n[k]; setV(q, n); head(); side(); }},
+        h("option", {value: ""}, "Select…"), c.options.map(o => h("option", {value: o, selected: v[k] === o}, o))));
+    }))))));
+}
+function order(q, lock) {
+  const o = ((A(q) && A(q).v) || q.start).slice();
+  const move = (i, d) => { [o[i], o[i + d]] = [o[i + d], o[i]]; setV(q, o); render(); };
+  return h("div", {}, h("ol", {className: "steps"}, o.map((s, i) => h("li", {className: lock ? (s === i ? "ok" : "bad") : ""}, h("b", {}, String(i + 1)), h("span", {}, q.steps[s].text),
+    !lock && h("button", {className: "btn", type: "button", disabled: !i, "aria-label": "Move up: " + q.steps[s].text, onclick: () => move(i, -1)}, "Up"),
+    !lock && h("button", {className: "btn", type: "button", disabled: i === o.length - 1, "aria-label": "Move down: " + q.steps[s].text, onclick: () => move(i, 1)}, "Down")))),
+    lock && h("div", {}, h("h3", {}, "Correct order"), h("ol", {className: "steps"}, q.steps.map((s, i) => h("li", {}, h("b", {}, String(i + 1)), h("span", {}, h("strong", {}, s.text), h("p", {}, s.why)))))));
+}
+function learn(q) {
+  const les = X.lessons[q.lesson], [m, s] = q.at.split(":").map(Number);
+  return h("section", {className: "learn"}, h("h3", {}, "What decides it"), h("p", {}, q.takeaway),
+    q.notes && [h("h3", {}, "What each option means"), h("dl", {}, Object.entries(q.notes).map(([k, d]) => [h("dt", {}, k), h("dd", {}, d)]))],
+    h("h3", {}, "Terms"), h("dl", {}, q.terms.map(t => [h("dt", {}, t.term), h("dd", {}, t.def)])),
+    h("h3", {}, "Go back to the course"), h("p", {}, h("a", {href: `${les.url}&t=${m * 60 + s}s`, target: "_blank", rel: "noopener"}, `Lesson ${q.lesson}: ${les.title}, at ${q.at}`)));
+}
+function submit(q) {
+  if (!complete(q)) { msg = q.pick ? `Select ${q.pick} before submitting.` : "Answer every row before submitting."; return render(); }
+  if (!A(q)) S.a[q.id] = {h: q.h, v: q.start.slice()};
+  S.a[q.id].done = true; S.keep = q.id; msg = ""; save(); render();
+}
+function card() {
+  const ls = list(), q = Q.find(x => x.id === S.cur), at = ls.indexOf(q), lock = shown(q);
+  if (!ls.length) return h("div", {className: "card"}, h("p", {className: "stem"}, "No questions match these filters."), h("button", {className: "btn", onclick: () => { S.dom = S.status = ""; save(); render(); }}, "Clear filters"));
+  if (at < 0) { S.cur = ls[0].id; save(); return card(); }
+  const g = lock && grade(q), ask = q.type === "mc" ? (q.pick === 1 ? "Choose one answer." : "Choose two answers.") :
+    q.kind === "lines" ? `Select ${q.pick} line${q.pick > 1 ? "s" : ""}.` : q.kind === "order" ? "Put the steps in the correct order." : "Choose an entry for every row.";
+  return h("article", {className: "card"},
+    h("p", {className: "meta"}, h("strong", {}, MOCK ? `Question ${q.n} of ${Q.length}` : `Question ${at + 1} of ${ls.length}`), q.type === "pbq" && h("span", {}, "Performance-based"),
+      (!MOCK || lock) && h("span", {}, `${q.objective} ${q.topic}`), h("span", {className: "sp"}),
+      h("button", {className: "btn", "aria-pressed": String(!!S.flags[q.id]), onclick: () => { S.flags[q.id] ? delete S.flags[q.id] : S.flags[q.id] = 1; S.keep = q.id; save(); render(); }}, S.flags[q.id] ? "Flagged ⚑" : "Flag")),
+    h("p", {className: "stem"}, q.stem), (q.exhibits || []).map(e => h("figure", {className: "ex"}, h("figcaption", {}, e.title), h("pre", {tabIndex: 0}, e.text))),
+    !lock && h("p", {className: "ask"}, ask),
+    lock && h("p", {className: "verdict", role: "status"}, h("span", {className: "tag " + (g === 1 ? "ok" : "bad")}, g === 1 ? "Correct" : g > 0 ? `Partly correct: ${Math.round(g * 100)}%` : A(q) && A(q).v ? "Incorrect" : "Not answered")),
+    q.kind === "fields" ? fields(q, lock) : q.kind === "order" ? order(q, lock) : mc(q, lock),
+    lock && learn(q), msg && h("p", {className: "msg", role: "alert"}, msg),
+    h("div", {className: "row"}, h("button", {className: "btn", disabled: at < 1, onclick: () => go(ls[at - 1].id)}, "Previous"),
+      !MOCK && !lock && h("button", {className: "btn main", onclick: () => submit(q)}, "Submit"),
+      h("button", {className: "btn" + (MOCK || lock ? " main" : ""), disabled: at === ls.length - 1, onclick: () => go(ls[at + 1].id)}, "Next"),
+      !MOCK && lock && h("button", {className: "btn", onclick: () => { delete S.a[q.id]; S.keep = q.id; save(); render(); }}, "Try again")));
+}
+
+/* ---------- ask panel (practice only; needs exams/tutor_server.py) ---------- */
+const TUTOR = "http://127.0.0.1:8878", ask = {key: "", busy: false};
+const askLog = k => { try { return JSON.parse(sessionStorage.getItem("study-ask:" + k)) || []; } catch { return []; } };
+const askAdd = (k, who, text) => { try { sessionStorage.setItem("study-ask:" + k, JSON.stringify([...askLog(k), {who, text}])); } catch {} };
+const askLines = h("div", {role: "log"}), askNote = h("p", {className: "note", role: "status"});
+const askIn = h("input", {autocomplete: "off", placeholder: "Ask about this question", "aria-label": "Ask about this question"}), askBtn = h("button", {className: "btn"}, "Send");
+const askBox = h("section", {className: "card", id: "ask"}, h("h2", {}, "Ask the tutor"), askLines, h("form", {onsubmit: askSend}, askIn, askBtn), askNote);
+const askShow = () => askLines.replaceChildren(...askLog(ask.key).map(l => h("p", {className: "line"}, h("strong", {}, l.who + ": "), l.text)));
+function askSync(q) {
+  const k = `study-${q.id}-${q.h}`; if (k === ask.key) return;
+  ask.key = k; askIn.value = ""; askNote.textContent = ask.busy ? "Still answering your last question…" : ""; askShow();
+}
+async function tutorPost(path, body) {
+  let r; try { r = await fetch(TUTOR + path, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)}); }
+  catch { throw new Error("The tutor isn't running. In the exams folder, run: python3 tutor_server.py"); }
+  const d = await r.json().catch(() => ({})); if (!r.ok || d.ok === false) throw new Error(d.error || "The tutor did not answer."); return d;
+}
+async function askSend(e) {
+  e.preventDefault(); const text = askIn.value.trim(), key = ask.key; if (!text || ask.busy) return;
+  const {n, d, h: hash, start, ...question} = Q.find(q => q.id === S.cur);
+  ask.busy = askBtn.disabled = true; askNote.textContent = "Asking…"; let note = "";
+  try {
+    await tutorPost("/session", {key, scope: "question", context: {title: X.title, lesson: X.lessons[question.lesson].title, question}});
+    const r = await tutorPost("/ask", {key, text}); askAdd(key, "You", text); askAdd(key, "Tutor", r.reply || "");
+    if (key === ask.key) { askIn.value = ""; askShow(); }
+  } catch (err) { note = err.message; }
+  ask.busy = askBtn.disabled = false; askNote.textContent = key === ask.key ? note : "";
+}
+
+/* ---------- chrome ---------- */
+function numBtn(q, label) {
+  const a = A(q), done = shown(q), st = done ? (grade(q) === 1 ? "ok" : "bad") : a && complete(q) ? "ans" : "";
+  return h("button", {className: `num ${st} ${S.flags[q.id] ? "flag" : ""}`, "aria-current": q.id === S.cur ? "true" : null, "aria-label": `Question ${label}${st ? ", " + ({ok: "correct", bad: "incorrect", ans: "answered"})[st] : ""}${S.flags[q.id] ? ", flagged" : ""}`, onclick: () => go(q.id)}, String(label));
+}
+function drop(label, key, opts) {
+  return h("label", {}, label, h("select", {onchange: e => { S[key] = e.target.value; S.keep = null; const l = list(); if (l.length && !l.some(q => q.id === S.cur)) S.cur = l[0].id; save(); render(); }}, opts.map(([v, t]) => h("option", {value: v, selected: S[key] === v}, t))));
+}
+function side() {
+  const old = $("side").scrollTop, ls = list(), out = [];
+  if (MOCK) {
+    if (S.end) out.push(h("button", {className: "btn", style: "width:100%;margin-bottom:12px", onclick: () => { S.view = "result"; save(); render(); }}, "Back to results"), drop("Show", "status", [["", "All questions"], ["wrong", "Missed"], ["flag", "Flagged"], ["pbq", "Performance-based"]]));
+    out.push(h("div", {className: "nums"}, ls.map(q => numBtn(q, q.n))));
+  } else {
+    out.push(drop("Domain", "dom", [["", "All domains"], ...Object.entries(DOM).map(([k, v]) => [k, k + ". " + v])]),
+      drop("Show", "status", [["", "All questions"], ["new", "Not answered yet"], ["wrong", "Answered incorrectly"], ["flag", "Flagged"], ["pbq", "Performance-based"]]),
+      drop("Order", "order", [["course", "Course order"], ["mixed", "Mixed topics"]]));
+    const cur = Q.find(q => q.id === S.cur); let d = "";
+    const by = new Map(); ls.slice().sort((a, b) => a.n - b.n).forEach(q => by.has(q.lesson) ? by.get(q.lesson).push(q) : by.set(q.lesson, [q]));
+    for (const [k, qs] of by) {
+      if (qs[0].d !== d) { d = qs[0].d; out.push(h("h2", {}, `${d}. ${DOM[d]}`)); }
+      out.push(h("button", {className: "lesson", "aria-current": cur.lesson === k ? "true" : null, onclick: () => go((qs.find(q => !shown(q)) || qs[0]).id)}, h("span", {}, `${k}. ${X.lessons[k].title}`), h("span", {}, `${qs.filter(shown).length}/${qs.length}`)));
+      if (cur.lesson === k) out.push(h("div", {className: "nums", style: "margin:6px 0 8px 7px"}, qs.map((q, i) => numBtn(q, i + 1))));
+    }
+  }
+  $("side").replaceChildren(...out); $("side").scrollTop = old;
+}
+function head() {
+  const live = MOCK && S.start && !S.end;
+  $("clock").hidden = $("finish").hidden = !live; $("reset").hidden = MOCK;
+  if (MOCK) $("stat").textContent = live ? `${Q.filter(q => complete(q)).length} of ${Q.length} answered` : "";
+  else { const d = Q.filter(shown), c = d.filter(q => grade(q) === 1).length; $("stat").textContent = d.length ? `${d.length} of ${Q.length} answered, ${c} correct (${Math.round(c / d.length * 100)}%)` : `${Q.length} questions`; }
+}
+function tick() {
+  if (!S.start || S.end) return clearInterval(timer);
+  const left = S.start + LIMIT - Date.now(); if (left <= 0) return finish(true);
+  const s = Math.ceil(left / 1000); $("clock").textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; $("clock").classList.toggle("low", s <= 600);
+}
+function begin() { const hist = S.history; S = fresh(); S.history = hist; S.start = Date.now(); save(); render(); scrollTo(0, 0); }
+const total = () => Q.reduce((s, q) => s + grade(q), 0) / Q.length, scaled = p => Math.round(100 + 800 * p);
+function finish(auto) {
+  if (!auto) { const n = Q.filter(q => !complete(q)).length; if (!confirm(n ? `${n} question${n > 1 ? "s are" : " is"} unanswered. Finish anyway?` : "Finish the exam and see your score?")) return; }
+  S.end = Math.min(Date.now(), S.start + LIMIT); S.view = "result"; S.status = ""; S.history.push({t: S.end, p: total()}); save(); render(); scrollTo(0, 0);
+}
+function intro() {
+  return h("div", {className: "card"}, h("h2", {}, "90-minute exam"), h("p", {}, `${Q.length} questions: ${Q.filter(q => q.type === "pbq").length} performance-based first, then multiple choice. The domain mix follows the real SY0-701 weights, and the questions are written to be harder than the real ones.`),
+    h("ul", {}, h("li", {}, "The clock starts when you press Start and keeps running if you close the page."), h("li", {}, "Nothing is marked until you finish. You can flag questions and come back."), h("li", {}, "If a performance question is slow, skip it and return at the end."), h("li", {}, "Performance questions give partial credit. Wrong answers cost nothing, so answer everything.")),
+    h("p", {}, "The target is 750 on the 100–900 scale, which here means about 81% correct. CompTIA does not publish its scoring formula, so treat the number as an estimate."), attempts(), h("div", {className: "row"}, h("button", {className: "btn main", onclick: begin}, "Start")));
+}
+function attempts() { return S.history.length > 0 && h("div", {}, h("h3", {}, "Your attempts"), h("ul", {}, S.history.map(x => h("li", {}, `${new Date(x.t).toLocaleString()}: ${scaled(x.p)} (${Math.round(x.p * 100)}%)`)))); }
+function result() {
+  const p = total(), mins = Math.round((S.end - S.start) / 6e4), miss = {};
+  Q.forEach(q => { if (grade(q) < 1) (miss[q.lesson] ||= []).push(q); });
+  return h("div", {className: "card"}, h("p", {className: "big"}, `${scaled(p)} / 900`), h("p", {className: "verdict"}, h("span", {className: "tag " + (scaled(p) >= 750 ? "ok" : "bad")}, scaled(p) >= 750 ? "Pass" : "Below the 750 pass mark")),
+    h("p", {}, `${Math.round(p * 1000) / 10}% of points in ${mins} minute${mins === 1 ? "" : "s"}. The score is an estimate, since CompTIA does not publish its formula.`),
+    h("div", {className: "scroll"}, h("table", {}, h("thead", {}, h("tr", {}, ["Domain", "Score", ""].map(t => h("th", {}, t)))), h("tbody", {}, Object.entries(DOM).map(([k, n]) => { const qs = Q.filter(q => q.d === k), g = qs.reduce((s, q) => s + grade(q), 0) / qs.length;
+      return h("tr", {}, h("td", {}, `${k}. ${n}`), h("td", {}, Math.round(g * 100) + "%"), h("td", {}, h("div", {className: "bar"}, h("i", {style: `width:${g * 100}%`})))); })))),
+    h("div", {className: "row"}, h("button", {className: "btn main", onclick: () => { S.view = "review"; S.status = Object.keys(miss).length ? "wrong" : ""; const l = list(); S.cur = l[0].id; save(); render(); scrollTo(0, 0); }}, "Review with explanations"), h("button", {className: "btn", onclick: () => { if (confirm("Start a new attempt? These answers will be cleared. Your score stays in the list.")) begin(); }}, "Take it again")),
+    Object.keys(miss).length > 0 && [h("h3", {}, "Lessons to rewatch"), h("ul", {}, Object.entries(miss).sort((a, b) => b[1].length - a[1].length).map(([k, qs]) => h("li", {}, h("a", {href: X.lessons[k].url, target: "_blank", rel: "noopener"}, `${k}. ${X.lessons[k].title}`), ` (${qs.length} missed)`)))], attempts());
+}
+function render() {
+  const solo = MOCK && (!S.start || (S.end && S.view !== "review"));
+  $("wrap").classList.toggle("solo", solo); $("side").hidden = solo;
+  $("main").replaceChildren(solo ? (S.start ? result() : intro()) : card(), ...(MOCK ? [] : [askBox])); if (!MOCK) askSync(Q.find(q => q.id === S.cur));
+  if (!solo) side(); head();
+  clearInterval(timer); if (MOCK && S.start && !S.end) { tick(); if (!S.end) timer = setInterval(tick, 500); }
+}
+$("home").hidden = !location.protocol.startsWith("http"); // the exam list needs the local server
+$("finish").onclick = () => finish(false);
+$("reset").onclick = () => { if (confirm("Clear every answer and flag in this practice exam?")) { S = fresh(); save(); render(); } };
+addEventListener("keydown", e => {
+  if (e.metaKey || e.ctrlKey || e.altKey || /SELECT|INPUT/.test(e.target.tagName) || (MOCK && (!S.start || (S.end && S.view !== "review")))) return;
+  const q = Q.find(x => x.id === S.cur), ls = list(), at = ls.indexOf(q);
+  if (/^[1-5]$/.test(e.key) && q.type === "mc" && !shown(q) && q.choices[e.key - 1]) pick(q, e.key - 1);
+  else if (/^[a-e]$/i.test(e.key) && q.type === "mc" && !shown(q) && q.choices[L.indexOf(e.key.toUpperCase())]) pick(q, L.indexOf(e.key.toUpperCase()));
+  else if (e.key === "ArrowRight" && ls[at + 1]) go(ls[at + 1].id);
+  else if (e.key === "ArrowLeft" && ls[at - 1]) go(ls[at - 1].id);
+  else if (e.key === "Enter" && !/BUTTON|A/.test(e.target.tagName) && !MOCK) shown(q) ? ls[at + 1] && go(ls[at + 1].id) : submit(q);
+});
+render();
+</script>
+</body>
+</html>

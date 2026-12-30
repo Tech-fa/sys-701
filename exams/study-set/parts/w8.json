@@ -1,0 +1,131 @@
+[
+ {
+  "id": "p-039-04",
+  "type": "mc",
+  "lesson": 39,
+  "at": "01:43",
+  "objective": "2.3",
+  "topic": "Tracking published vulnerabilities",
+  "pick": 1,
+  "stem": "A vendor bulletin, a scanner report and a news article all describe a browser flaw, and each uses a different name for it. An analyst needs to confirm that all three refer to the same flaw. What should the analyst compare?",
+  "choices": [
+   {
+    "text": "The CVE identifier",
+    "correct": true,
+    "why": "Common Vulnerabilities and Exposures gives each publicly known vulnerability one unique ID, such as CVE-2023-12345. If all three sources cite the same ID, they mean the same flaw."
+   },
+   {
+    "text": "The CVSS base score",
+    "correct": false,
+    "why": "The Common Vulnerability Scoring System rates severity from 0 to 10. Many unrelated flaws share the same score, so it helps to set priorities but does not identify a flaw."
+   },
+   {
+    "text": "The CWE category",
+    "correct": false,
+    "why": "Common Weakness Enumeration names a type of weakness, such as an out-of-bounds write. Thousands of separate flaws fall in one category, so it would help to study root causes, not to match reports."
+   },
+   {
+    "text": "The vendor's patch date",
+    "correct": false,
+    "why": "One update often fixes many flaws, and the articles may appear on other dates. The date helps to plan patching but cannot show that two reports describe one flaw."
+   }
+  ],
+  "takeaway": "CVE says which vulnerability it is, CVSS says how severe it is, and CWE says what kind of weakness it is.",
+  "terms": [
+   {
+    "term": "Vulnerability",
+    "def": "A weakness that an attacker could use to gain access or cause harm."
+   },
+   {
+    "term": "Zero day",
+    "def": "A vulnerability that is used or known before the vendor has a patch. It gets a CVE entry once it is publicly recorded."
+   }
+  ]
+ },
+ {
+  "id": "p-087-09",
+  "type": "mc",
+  "lesson": 87,
+  "at": "05:24",
+  "objective": "4.4",
+  "topic": "Actionable reports",
+  "pick": 1,
+  "stem": "A weekly scan of 4,000 devices fills a database with software versions, open ports and patch levels. The patching team has two hours each week and says the report does not tell them what to do. Which report would help them MOST?",
+  "choices": [
+   {
+    "text": "Devices that are missing required patches, listed with their owners",
+    "correct": true,
+    "why": "This is an actionable report: it turns collected data into specific work. The team can see which devices are out of compliance and whom to contact."
+   },
+   {
+    "text": "Percentage of all devices that are patched, charted by month",
+    "correct": false,
+    "why": "This is a trend or compliance summary. It suits managers who track progress, but it does not show the team which devices need work this week."
+   },
+   {
+    "text": "Software versions found on every device, sorted by device name",
+    "correct": false,
+    "why": "This is an inventory report. It is useful when someone needs to look up what is installed, but the team would still have to work out which versions are a problem."
+   },
+   {
+    "text": "Devices that were added since the last scan, grouped by location",
+    "correct": false,
+    "why": "This change report helps with asset tracking and finding unknown systems. A new device is not necessarily missing a patch, and older devices would be left out."
+   }
+  ],
+  "takeaway": "An actionable report tells its reader what to do next. For patching, the list of devices that are not compliant matters more than the overall total.",
+  "terms": [
+   {
+    "term": "Compliance",
+    "def": "Here, a device meeting the organization's required patch level and settings."
+   },
+   {
+    "term": "Patch",
+    "def": "An update from a vendor that fixes a flaw."
+   }
+  ]
+ },
+ {
+  "id": "p-115-05",
+  "type": "mc",
+  "lesson": 115,
+  "at": "04:04",
+  "objective": "5.3",
+  "topic": "Choosing an NDA for several parties",
+  "pick": 1,
+  "stem": "A drug maker, a university and a packaging firm will share trade secrets with one another while they decide whether to work together. They want one contract that binds all three to confidentiality before the talks begin. Which agreement fits BEST?",
+  "choices": [
+   {
+    "text": "Multilateral NDA",
+    "correct": true,
+    "why": "A non-disclosure agreement among three or more parties. One signed contract requires every participant to protect the information that is shared."
+   },
+   {
+    "text": "Bilateral NDA",
+    "correct": false,
+    "why": "Also called a mutual NDA, it binds two parties to protect each other's information. These three organizations would need a separate one for each pair instead of a single contract."
+   },
+   {
+    "text": "Business partners agreement",
+    "correct": false,
+    "why": "A BPA sets out ownership stakes, finances and who makes decisions in a formal partnership. It would fit later, if the three agree to go into business together."
+   },
+   {
+    "text": "Memorandum of understanding",
+    "correct": false,
+    "why": "An MOU is an informal statement of shared goals, and it is usually not a binding contract. It could record their intent to cooperate but would not reliably enforce confidentiality."
+   }
+  ],
+  "takeaway": "Count who must keep secrets: one party is unilateral, two is bilateral (mutual), and three or more is multilateral.",
+  "terms": [
+   {
+    "term": "NDA",
+    "def": "Non-disclosure agreement: a signed contract to keep specified information confidential."
+   },
+   {
+    "term": "Trade secret",
+    "def": "Business information that has value because competitors do not know it."
+   }
+  ]
+ }
+]

@@ -1,0 +1,1139 @@
+{
+ "104": [
+  {
+   "concept": "Firewall log fields and disposition (allow, deny)",
+   "ids": [
+    "p-104-03"
+   ]
+  },
+  {
+   "concept": "NGFW logs: application, URL category, anomalies",
+   "ids": [
+    "p-104-02"
+   ]
+  },
+  {
+   "concept": "DNS sinkhole traffic as sign of internal malware",
+   "ids": [
+    "p-104-01"
+   ]
+  },
+  {
+   "concept": "Application logs (Event Viewer, /var/log)",
+   "ids": [
+    "p-104-04"
+   ]
+  },
+  {
+   "concept": "Endpoint logs: logons, lockouts, processes",
+   "ids": [
+    "p-104-04"
+   ]
+  },
+  {
+   "concept": "OS security logs: brute force, disabled service",
+   "ids": [
+    "p-104-03"
+   ]
+  },
+  {
+   "concept": "SIEM consolidation and correlation",
+   "ids": [
+    "p-104-11",
+    "p-104-03"
+   ]
+  },
+  {
+   "concept": "Limiting what is forwarded to the SIEM",
+   "ids": [
+    "p-104-05"
+   ]
+  },
+  {
+   "concept": "IPS/IDS logs and SYN flood entry",
+   "ids": [
+    "p-104-08"
+   ]
+  },
+  {
+   "concept": "Network infrastructure logs",
+   "ids": [
+    "p-104-04"
+   ]
+  },
+  {
+   "concept": "Email header metadata",
+   "ids": [
+    "p-104-09",
+    "p-104-04"
+   ]
+  },
+  {
+   "concept": "Photo and document metadata",
+   "ids": [
+    "p-104-10"
+   ]
+  },
+  {
+   "concept": "Vulnerability scan logs",
+   "ids": [
+    "p-104-12",
+    "p-104-04"
+   ]
+  },
+  {
+   "concept": "Automated reports: scope and readership",
+   "ids": [
+    "p-104-07"
+   ]
+  },
+  {
+   "concept": "Dashboards for at-a-glance status",
+   "ids": [
+    "p-104-06"
+   ]
+  },
+  {
+   "concept": "Packet captures",
+   "ids": [
+    "p-104-04"
+   ]
+  }
+ ],
+ "105": [
+  {
+   "concept": "Policies exist to maintain CIA; they say what and why",
+   "ids": [
+    "p-105-01"
+   ]
+  },
+  {
+   "concept": "Broad policies vs. detailed requirements",
+   "ids": [
+    "p-105-01"
+   ]
+  },
+  {
+   "concept": "Information security policy: master list, roles and responsibilities",
+   "ids": [
+    "p-105-09"
+   ]
+  },
+  {
+   "concept": "Organization must enforce documented policy",
+   "ids": [
+    "p-105-10"
+   ]
+  },
+  {
+   "concept": "Acceptable use policy and legal liability",
+   "ids": [
+    "p-105-02"
+   ]
+  },
+  {
+   "concept": "Business continuity plan: manual alternatives, planned and tested ahead",
+   "ids": [
+    "p-105-03"
+   ]
+  },
+  {
+   "concept": "Disaster recovery plan contents",
+   "ids": [
+    "p-105-04"
+   ]
+  },
+  {
+   "concept": "Types of disasters (natural, system, human)",
+   "ids": [
+    "p-105-04"
+   ]
+  },
+  {
+   "concept": "Incident response policy and roles",
+   "ids": [
+    "p-105-06"
+   ]
+  },
+  {
+   "concept": "NIST SP 800-61 lifecycle",
+   "ids": [
+    "p-105-05"
+   ]
+  },
+  {
+   "concept": "SDLC: agile vs. waterfall",
+   "ids": [
+    "p-105-07"
+   ]
+  },
+  {
+   "concept": "Change management policy and fallback",
+   "ids": [
+    "p-105-08"
+   ]
+  }
+ ],
+ "106": [
+  {
+   "concept": "Purpose of standards; ISO and NIST",
+   "ids": [
+    "p-106-01"
+   ]
+  },
+  {
+   "concept": "When to write your own standards",
+   "ids": [
+    "p-106-02"
+   ]
+  },
+  {
+   "concept": "Central authentication, no local accounts",
+   "ids": [
+    "p-106-03"
+   ]
+  },
+  {
+   "concept": "Password reset standard",
+   "ids": [
+    "p-106-09"
+   ]
+  },
+  {
+   "concept": "Password storage: salted hash",
+   "ids": [
+    "p-106-04"
+   ]
+  },
+  {
+   "concept": "Access control standard: MAC vs. DAC",
+   "ids": [
+    "p-106-05"
+   ]
+  },
+  {
+   "concept": "Granting and removing access; expiration",
+   "ids": [
+    "p-106-08"
+   ]
+  },
+  {
+   "concept": "Physical security standards: badge, visitors, escort",
+   "ids": [
+    "p-106-07"
+   ]
+  },
+  {
+   "concept": "Encryption standards by data state",
+   "ids": [
+    "p-106-06"
+   ]
+  }
+ ],
+ "107": [
+  {
+   "concept": "Change management process order",
+   "ids": [
+    "p-107-01"
+   ]
+  },
+  {
+   "concept": "Change control board role",
+   "ids": [
+    "p-107-01"
+   ]
+  },
+  {
+   "concept": "Backout plan",
+   "ids": [
+    "p-107-01",
+    "p-105-08"
+   ]
+  },
+  {
+   "concept": "Onboarding steps",
+   "ids": [
+    "p-107-07"
+   ]
+  },
+  {
+   "concept": "Offboarding: disable accounts, keep keys and data",
+   "ids": [
+    "p-107-02"
+   ]
+  },
+  {
+   "concept": "Playbooks",
+   "ids": [
+    "p-107-03"
+   ]
+  },
+  {
+   "concept": "SOAR",
+   "ids": [
+    "p-107-04"
+   ]
+  },
+  {
+   "concept": "Monitoring and revising procedures",
+   "ids": [
+    "p-107-06"
+   ]
+  },
+  {
+   "concept": "Boards and committees",
+   "ids": [
+    "p-107-05"
+   ]
+  },
+  {
+   "concept": "Government entities",
+   "ids": [
+    "p-107-05"
+   ]
+  },
+  {
+   "concept": "Centralized vs. decentralized governance",
+   "ids": [
+    "p-107-05"
+   ]
+  }
+ ],
+ "108": [
+  {
+   "concept": "Formal process for reporting illegal activity",
+   "ids": [
+    "p-108-08"
+   ]
+  },
+  {
+   "concept": "Regulations cover application log files too",
+   "ids": [
+    "p-108-09"
+   ]
+  },
+  {
+   "concept": "Retention mandates (email)",
+   "ids": [
+    "p-108-04"
+   ]
+  },
+  {
+   "concept": "SOX: public company finances",
+   "ids": [
+    "p-116-01"
+   ]
+  },
+  {
+   "concept": "HIPAA: storage, transfer, disclosure of health data",
+   "ids": [
+    "p-116-01"
+   ]
+  },
+  {
+   "concept": "Legal hold",
+   "ids": [
+    "p-108-01"
+   ]
+  },
+  {
+   "concept": "Breach disclosure rules by geography",
+   "ids": [
+    "p-108-05"
+   ]
+  },
+  {
+   "concept": "Cloud and data residency",
+   "ids": [
+    "p-108-02"
+   ]
+  },
+  {
+   "concept": "Industry: utilities and air gaps",
+   "ids": [
+    "p-108-03"
+   ]
+  },
+  {
+   "concept": "Industry: medical data",
+   "ids": [
+    "p-108-06"
+   ]
+  },
+  {
+   "concept": "Local, national and global scope",
+   "ids": [
+    "p-108-07"
+   ]
+  }
+ ],
+ "109": [
+  {
+   "concept": "Data owner",
+   "ids": [
+    "p-109-02",
+    "p-109-01"
+   ]
+  },
+  {
+   "concept": "Data controller",
+   "ids": [
+    "p-109-03",
+    "p-109-01"
+   ]
+  },
+  {
+   "concept": "Data processor",
+   "ids": [
+    "p-109-03",
+    "p-109-01"
+   ]
+  },
+  {
+   "concept": "Data custodian/steward: accuracy, privacy, compliance",
+   "ids": [
+    "p-109-01"
+   ]
+  },
+  {
+   "concept": "Sensitivity labels and access assignment",
+   "ids": [
+    "p-109-01"
+   ]
+  }
+ ],
+ "110": [
+  {
+   "concept": "Purpose of risk management; identification first",
+   "ids": [
+    "p-110-02"
+   ]
+  },
+  {
+   "concept": "One-time assessment tied to a project",
+   "ids": [
+    "p-110-01"
+   ]
+  },
+  {
+   "concept": "Continuous assessment in change control",
+   "ids": [
+    "p-110-01"
+   ]
+  },
+  {
+   "concept": "Ad hoc assessment",
+   "ids": [
+    "p-110-01"
+   ]
+  },
+  {
+   "concept": "Recurring assessment; internal team",
+   "ids": [
+    "p-110-01"
+   ]
+  },
+  {
+   "concept": "Mandated assessment (PCI DSS)",
+   "ids": [
+    "p-110-03",
+    "p-110-01"
+   ]
+  }
+ ],
+ "111": [
+  {
+   "concept": "Qualitative risk assessment",
+   "ids": [
+    "p-111-03"
+   ]
+  },
+  {
+   "concept": "Quantitative risk assessment",
+   "ids": [
+    "p-111-01",
+    "p-111-03"
+   ]
+  },
+  {
+   "concept": "Annualized rate of occurrence",
+   "ids": [
+    "p-111-01"
+   ]
+  },
+  {
+   "concept": "Asset value is more than replacement cost",
+   "ids": [
+    "p-111-04"
+   ]
+  },
+  {
+   "concept": "Exposure factor",
+   "ids": [
+    "p-111-01",
+    "p-111-04"
+   ]
+  },
+  {
+   "concept": "Single loss expectancy",
+   "ids": [
+    "p-111-01"
+   ]
+  },
+  {
+   "concept": "Annualized loss expectancy",
+   "ids": [
+    "p-111-01",
+    "p-111-02"
+   ]
+  },
+  {
+   "concept": "Impact categories, life first",
+   "ids": [
+    "p-111-05"
+   ]
+  },
+  {
+   "concept": "Likelihood vs. probability",
+   "ids": [
+    "p-111-08"
+   ]
+  },
+  {
+   "concept": "Risk appetite and tolerance",
+   "ids": [
+    "p-111-06"
+   ]
+  },
+  {
+   "concept": "Appetite posture: conservative, neutral, expansionary",
+   "ids": [
+    "p-111-07"
+   ]
+  },
+  {
+   "concept": "Risk register",
+   "ids": [
+    "p-111-08"
+   ]
+  },
+  {
+   "concept": "Key risk indicators",
+   "ids": [
+    "p-111-08"
+   ]
+  },
+  {
+   "concept": "Risk owner",
+   "ids": [
+    "p-111-08"
+   ]
+  },
+  {
+   "concept": "Risk threshold: cost of fix vs. cost of risk",
+   "ids": [
+    "p-111-08",
+    "p-111-02"
+   ]
+  }
+ ],
+ "112": [
+  {
+   "concept": "Risk transfer (insurance)",
+   "ids": [
+    "p-112-01",
+    "p-112-02"
+   ]
+  },
+  {
+   "concept": "Risk acceptance",
+   "ids": [
+    "p-112-01"
+   ]
+  },
+  {
+   "concept": "Acceptance with exemption",
+   "ids": [
+    "p-112-01"
+   ]
+  },
+  {
+   "concept": "Acceptance with exception",
+   "ids": [
+    "p-112-01"
+   ]
+  },
+  {
+   "concept": "Risk avoidance",
+   "ids": [
+    "p-112-01"
+   ]
+  },
+  {
+   "concept": "Risk mitigation",
+   "ids": [
+    "p-112-01"
+   ]
+  },
+  {
+   "concept": "Risk reporting",
+   "ids": [
+    "p-112-03"
+   ]
+  }
+ ],
+ "113": [
+  {
+   "concept": "RTO",
+   "ids": [
+    "p-113-04",
+    "p-113-01"
+   ]
+  },
+  {
+   "concept": "RPO",
+   "ids": [
+    "p-113-02",
+    "p-113-01"
+   ]
+  },
+  {
+   "concept": "MTTR and its parts",
+   "ids": [
+    "p-113-01",
+    "p-113-03"
+   ]
+  },
+  {
+   "concept": "Spending to reduce MTTR",
+   "ids": [
+    "p-113-03"
+   ]
+  },
+  {
+   "concept": "MTBF and its calculation",
+   "ids": [
+    "p-113-01",
+    "p-113-03"
+   ]
+  }
+ ],
+ "114": [
+  {
+   "concept": "Vendors hold your data; put risk assessment and penalties in the contract",
+   "ids": [
+    "p-114-10"
+   ]
+  },
+  {
+   "concept": "Penetration testing vs. scanning; vendor test mandate",
+   "ids": [
+    "p-114-10",
+    "p-114-02"
+   ]
+  },
+  {
+   "concept": "Rules of engagement",
+   "ids": [
+    "p-114-02"
+   ]
+  },
+  {
+   "concept": "Right-to-audit clause; audits by a third party",
+   "ids": [
+    "p-114-01"
+   ]
+  },
+  {
+   "concept": "Supply chain analysis",
+   "ids": [
+    "p-114-04"
+   ]
+  },
+  {
+   "concept": "SolarWinds-style signed malicious update",
+   "ids": [
+    "p-114-03"
+   ]
+  },
+  {
+   "concept": "Independent assessments",
+   "ids": [
+    "p-114-09"
+   ]
+  },
+  {
+   "concept": "Due diligence",
+   "ids": [
+    "p-114-05"
+   ]
+  },
+  {
+   "concept": "Conflict of interest",
+   "ids": [
+    "p-114-06"
+   ]
+  },
+  {
+   "concept": "Vendor monitoring",
+   "ids": [
+    "p-114-07"
+   ]
+  },
+  {
+   "concept": "Questionnaires feeding vendor risk analysis",
+   "ids": [
+    "p-114-08"
+   ]
+  }
+ ],
+ "115": [
+  {
+   "concept": "Service level agreement",
+   "ids": [
+    "p-115-04",
+    "p-115-01"
+   ]
+  },
+  {
+   "concept": "Memorandum of understanding",
+   "ids": [
+    "p-115-01"
+   ]
+  },
+  {
+   "concept": "Memorandum of agreement",
+   "ids": [
+    "p-115-01"
+   ]
+  },
+  {
+   "concept": "Master service agreement",
+   "ids": [
+    "p-115-02",
+    "p-115-01"
+   ]
+  },
+  {
+   "concept": "Work order / statement of work",
+   "ids": [
+    "p-115-02",
+    "p-115-01"
+   ]
+  },
+  {
+   "concept": "Nondisclosure agreement, one-way and mutual",
+   "ids": [
+    "p-115-03",
+    "p-115-01"
+   ]
+  },
+  {
+   "concept": "Business partners agreement",
+   "ids": [
+    "p-115-01"
+   ]
+  }
+ ],
+ "116": [
+  {
+   "concept": "Compliance and types of penalties",
+   "ids": [
+    "p-116-02"
+   ]
+  },
+  {
+   "concept": "Compliance officer (CCO)",
+   "ids": [
+    "p-116-08"
+   ]
+  },
+  {
+   "concept": "Internal vs. external compliance reporting",
+   "ids": [
+    "p-116-08"
+   ]
+  },
+  {
+   "concept": "SOX",
+   "ids": [
+    "p-116-01"
+   ]
+  },
+  {
+   "concept": "HIPAA",
+   "ids": [
+    "p-116-01"
+   ]
+  },
+  {
+   "concept": "GLBA",
+   "ids": [
+    "p-116-01"
+   ]
+  },
+  {
+   "concept": "HIPAA penalty tiers",
+   "ids": [
+    "p-116-03"
+   ]
+  },
+  {
+   "concept": "Reputational damage",
+   "ids": [
+    "p-116-02"
+   ]
+  },
+  {
+   "concept": "Breach concealment (Uber case)",
+   "ids": [
+    "p-116-04"
+   ]
+  },
+  {
+   "concept": "Loss of license",
+   "ids": [
+    "p-116-02"
+   ]
+  },
+  {
+   "concept": "Contractual noncompliance",
+   "ids": [
+    "p-116-02"
+   ]
+  },
+  {
+   "concept": "Due care vs. due diligence",
+   "ids": [
+    "p-116-05"
+   ]
+  },
+  {
+   "concept": "Attestation and acknowledgement",
+   "ids": [
+    "p-116-06"
+   ]
+  },
+  {
+   "concept": "Automated and internal monitoring",
+   "ids": [
+    "p-116-07"
+   ]
+  }
+ ],
+ "117": [
+  {
+   "concept": "Local, state, national and international privacy laws",
+   "ids": [
+    "p-116-01",
+    "p-117-01"
+   ]
+  },
+  {
+   "concept": "GDPR scope and personal data",
+   "ids": [
+    "p-117-01"
+   ]
+  },
+  {
+   "concept": "Right to be forgotten",
+   "ids": [
+    "p-117-02"
+   ]
+  },
+  {
+   "concept": "Data subject",
+   "ids": [
+    "p-117-04"
+   ]
+  },
+  {
+   "concept": "Owner, controller, processor in privacy",
+   "ids": [
+    "p-117-04"
+   ]
+  },
+  {
+   "concept": "NDA with third-party processors",
+   "ids": [
+    "p-117-05"
+   ]
+  },
+  {
+   "concept": "Data inventory contents and use",
+   "ids": [
+    "p-117-03"
+   ]
+  },
+  {
+   "concept": "Lawful sharing with third parties",
+   "ids": [
+    "p-117-05"
+   ]
+  }
+ ],
+ "118": [
+  {
+   "concept": "What a cybersecurity audit examines; value of audits",
+   "ids": [
+    "p-118-01",
+    "p-118-04"
+   ]
+  },
+  {
+   "concept": "Attestation as opinion of truth",
+   "ids": [
+    "p-118-01"
+   ]
+  },
+  {
+   "concept": "Internal audits and compliance",
+   "ids": [
+    "p-118-02"
+   ]
+  },
+  {
+   "concept": "Audit committee",
+   "ids": [
+    "p-118-02"
+   ]
+  },
+  {
+   "concept": "Self-assessments",
+   "ids": [
+    "p-118-03"
+   ]
+  },
+  {
+   "concept": "External audits required by regulation",
+   "ids": [
+    "p-118-04"
+   ]
+  },
+  {
+   "concept": "Frequency and type set by the regulation",
+   "ids": [
+    "p-118-04"
+   ]
+  }
+ ],
+ "119": [
+  {
+   "concept": "Physical penetration testing",
+   "ids": [
+    "p-119-05"
+   ]
+  },
+  {
+   "concept": "Offensive (red team)",
+   "ids": [
+    "p-119-04"
+   ]
+  },
+  {
+   "concept": "Defensive (blue team)",
+   "ids": [
+    "p-119-04"
+   ]
+  },
+  {
+   "concept": "Integrated teams",
+   "ids": [
+    "p-119-04"
+   ]
+  },
+  {
+   "concept": "Known environment",
+   "ids": [
+    "p-119-03"
+   ]
+  },
+  {
+   "concept": "Partially known environment",
+   "ids": [
+    "p-119-02"
+   ]
+  },
+  {
+   "concept": "Unknown environment (blind)",
+   "ids": [
+    "p-119-02",
+    "p-119-03"
+   ]
+  },
+  {
+   "concept": "Reconnaissance purpose",
+   "ids": [
+    "p-119-01"
+   ]
+  },
+  {
+   "concept": "Passive reconnaissance",
+   "ids": [
+    "p-119-01"
+   ]
+  },
+  {
+   "concept": "Active reconnaissance and log evidence",
+   "ids": [
+    "p-119-01"
+   ]
+  }
+ ],
+ "120": [
+  {
+   "concept": "Phishing campaigns and automatic training",
+   "ids": [
+    "p-120-03"
+   ]
+  },
+  {
+   "concept": "Recognizing phishing",
+   "ids": [
+    "p-120-02"
+   ]
+  },
+  {
+   "concept": "Email filtering",
+   "ids": [
+    "p-120-06"
+   ]
+  },
+  {
+   "concept": "Reporting suspicious messages",
+   "ids": [
+    "p-120-05"
+   ]
+  },
+  {
+   "concept": "Risky behavior",
+   "ids": [
+    "p-120-01"
+   ]
+  },
+  {
+   "concept": "Unexpected behavior",
+   "ids": [
+    "p-120-01"
+   ]
+  },
+  {
+   "concept": "Unintentional behavior",
+   "ids": [
+    "p-120-01"
+   ]
+  },
+  {
+   "concept": "Initial events: address with training",
+   "ids": [
+    "p-120-03"
+   ]
+  },
+  {
+   "concept": "Recurring events: extended training, configuration",
+   "ids": [
+    "p-120-04"
+   ]
+  },
+  {
+   "concept": "Metrics: click rate, password manager, MFA",
+   "ids": [
+    "p-120-07"
+   ]
+  },
+  {
+   "concept": "Awareness team develops and tailors training",
+   "ids": [
+    "p-120-08"
+   ]
+  },
+  {
+   "concept": "Stakeholders and measuring effect",
+   "ids": [
+    "p-120-07"
+   ]
+  }
+ ],
+ "121": [
+  {
+   "concept": "Training before first network connection",
+   "ids": [
+    "p-121-01"
+   ]
+  },
+  {
+   "concept": "Role-specific training",
+   "ids": [
+    "p-121-08"
+   ]
+  },
+  {
+   "concept": "Third-party training",
+   "ids": [
+    "p-121-01"
+   ]
+  },
+  {
+   "concept": "Tracking who is trained",
+   "ids": [
+    "p-121-09"
+   ]
+  },
+  {
+   "concept": "Policies available on intranet and in handbook",
+   "ids": [
+    "p-121-09"
+   ]
+  },
+  {
+   "concept": "Situational awareness, digital and physical",
+   "ids": [
+    "p-121-06",
+    "p-120-02"
+   ]
+  },
+  {
+   "concept": "Insider threat: multiple approvals, file monitoring",
+   "ids": [
+    "p-121-02"
+   ]
+  },
+  {
+   "concept": "Password management through Group Policy",
+   "ids": [
+    "p-121-03"
+   ]
+  },
+  {
+   "concept": "Removable media and cables",
+   "ids": [
+    "p-121-04",
+    "p-121-06"
+   ]
+  },
+  {
+   "concept": "Social engineering recognition and reporting",
+   "ids": [
+    "p-121-10"
+   ]
+  },
+  {
+   "concept": "Operational security",
+   "ids": [
+    "p-121-05"
+   ]
+  },
+  {
+   "concept": "Recognizing and protecting sensitive data",
+   "ids": [
+    "p-121-11"
+   ]
+  },
+  {
+   "concept": "Hybrid and remote work",
+   "ids": [
+    "p-121-07"
+   ]
+  }
+ ]
+}

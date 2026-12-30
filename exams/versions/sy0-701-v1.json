@@ -1,0 +1,3318 @@
+{
+  "exam_id": "sy0-701-v1",
+  "title": "CompTIA Security+ SY0-701 Practice Exam",
+  "version": 1,
+  "created": "2026-12-08",
+  "question_count": 90,
+  "note": "Unofficial practice exam for study. It is not a CompTIA exam and it does not reuse questions from earlier versions in this bank.",
+  "domain_counts": {
+    "1": 11,
+    "2": 20,
+    "3": 16,
+    "4": 25,
+    "5": 18
+  },
+  "type_counts": {
+    "multiple_choice": 70,
+    "project": 20
+  },
+  "questions": [
+    {
+      "id": "sy0701-mc-070",
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.6",
+      "topic": "User training",
+      "fact_key": "users-report-anomalies-they-do-not-investigate",
+      "stem": "A user notices a coworker's account sending hundreds of files to an unfamiliar site. What should awareness training tell that user to do?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Ignore it, because only the security team owns computers"
+        },
+        {
+          "id": "B",
+          "text": "Report it through the published channel and leave the investigation to the security team"
+        },
+        {
+          "id": "C",
+          "text": "Log in as the coworker and delete the files"
+        },
+        {
+          "id": "D",
+          "text": "Post the account name and the file list on the company social network"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Users should recognize and report anomalous behavior. Investigating or using someone else's credentials is not their role.",
+      "number": 1
+    },
+    {
+      "id": "sy0701-mc-035",
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.3",
+      "topic": "Protecting data",
+      "fact_key": "dlp-blocks-sensitive-data-from-leaving",
+      "stem": "A user tries to upload a spreadsheet of national ID numbers to a personal cloud drive. A control inspects the file and blocks the upload. Which control is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A load balancer"
+        },
+        {
+          "id": "B",
+          "text": "A secure baseline for a new laptop image"
+        },
+        {
+          "id": "C",
+          "text": "Data loss prevention"
+        },
+        {
+          "id": "D",
+          "text": "A generator"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Data loss prevention detects sensitive data and stops it from leaving through an unapproved channel.",
+      "number": 2
+    },
+    {
+      "id": "sy0701-mc-006",
+      "type": "multiple_choice",
+      "domain": "1",
+      "objective": "1.3",
+      "topic": "Change management",
+      "fact_key": "backout-plan-undoes-failed-change",
+      "stem": "A firewall change is installed during a maintenance window and immediately blocks the payroll application. Which change-management item tells the team how to return to the previous working state?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The standard operating procedure for new hires"
+        },
+        {
+          "id": "B",
+          "text": "The risk register"
+        },
+        {
+          "id": "C",
+          "text": "The backout plan"
+        },
+        {
+          "id": "D",
+          "text": "The service-level agreement"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The backout plan is the approved way to undo a change that fails. An SLA describes service targets, not how to reverse this change.",
+      "number": 3
+    },
+    {
+      "id": "sy0701-mc-009",
+      "type": "multiple_choice",
+      "domain": "1",
+      "objective": "1.4",
+      "topic": "Key exchange",
+      "fact_key": "diffie-hellman-agrees-shared-secret",
+      "stem": "Two servers need to agree on a symmetric session key across a network they do not trust. An observer can see the exchanged messages and still should not learn the key. Which approach does that?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Diffie-Hellman key exchange"
+        },
+        {
+          "id": "B",
+          "text": "Storing the same password in a shared spreadsheet"
+        },
+        {
+          "id": "C",
+          "text": "Sending the finished AES key in cleartext"
+        },
+        {
+          "id": "D",
+          "text": "Replacing the key with a one-way hash"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Diffie-Hellman lets the two parties derive a shared secret without sending that secret across the network. A hash is not a way to deliver a usable key.",
+      "number": 4
+    },
+    {
+      "id": "sy0701-pr-018",
+      "type": "project",
+      "domain": "5",
+      "objective": "5.3",
+      "topic": "Third-party risk",
+      "fact_key": "saas-review-before-signing",
+      "stem": "A department wants a new SaaS tool that will store customer names, emails, and support transcripts. The vendor sent a one-page brochure and a click-through order form. No security paperwork was provided.",
+      "task": "List what must be reviewed or added before customer data is sent to this vendor.",
+      "answer": {
+        "model_answer": "Review an independent assurance report such as a SOC 2, the vendor's security questionnaire answers, where the data will live, and how breaches are reported. Add a data-processing agreement, a confidentiality term, an SLA, and a right to audit or an equivalent ongoing assessment. Do not send customer data on the strength of the brochure.",
+        "required_points": [
+          "An independent assurance report or equivalent security review is required",
+          "Data location and breach notification are covered",
+          "A data-processing agreement or equivalent contract terms are required",
+          "Customer data is not sent based only on the brochure"
+        ]
+      },
+      "explanation": "Third-party review happens before the data moves. A brochure is not evidence of the vendor's controls.",
+      "number": 5,
+      "pbq": {
+        "kind": "match",
+        "rev": 3,
+        "instruction": "Before any customer data is sent to this vendor, which of these has to be in place? Drag each one into Required or Not enough.",
+        "bins": [
+          {
+            "id": "required",
+            "label": "Required"
+          },
+          {
+            "id": "not-enough",
+            "label": "Not enough"
+          }
+        ],
+        "items": [
+          {
+            "id": "soc",
+            "text": "SOC 2 report",
+            "bin": "required"
+          },
+          {
+            "id": "where",
+            "text": "Data location",
+            "bin": "required"
+          },
+          {
+            "id": "breach",
+            "text": "Breach notice",
+            "bin": "required"
+          },
+          {
+            "id": "dpa",
+            "text": "Data-processing agreement",
+            "bin": "required"
+          },
+          {
+            "id": "brochure",
+            "text": "Brochure",
+            "bin": "not-enough"
+          },
+          {
+            "id": "click",
+            "text": "Click-through form",
+            "bin": "not-enough"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sy0701-mc-045",
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.4",
+      "topic": "Security monitoring",
+      "fact_key": "siem-correlates-logs",
+      "stem": "Firewall logs, VPN logs, and laptop alerts are far apart. The team wants one place that collects them and raises an alert when the events line up. Which tool does that?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "SIEM"
+        },
+        {
+          "id": "B",
+          "text": "A PDU"
+        },
+        {
+          "id": "C",
+          "text": "A barcode scanner"
+        },
+        {
+          "id": "D",
+          "text": "A statement of work"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A SIEM collects security events and correlates them. A PDU distributes power and does not analyze logs.",
+      "number": 6
+    },
+    {
+      "id": "sy0701-mc-051",
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.6",
+      "topic": "Identity",
+      "fact_key": "federation-trusts-another-organizations-idp",
+      "stem": "A partner company signs in to your portal with accounts that their own identity provider issued. Your portal trusts those assertions. Which arrangement is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A local account created by hand on one laptop"
+        },
+        {
+          "id": "B",
+          "text": "Port security"
+        },
+        {
+          "id": "C",
+          "text": "Federation"
+        },
+        {
+          "id": "D",
+          "text": "A differential backup"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Federation lets users from another organization authenticate with that organization's identity provider. A local laptop account does not cross that boundary.",
+      "number": 7
+    },
+    {
+      "id": "sy0701-mc-015",
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.2",
+      "topic": "Impersonation",
+      "fact_key": "typosquatting-uses-a-lookalike-domain",
+      "stem": "An attacker registers a domain that differs from the company domain by one character and sends mail from it. Which technique is the domain itself?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Bluejacking"
+        },
+        {
+          "id": "B",
+          "text": "An evil twin access point"
+        },
+        {
+          "id": "C",
+          "text": "Typosquatting"
+        },
+        {
+          "id": "D",
+          "text": "RFID cloning"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Typosquatting relies on a lookalike name. An evil twin is a rogue wireless access point, not a domain name.",
+      "number": 8
+    },
+    {
+      "id": "sy0701-mc-028",
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.1",
+      "topic": "Network infrastructure",
+      "fact_key": "sdn-separates-control-and-data-planes",
+      "stem": "Network devices forward packets, while a central controller decides the forwarding rules and pushes them to those devices. Which concept is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A screened subnet with no central policy"
+        },
+        {
+          "id": "B",
+          "text": "Port security limited to one MAC address"
+        },
+        {
+          "id": "C",
+          "text": "Wi-Fi protected setup"
+        },
+        {
+          "id": "D",
+          "text": "Software-defined networking"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Software-defined networking separates the control plane, which decides, from the data plane, which forwards.",
+      "number": 9
+    },
+    {
+      "id": "sy0701-mc-014",
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.2",
+      "topic": "Watering hole",
+      "fact_key": "watering-hole-compromises-a-trusted-site",
+      "stem": "Attackers compromise a trade-association website that engineers visit every morning, then use that site to deliver malware to visitors. What is this pattern called?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Tailgating"
+        },
+        {
+          "id": "B",
+          "text": "Watering-hole attack"
+        },
+        {
+          "id": "C",
+          "text": "Password spraying"
+        },
+        {
+          "id": "D",
+          "text": "A logic bomb"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A watering-hole attack compromises a site the targets already trust and visit. Tailgating is a physical following-in attack.",
+      "number": 10
+    },
+    {
+      "id": "sy0701-pr-014",
+      "type": "project",
+      "domain": "4",
+      "objective": "4.6",
+      "topic": "Identity and access management",
+      "fact_key": "privileged-access-is-named-and-recorded",
+      "stem": "Database administrators currently share one root password written on a wiki page. They use it at any hour, from any workstation, and the database does not record which person typed it.",
+      "task": "Design the replacement for that shared password.",
+      "answer": {
+        "model_answer": "Give each administrator a named account. Put the privileged credential in a vault, check it out for a limited time, and require multifactor authentication. Record the session. Remove the shared password from the wiki and from the database.",
+        "required_points": [
+          "Each administrator has a named account",
+          "The shared password is removed",
+          "Privileged use goes through a vault with multifactor authentication and a time limit",
+          "The session is logged so the person who used it can be identified"
+        ]
+      },
+      "explanation": "Privileged access management replaces a shared secret with named, time-limited, recorded access.",
+      "number": 11,
+      "pbq": {
+        "kind": "match",
+        "instruction": "Build the replacement for the shared root password. Put each practice in the column that fits.",
+        "bins": [
+          {
+            "id": "use",
+            "label": "Use this"
+          },
+          {
+            "id": "remove",
+            "label": "Remove this"
+          }
+        ],
+        "items": [
+          {
+            "id": "named",
+            "text": "A named account for each administrator",
+            "bin": "use"
+          },
+          {
+            "id": "vault",
+            "text": "A vault checkout that requires MFA and expires",
+            "bin": "use"
+          },
+          {
+            "id": "log",
+            "text": "A session log that names the person who used the privilege",
+            "bin": "use"
+          },
+          {
+            "id": "shared",
+            "text": "One shared root password stored on the wiki",
+            "bin": "remove"
+          },
+          {
+            "id": "any",
+            "text": "Using that password from any workstation, with no record of who typed it",
+            "bin": "remove"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sy0701-mc-012",
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.1",
+      "topic": "Threat actors",
+      "fact_key": "nation-state-espionage-motivation",
+      "stem": "A defense supplier finds quiet, long-lived access to its design file share. The access is careful, avoids ransom notes, and lines up with a foreign intelligence interest. Which motivation fits best?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Service disruption as the only goal"
+        },
+        {
+          "id": "B",
+          "text": "A joke or chaotic vandalism"
+        },
+        {
+          "id": "C",
+          "text": "Short-term blackmail of one employee"
+        },
+        {
+          "id": "D",
+          "text": "Espionage"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Espionage seeks information and persistent access. A ransom note or a brief outage would point at a different motivation.",
+      "number": 12
+    },
+    {
+      "id": "sy0701-mc-068",
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.5",
+      "topic": "Penetration tests",
+      "fact_key": "pentest-is-authorized-and-exploits",
+      "stem": "A signed engagement lets a test team try to exploit systems during a two-week window, stay inside a written scope, and stop at agreed targets. How does this differ from a vulnerability scan?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It is illegal because any exploit attempt is unauthorized"
+        },
+        {
+          "id": "B",
+          "text": "It only reads banners and never attempts exploitation"
+        },
+        {
+          "id": "C",
+          "text": "It replaces the need for a rules-of-engagement document"
+        },
+        {
+          "id": "D",
+          "text": "It is an authorized test that attempts exploitation within the agreed scope"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A penetration test is authorized and attempts to exploit findings inside the rules of engagement. A vulnerability scan identifies weaknesses and does not go on to exploit them.",
+      "number": 13
+    },
+    {
+      "id": "sy0701-mc-005",
+      "type": "multiple_choice",
+      "domain": "1",
+      "objective": "1.2",
+      "topic": "Zero trust",
+      "fact_key": "zero-trust-verifies-every-request",
+      "stem": "An architecture treats the office network as no more trustworthy than the internet. Every request is authenticated and authorized, and the device posture is checked again, even for users who already passed through the VPN. Which model is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Zero trust"
+        },
+        {
+          "id": "B",
+          "text": "Implicit trust inside the perimeter"
+        },
+        {
+          "id": "C",
+          "text": "A single security domain with one firewall"
+        },
+        {
+          "id": "D",
+          "text": "Security through obscurity"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Zero trust does not grant access because a device is on a particular network. Each request is verified.",
+      "number": 14
+    },
+    {
+      "id": "sy0701-mc-036",
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.4",
+      "topic": "Resiliency",
+      "fact_key": "rto-is-restore-time-rpo-is-data-loss",
+      "stem": "Leadership says the ordering system may lose no more than 15 minutes of transactions and must be usable again within 4 hours of a failure. Which pairing is correct?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "RPO is 4 hours and RTO is 15 minutes"
+        },
+        {
+          "id": "B",
+          "text": "MTBF is 15 minutes and MTTR is 4 hours, with no recovery objectives involved"
+        },
+        {
+          "id": "C",
+          "text": "Both numbers are availability percentages"
+        },
+        {
+          "id": "D",
+          "text": "RPO is 15 minutes and RTO is 4 hours"
+        }
+      ],
+      "answer": "D",
+      "explanation": "RPO is how much data you can afford to lose, measured in time. RTO is how long you can take to restore the service.",
+      "number": 15
+    },
+    {
+      "id": "sy0701-mc-055",
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.7",
+      "topic": "Automation",
+      "fact_key": "soar-runs-response-playbooks",
+      "stem": "When a high-severity phishing alert fires, a tool opens a ticket, quarantines the message, and disables the cited link without an analyst clicking through each step. Which tool class is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A UPS"
+        },
+        {
+          "id": "B",
+          "text": "A data owner"
+        },
+        {
+          "id": "C",
+          "text": "SOAR"
+        },
+        {
+          "id": "D",
+          "text": "A memorandum of agreement with no technical action"
+        }
+      ],
+      "answer": "C",
+      "explanation": "SOAR executes response playbooks. A SIEM may raise the alert, but the automatic response actions are the orchestration piece.",
+      "number": 16
+    },
+    {
+      "id": "sy0701-mc-062",
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.2",
+      "topic": "Risk analysis",
+      "fact_key": "qualitative-uses-ranks-not-dollars",
+      "stem": "A workshop rates risks as high, medium, or low based on expert judgment. No dollar value is calculated. Which analysis is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Quantitative"
+        },
+        {
+          "id": "B",
+          "text": "Qualitative"
+        },
+        {
+          "id": "C",
+          "text": "A penetration test"
+        },
+        {
+          "id": "D",
+          "text": "A differential backup"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Qualitative analysis uses ranks. Quantitative analysis uses numeric values such as dollars.",
+      "number": 17
+    },
+    {
+      "id": "sy0701-mc-049",
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.5",
+      "topic": "Endpoint security",
+      "fact_key": "edr-watches-behavior-and-can-respond",
+      "stem": "Antivirus quarantined a known file last year. The team now also wants the laptop agent to notice suspicious process behavior and isolate the laptop. Which product class adds that?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Endpoint detection and response"
+        },
+        {
+          "id": "B",
+          "text": "A surge suppressor"
+        },
+        {
+          "id": "C",
+          "text": "A community cloud contract"
+        },
+        {
+          "id": "D",
+          "text": "A bollard"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Endpoint detection and response watches behavior and can contain the host. A traditional antivirus signature does not provide that response by itself.",
+      "number": 18
+    },
+    {
+      "id": "sy0701-mc-008",
+      "type": "multiple_choice",
+      "domain": "1",
+      "objective": "1.4",
+      "topic": "Encrypting data",
+      "fact_key": "encryption-provides-confidentiality-hash-does-not",
+      "stem": "A database of customer records must remain unreadable if the disk is stolen. Which control meets that goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "SHA-256 hashes of each record stored beside the record"
+        },
+        {
+          "id": "B",
+          "text": "A digital signature on the database file"
+        },
+        {
+          "id": "C",
+          "text": "A checksum used only to detect bit errors"
+        },
+        {
+          "id": "D",
+          "text": "Encryption of the data at rest"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Encryption keeps stolen data unreadable, which is confidentiality. A hash or checksum can show that data changed, but it does not hide the data.",
+      "number": 19
+    },
+    {
+      "id": "sy0701-mc-052",
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.6",
+      "topic": "Multifactor authentication",
+      "fact_key": "password-plus-pin-is-not-mfa",
+      "stem": "A login asks for a password and then for a PIN that the user memorized. No device or biometric is involved. Does this meet multifactor authentication?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Yes, because two secrets were typed"
+        },
+        {
+          "id": "B",
+          "text": "Yes, because a PIN is something you have"
+        },
+        {
+          "id": "C",
+          "text": "Yes, because the PIN is issued by a token"
+        },
+        {
+          "id": "D",
+          "text": "No, because both factors are something you know"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Multifactor authentication needs factors of different types. A password and a memorized PIN are both knowledge factors.",
+      "number": 20
+    },
+    {
+      "id": "sy0701-mc-018",
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.3",
+      "topic": "Cross-site scripting",
+      "fact_key": "stored-input-runs-in-another-browser",
+      "stem": "A comment field stores whatever a visitor submits. When another person opens the page, their browser runs a script that was saved in that comment. Which vulnerability is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "SQL injection"
+        },
+        {
+          "id": "B",
+          "text": "Cross-site scripting"
+        },
+        {
+          "id": "C",
+          "text": "A race condition"
+        },
+        {
+          "id": "D",
+          "text": "Password spraying"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Cross-site scripting injects a script that runs in another user's browser. SQL injection targets the database query, not the browser.",
+      "number": 21
+    },
+    {
+      "id": "sy0701-mc-027",
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.1",
+      "topic": "Cloud infrastructures",
+      "fact_key": "iaas-customer-secures-the-os",
+      "stem": "A team rents virtual machines. The provider patches the hypervisor and the physical hosts. The team patches the guest operating systems and their applications. Which service model is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Software as a service"
+        },
+        {
+          "id": "B",
+          "text": "Platform as a service, where the provider also patches the guest OS"
+        },
+        {
+          "id": "C",
+          "text": "Infrastructure as a service"
+        },
+        {
+          "id": "D",
+          "text": "A community cloud, which names a deployment model rather than this split"
+        }
+      ],
+      "answer": "C",
+      "explanation": "In infrastructure as a service the customer secures the operating system and applications. In software as a service the provider runs the application.",
+      "number": 22
+    },
+    {
+      "id": "sy0701-pr-010",
+      "type": "project",
+      "domain": "4",
+      "objective": "4.1",
+      "topic": "Secure baselines",
+      "fact_key": "new-server-baseline-checklist",
+      "stem": "A new Linux web server will be exposed to the internet tomorrow. It was installed from a generic image with a shared root password, every package the image vendor included, and no host firewall.",
+      "task": "List the baseline changes required before the server is exposed. Do not include steps for attacking it.",
+      "answer": {
+        "model_answer": "Replace the shared root login with named administrator accounts, turn off unused services and remove unused packages, apply current patches, enable a host firewall that allows only the web ports, and send logs to the central log server. Record this build as the baseline.",
+        "required_points": [
+          "Shared root access is removed in favor of named accounts",
+          "Unused services and packages are removed",
+          "Patches are applied before exposure",
+          "A host firewall limits listening services and logs are retained centrally"
+        ]
+      },
+      "explanation": "A baseline is the set of required settings a new system must meet before it is trusted in production.",
+      "number": 23,
+      "pbq": {
+        "kind": "match",
+        "instruction": "Decide what happens to this image before the server is reachable from the internet.",
+        "bins": [
+          {
+            "id": "before",
+            "label": "Do this before exposure"
+          },
+          {
+            "id": "leave",
+            "label": "Reject this"
+          }
+        ],
+        "items": [
+          {
+            "id": "named",
+            "text": "Replace the shared root password with named accounts",
+            "bin": "before"
+          },
+          {
+            "id": "packages",
+            "text": "Remove packages and services this server does not need",
+            "bin": "before"
+          },
+          {
+            "id": "patch",
+            "text": "Apply current patches",
+            "bin": "before"
+          },
+          {
+            "id": "fw",
+            "text": "Turn on a host firewall that allows only the published service",
+            "bin": "before"
+          },
+          {
+            "id": "logs",
+            "text": "Send logs to a central store",
+            "bin": "before"
+          },
+          {
+            "id": "all",
+            "text": "Keep every package the generic image included",
+            "bin": "leave"
+          },
+          {
+            "id": "root",
+            "text": "Keep the shared root password",
+            "bin": "leave"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sy0701-mc-038",
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.4",
+      "topic": "Power resiliency",
+      "fact_key": "ups-bridges-generator-covers-long-outage",
+      "stem": "The data center needs the servers to stay up through a 30-second utility blink, and also through an outage that lasts all afternoon. Which pair matches those two needs?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A surge strip for the afternoon and a policy document for the blink"
+        },
+        {
+          "id": "B",
+          "text": "A UPS for the blink and a generator for the long outage"
+        },
+        {
+          "id": "C",
+          "text": "Two generators and no short-term battery"
+        },
+        {
+          "id": "D",
+          "text": "RAID for power and a firewall for the outage"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A UPS covers short interruptions and gives time to shut down or transfer. A generator supplies power for a long outage.",
+      "number": 24
+    },
+    {
+      "id": "sy0701-mc-025",
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "Password attacks",
+      "fact_key": "spraying-tries-one-password-everywhere",
+      "stem": "Logs show the password Summer2026! attempted once against hundreds of accounts, then a second common password attempted the same way. Which attack is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Password spraying"
+        },
+        {
+          "id": "B",
+          "text": "Brute force of one account with millions of guesses"
+        },
+        {
+          "id": "C",
+          "text": "A buffer overflow"
+        },
+        {
+          "id": "D",
+          "text": "VM escape"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Spraying tries a few passwords against many accounts to avoid lockouts. Brute force throws a huge guess list at one account.",
+      "number": 25
+    },
+    {
+      "id": "sy0701-mc-050",
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.6",
+      "topic": "Identity",
+      "fact_key": "sso-uses-one-authentication-for-many-apps",
+      "stem": "Employees sign in once to the company identity provider and then open email and the VPN without a second password prompt. Which capability is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A shared local administrator password on every PC"
+        },
+        {
+          "id": "B",
+          "text": "Single sign-on"
+        },
+        {
+          "id": "C",
+          "text": "A honeypot"
+        },
+        {
+          "id": "D",
+          "text": "Data masking"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Single sign-on lets one authentication serve multiple applications. Sharing one local administrator password is not single sign-on.",
+      "number": 26
+    },
+    {
+      "id": "sy0701-mc-013",
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.2",
+      "topic": "Phishing",
+      "fact_key": "smishing-uses-text-messages",
+      "stem": "Employees receive text messages that pretend to be the bank and ask them to open a link. Which vector is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Smishing"
+        },
+        {
+          "id": "B",
+          "text": "Vishing"
+        },
+        {
+          "id": "C",
+          "text": "A watering-hole site"
+        },
+        {
+          "id": "D",
+          "text": "A malicious USB drive left in the parking lot"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Smishing is phishing over SMS or another text channel. Vishing uses a voice call.",
+      "number": 27
+    },
+    {
+      "id": "sy0701-pr-020",
+      "type": "project",
+      "domain": "5",
+      "objective": "5.6",
+      "topic": "Security awareness",
+      "fact_key": "awareness-after-a-real-phish-click",
+      "stem": "Three employees entered credentials on a real phishing site last week. The passwords were reset. Leadership wants the rest of the company to get better at reporting these messages, without posting the employees' names.",
+      "task": "Outline a 30-day awareness response.",
+      "answer": {
+        "model_answer": "Coach the people involved privately and confirm their passwords were reset. Send a short company reminder that shows how to report a suspicious message, without naming anyone. Run a simulated phishing exercise within 30 days and measure how many people report it versus how many interact with it. Use that rate to decide the next training, not a public list of names.",
+        "required_points": [
+          "The affected users are coached privately and their credentials stay reset",
+          "A company reminder explains how to report a suspicious message",
+          "Nobody is named publicly",
+          "A simulated phishing exercise measures the report rate within 30 days"
+        ]
+      },
+      "explanation": "Awareness after a real incident should change reporting behavior. Public blame is not a control, and a poster with no measurement does not show whether anything improved.",
+      "number": 28,
+      "pbq": {
+        "kind": "match",
+        "instruction": "Choose the 30-day response. Do not name the people who entered credentials.",
+        "bins": [
+          {
+            "id": "do",
+            "label": "Do this"
+          },
+          {
+            "id": "dont",
+            "label": "Do not do this"
+          }
+        ],
+        "items": [
+          {
+            "id": "coach",
+            "text": "Coach the three employees in private and leave the password resets in place",
+            "bin": "do"
+          },
+          {
+            "id": "remind",
+            "text": "Remind the company how to report a suspicious message, without names",
+            "bin": "do"
+          },
+          {
+            "id": "sim",
+            "text": "Run a phishing simulation and measure how many people report it",
+            "bin": "do"
+          },
+          {
+            "id": "names",
+            "text": "Email the company the names of the three people who entered credentials",
+            "bin": "dont"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sy0701-mc-064",
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.3",
+      "topic": "Third-party risk",
+      "fact_key": "right-to-audit-allows-an-assessment",
+      "stem": "Before signing, the security team wants the contract to let them review the vendor's controls or hire an assessor to do it. Which clause is that?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A force-majeure clause"
+        },
+        {
+          "id": "B",
+          "text": "A marketing right to use the customer's logo"
+        },
+        {
+          "id": "C",
+          "text": "An automatic renewal with no review"
+        },
+        {
+          "id": "D",
+          "text": "A right-to-audit clause"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A right-to-audit clause preserves the ability to assess the vendor. Renewal terms do not grant that review.",
+      "number": 29
+    },
+    {
+      "id": "sy0701-pr-019",
+      "type": "project",
+      "domain": "5",
+      "objective": "5.5",
+      "topic": "Audits and assessments",
+      "fact_key": "audit-finding-needs-owner-and-date",
+      "stem": "An internal audit finds that four production databases have no tested restore. The audit report is filed, and no ticket is opened. Six months later the same finding is repeated.",
+      "task": "State how the finding should have been handled after the first report so it would not simply reappear.",
+      "answer": {
+        "model_answer": "Assign an owner, record the finding in the tracking system, set a due date, and define the evidence that will close it, such as a successful test restore. Review the open item until that evidence exists. Filing the report without an owner leaves the finding unchanged.",
+        "required_points": [
+          "The finding is assigned to an owner",
+          "A due date is set",
+          "Closure requires evidence of a successful restore test",
+          "The item stays open until that evidence exists"
+        ]
+      },
+      "explanation": "An audit finding changes nothing until someone owns it and has to show evidence that it is fixed.",
+      "number": 30,
+      "pbq": {
+        "kind": "order",
+        "instruction": "Put the handling of the restore finding in order, from the first action to the last.",
+        "steps": [
+          {
+            "id": "owner",
+            "text": "Assign the finding to an owner"
+          },
+          {
+            "id": "date",
+            "text": "Set a due date"
+          },
+          {
+            "id": "evidence",
+            "text": "Require evidence of a successful restore test"
+          },
+          {
+            "id": "open",
+            "text": "Keep the finding open until that evidence is attached"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sy0701-mc-041",
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.2",
+      "topic": "Asset management",
+      "fact_key": "disposal-includes-wiping-the-device",
+      "stem": "A laptop is leaving the company permanently. Asset records still show the old owner, and the disk has not been erased. Which asset step was skipped?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Sanitization or secure disposal, including wiping the disk and updating the inventory"
+        },
+        {
+          "id": "B",
+          "text": "Buying a second laptop for the same person"
+        },
+        {
+          "id": "C",
+          "text": "Publishing the disk contents on the intranet"
+        },
+        {
+          "id": "D",
+          "text": "Turning the laptop into a guest access point"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Disposal covers wiping or destroying the media and removing the asset from active inventory. Leaving the data and the old owner on the record is an incomplete handoff.",
+      "number": 31
+    },
+    {
+      "id": "sy0701-mc-031",
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.2",
+      "topic": "Network appliances",
+      "fact_key": "waf-inspects-web-application-traffic",
+      "stem": "A storefront keeps getting malicious input in its web forms. The team wants a control that understands web requests and can block those inputs before they reach the application. Which appliance fits?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A layer-2 switch with no packet inspection"
+        },
+        {
+          "id": "B",
+          "text": "A wireless access point"
+        },
+        {
+          "id": "C",
+          "text": "A web application firewall"
+        },
+        {
+          "id": "D",
+          "text": "A tape library"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A web application firewall inspects HTTP traffic for application attacks. A plain switch does not understand the web request.",
+      "number": 32
+    },
+    {
+      "id": "sy0701-mc-011",
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.1",
+      "topic": "Threat actors",
+      "fact_key": "organized-crime-motivated-by-money",
+      "stem": "A group deploys ransomware across a hospital and demands payment to provide a decryption key. The group is not tied to a government. Which pairing fits best?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Hacktivist motivated by a political message"
+        },
+        {
+          "id": "B",
+          "text": "Nation-state motivated by espionage"
+        },
+        {
+          "id": "C",
+          "text": "Organized crime motivated by financial gain"
+        },
+        {
+          "id": "D",
+          "text": "Shadow IT motivated by convenience"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Organized crime runs extortion for money. A hacktivist action is driven by a cause, and espionage aims at long-term intelligence rather than a ransom.",
+      "number": 33
+    },
+    {
+      "id": "sy0701-mc-063",
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.3",
+      "topic": "Agreement types",
+      "fact_key": "sow-defines-the-specific-work",
+      "stem": "A vendor already has a master contract with the company. For one new project the company needs the deliverables, timeline, and price of that project only. Which document is added?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A nondisclosure agreement, which only covers secrecy"
+        },
+        {
+          "id": "B",
+          "text": "A memorandum of understanding with no deliverables"
+        },
+        {
+          "id": "C",
+          "text": "A statement of work"
+        },
+        {
+          "id": "D",
+          "text": "A secure baseline"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A statement of work defines a specific piece of work. The master agreement sets the general terms that the statement of work sits under.",
+      "number": 34
+    },
+    {
+      "id": "sy0701-mc-033",
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.3",
+      "topic": "States of data",
+      "fact_key": "data-on-a-screen-is-in-use",
+      "stem": "A nurse opens a patient record and the details are visible on the workstation screen. Which state is that data in?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "In use"
+        },
+        {
+          "id": "B",
+          "text": "At rest on powered-off encrypted media"
+        },
+        {
+          "id": "C",
+          "text": "In transit on a wire, and nowhere else"
+        },
+        {
+          "id": "D",
+          "text": "Tokenized, so the screen shows only a vault token"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Data in use is being accessed or processed, including data shown to a user. Data at rest is stored, and data in transit is moving across a network.",
+      "number": 35
+    },
+    {
+      "id": "sy0701-mc-057",
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.9",
+      "topic": "Log data",
+      "fact_key": "authentication-log-shows-a-successful-signin",
+      "stem": "An investigator needs to know whether a specific user signed in successfully at 01:12, and from which address. Which source answers that directly?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The identity provider or operating-system authentication log"
+        },
+        {
+          "id": "B",
+          "text": "A power-distribution unit log that only shows load"
+        },
+        {
+          "id": "C",
+          "text": "A photograph of the badge printer"
+        },
+        {
+          "id": "D",
+          "text": "The spare-parts inventory"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Authentication logs record sign-in success or failure, the account, the time, and the source. A power log does not.",
+      "number": 36
+    },
+    {
+      "id": "sy0701-mc-066",
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.4",
+      "topic": "Compliance",
+      "fact_key": "personal-data-breach-can-require-notification",
+      "stem": "An attacker downloads a database of customer names, emails, and national ID numbers. The records were not encrypted. Besides fixing the hole, which obligation should the team expect to evaluate?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "No notice to anyone, because the data was only copied"
+        },
+        {
+          "id": "B",
+          "text": "Notification to affected people and regulators if the applicable rules require it"
+        },
+        {
+          "id": "C",
+          "text": "Immediate publication of the database so customers can search it"
+        },
+        {
+          "id": "D",
+          "text": "Deletion of the incident record"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A breach of personal data often requires notice to the people affected and to a regulator. Publishing the stolen database would spread the data further.",
+      "number": 37
+    },
+    {
+      "id": "sy0701-mc-017",
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.3",
+      "topic": "SQL injection",
+      "fact_key": "database-query-changed-by-input",
+      "stem": "A login form places the visitor's input directly into a database query. Crafted input changes which rows the database returns, including rows the visitor should not see. Which vulnerability is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "SQL injection"
+        },
+        {
+          "id": "B",
+          "text": "Cross-site scripting"
+        },
+        {
+          "id": "C",
+          "text": "A buffer overflow in the network card"
+        },
+        {
+          "id": "D",
+          "text": "VM escape"
+        }
+      ],
+      "answer": "A",
+      "explanation": "SQL injection changes a database query by using untrusted input. Cross-site scripting runs a script in a browser, which is not what this form does.",
+      "number": 38
+    },
+    {
+      "id": "sy0701-mc-004",
+      "type": "multiple_choice",
+      "domain": "1",
+      "objective": "1.2",
+      "topic": "Non-repudiation",
+      "fact_key": "digital-signature-provides-nonrepudiation",
+      "stem": "A customer claims they never sent an order. The message includes a valid digital signature made with the private key that only the customer's account controls. Which property lets the company rely on that message?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Obfuscation"
+        },
+        {
+          "id": "B",
+          "text": "Perfect forward secrecy"
+        },
+        {
+          "id": "C",
+          "text": "Tokenization"
+        },
+        {
+          "id": "D",
+          "text": "Non-repudiation"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A valid digital signature ties the message to the sender's private key, so the sender cannot credibly deny sending it. That property is non-repudiation.",
+      "number": 39
+    },
+    {
+      "id": "sy0701-mc-069",
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.6",
+      "topic": "Security awareness",
+      "fact_key": "simulated-phish-measures-recognition",
+      "stem": "Leadership wants to know whether employees can recognize a payroll phish, not merely whether they attended a class. Which measure fits?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A simulated phishing exercise that records who reports the message and who interacts with it"
+        },
+        {
+          "id": "B",
+          "text": "Counting how many posters are in the break room"
+        },
+        {
+          "id": "C",
+          "text": "Asking each person to forward real suspicious mail to their personal account"
+        },
+        {
+          "id": "D",
+          "text": "Disabling the report-phish button so only the class completion rate remains"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A simulated phishing exercise measures behavior. Poster counts do not show whether anyone can spot the message.",
+      "number": 40
+    },
+    {
+      "id": "sy0701-pr-003",
+      "type": "project",
+      "domain": "2",
+      "objective": "2.2",
+      "topic": "Phishing",
+      "fact_key": "reported-phish-response-blocks-and-searches",
+      "stem": "An employee forwards a payroll email and says they did not click the link. The link points at a domain one character off from the company domain. Other employees may have received the same message.",
+      "task": "State what the employee should have done and what the security team does next. Do not describe how to build a similar message.",
+      "answer": {
+        "model_answer": "The employee was right not to use the link and should report messages like this. The team confirms the lookalike domain, blocks it, searches mail for other copies, and removes them. If logs show anyone submitted credentials, those passwords are reset and the sign-ins are reviewed.",
+        "required_points": [
+          "The user reports the message and does not use the link",
+          "The lookalike domain is blocked",
+          "Mail logs are searched and remaining copies are removed",
+          "Any account that submitted credentials is reset and reviewed"
+        ]
+      },
+      "explanation": "The response contains the message, protects other recipients, and checks whether any credentials were actually exposed.",
+      "number": 41,
+      "pbq": {
+        "kind": "order",
+        "instruction": "Order the response. The employee's action comes before the team's cleanup.",
+        "steps": [
+          {
+            "id": "report",
+            "text": "The employee reports the message and does not open the link"
+          },
+          {
+            "id": "block",
+            "text": "Block the lookalike domain"
+          },
+          {
+            "id": "purge",
+            "text": "Search the mail logs and remove the remaining copies"
+          },
+          {
+            "id": "reset",
+            "text": "Reset and review any account that submitted credentials"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sy0701-mc-002",
+      "type": "multiple_choice",
+      "domain": "1",
+      "objective": "1.1",
+      "topic": "Security controls",
+      "fact_key": "compensating-control-replaces-primary",
+      "stem": "A legacy application cannot support multifactor authentication. Until it is replaced, administrators may reach it only from a locked-down jump server that itself requires multifactor authentication. What type of control is the jump server in this situation?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Deterrent"
+        },
+        {
+          "id": "B",
+          "text": "Directive"
+        },
+        {
+          "id": "C",
+          "text": "Compensating"
+        },
+        {
+          "id": "D",
+          "text": "Corrective"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A compensating control is an alternative used when the preferred control cannot be applied. A corrective control fixes damage after an event.",
+      "number": 42
+    },
+    {
+      "id": "sy0701-mc-037",
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.4",
+      "topic": "Backups",
+      "fact_key": "differential-copies-changes-since-full",
+      "stem": "Sunday a full backup runs. Each weeknight copies every change since Sunday, not just the changes since the previous night. To restore, the team needs Sunday plus the latest weeknight copy. Which backup is the weeknight job?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Differential"
+        },
+        {
+          "id": "B",
+          "text": "Incremental, which would require every nightly copy since the full"
+        },
+        {
+          "id": "C",
+          "text": "A snapshot stored on the same disks as the only copy"
+        },
+        {
+          "id": "D",
+          "text": "A backup that copies nothing because hashing replaced it"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A differential backup copies changes since the last full backup, so restore needs the full plus the latest differential. An incremental backup copies changes since the last backup of any kind.",
+      "number": 43
+    },
+    {
+      "id": "sy0701-mc-039",
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.1",
+      "topic": "Secure baselines",
+      "fact_key": "baseline-is-the-required-configuration",
+      "stem": "Every new laptop is imaged with disk encryption, a host firewall, and a ban on local administrator rights. That image is the configuration the company says every laptop must match. What is that image called?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A honeynet"
+        },
+        {
+          "id": "B",
+          "text": "A penetration-test report"
+        },
+        {
+          "id": "C",
+          "text": "A secure baseline"
+        },
+        {
+          "id": "D",
+          "text": "A memorandum of understanding"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A secure baseline is the approved configuration that systems are built from and checked against.",
+      "number": 44
+    },
+    {
+      "id": "sy0701-mc-065",
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.4",
+      "topic": "Privacy",
+      "fact_key": "privacy-governs-proper-use-of-personal-data",
+      "stem": "A team encrypted a database of customer profiles, then used those profiles for an advertising campaign the customers were not told about. Encryption was intact. Which problem remains?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A privacy failure, because personal data was used beyond the stated purpose"
+        },
+        {
+          "id": "B",
+          "text": "A hash collision"
+        },
+        {
+          "id": "C",
+          "text": "A missing generator"
+        },
+        {
+          "id": "D",
+          "text": "A Wi-Fi deauthentication attack"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Encryption protected confidentiality. Privacy still limits why personal data may be used and who must be told.",
+      "number": 45
+    },
+    {
+      "id": "sy0701-mc-054",
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.7",
+      "topic": "Automation",
+      "fact_key": "bad-automation-spreads-a-mistake-quickly",
+      "stem": "A script that creates user accounts is given to every site. One run used the wrong group and created 2,000 overly privileged accounts in a minute. Which statement fits?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Automation removed the need to review changes"
+        },
+        {
+          "id": "B",
+          "text": "The main risk shown here is that a bad change is copied at high speed"
+        },
+        {
+          "id": "C",
+          "text": "Scripts cannot affect access control"
+        },
+        {
+          "id": "D",
+          "text": "This outcome is an example of a generator test"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Automation is consistent and fast, including when the action is wrong. That is why scripted changes still need review and a limited blast radius.",
+      "number": 46
+    },
+    {
+      "id": "sy0701-mc-021",
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "Viruses and worms",
+      "fact_key": "worm-spreads-without-user-action",
+      "stem": "Malware copies itself from host to host across the network without anyone opening a file. Which type is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Worm"
+        },
+        {
+          "id": "B",
+          "text": "Virus that only runs when a user opens an infected document"
+        },
+        {
+          "id": "C",
+          "text": "Bloatware"
+        },
+        {
+          "id": "D",
+          "text": "A honeytoken"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A worm propagates on its own. A virus needs a host file and, typically, a user action to run.",
+      "number": 47
+    },
+    {
+      "id": "sy0701-mc-053",
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.6",
+      "topic": "Access controls",
+      "fact_key": "abac-uses-attributes-beyond-the-role",
+      "stem": "A file may be opened only when the person is in Finance, the laptop is on the corporate network, and the time is during business hours. Which model matches those combined conditions?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Attribute-based access control"
+        },
+        {
+          "id": "B",
+          "text": "A rule that grants every authenticated user the same rights"
+        },
+        {
+          "id": "C",
+          "text": "Discretionary access where the file owner emails the file to anyone"
+        },
+        {
+          "id": "D",
+          "text": "Physical control of the parking gate"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Attribute-based access control evaluates attributes such as role, location, and time together. A single shared grant does not express those conditions.",
+      "number": 48
+    },
+    {
+      "id": "sy0701-pr-013",
+      "type": "project",
+      "domain": "4",
+      "objective": "4.5",
+      "topic": "Email security",
+      "fact_key": "spf-dkim-dmarc-roles",
+      "stem": "Customers are receiving forged mail that uses your exact domain. You may publish DNS records and change mail policy. You cannot ask every customer to install new software.",
+      "task": "Name the three mail-authentication controls to deploy and the job of each.",
+      "answer": {
+        "model_answer": "Publish SPF to name the servers allowed to send for the domain. Sign messages with DKIM so receivers can check they were not altered. Publish DMARC so receivers know what to do when SPF or DKIM fails, and so you receive reports.",
+        "required_points": [
+          "SPF is included and described as the list of allowed sending servers",
+          "DKIM is included and described as a signature check",
+          "DMARC is included and described as the policy for failures",
+          "All three are deployed together rather than any one of them alone"
+        ]
+      },
+      "explanation": "SPF, DKIM, and DMARC answer different questions. Receivers need all three to judge mail that claims to be from your domain.",
+      "number": 49,
+      "pbq": {
+        "kind": "match",
+        "instruction": "Match each control to the job it does for forged mail from your domain.",
+        "bins": [
+          {
+            "id": "spf",
+            "label": "Publish the servers allowed to send your domain"
+          },
+          {
+            "id": "dkim",
+            "label": "Sign messages so receivers can detect a change"
+          },
+          {
+            "id": "dmarc",
+            "label": "Tell receivers what to do when those checks fail"
+          },
+          {
+            "id": "no",
+            "label": "Not something you can deploy in DNS"
+          }
+        ],
+        "items": [
+          {
+            "id": "spf",
+            "text": "SPF",
+            "bin": "spf"
+          },
+          {
+            "id": "dkim",
+            "text": "DKIM",
+            "bin": "dkim"
+          },
+          {
+            "id": "dmarc",
+            "text": "DMARC",
+            "bin": "dmarc"
+          },
+          {
+            "id": "client",
+            "text": "Ask every customer to install a new mail program",
+            "bin": "no"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sy0701-mc-032",
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.2",
+      "topic": "Firewall types",
+      "fact_key": "stateful-firewall-tracks-connections",
+      "stem": "A firewall allows return traffic for a connection a user started and blocks unsolicited inbound packets that are not part of that connection. Which firewall behavior is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Stateless filtering that judges each packet alone with no memory of the connection"
+        },
+        {
+          "id": "B",
+          "text": "A hub repeating every frame"
+        },
+        {
+          "id": "C",
+          "text": "Network address translation by itself, with no connection tracking"
+        },
+        {
+          "id": "D",
+          "text": "Stateful inspection"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A stateful firewall remembers connections. A stateless filter cannot tell a reply apart from a new inbound packet without extra rules.",
+      "number": 50
+    },
+    {
+      "id": "sy0701-pr-015",
+      "type": "project",
+      "domain": "4",
+      "objective": "4.8",
+      "topic": "Incident response",
+      "fact_key": "ransomware-contain-then-recover-clean",
+      "stem": "A file server shows a ransom note and encrypted shares. The rest of the network still looks normal. A manager wants the server reimaged immediately and handed back so work can resume. Backups from last night exist off the server and have not been checked.",
+      "task": "Order the response. Include what must happen before users are allowed back on.",
+      "answer": {
+        "model_answer": "Contain the server by isolating it. Keep it isolated while the team checks how far the encryption spread and whether the backups are clean. Eradicate the malware, restore from a known-good backup, and only then return the server to users. Schedule a lessons-learned review. Do not pay the ransom as the recovery plan and do not skip isolation.",
+        "required_points": [
+          "The server is isolated before it is returned to service",
+          "The spread of the incident is checked before recovery is declared done",
+          "Recovery uses a known-good backup rather than the ransom as the plan",
+          "Users do not get the server back until containment and eradication are finished"
+        ]
+      },
+      "explanation": "Reimaging first can destroy evidence and can restore a server that is still able to reach the rest of the network. Containment comes before the handback.",
+      "number": 51,
+      "pbq": {
+        "kind": "order",
+        "instruction": "Order the response. Users do not get the server back until the earlier steps are done.",
+        "steps": [
+          {
+            "id": "isolate",
+            "text": "Isolate the file server from the network"
+          },
+          {
+            "id": "scope",
+            "text": "Check whether the same activity reached other hosts"
+          },
+          {
+            "id": "restore",
+            "text": "Restore the shares from a known-good backup"
+          },
+          {
+            "id": "return",
+            "text": "Return the server to users"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sy0701-mc-022",
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "Malware",
+      "fact_key": "ransomware-encrypts-for-payment",
+      "stem": "Files on a file server are suddenly encrypted, and a note demands payment for a key. Which malware type is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Spyware that only records browsing"
+        },
+        {
+          "id": "B",
+          "text": "Ransomware"
+        },
+        {
+          "id": "C",
+          "text": "Bloatware bundled with a free installer"
+        },
+        {
+          "id": "D",
+          "text": "A rootkit whose only job is to hide a process"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Ransomware encrypts or locks data and demands payment. A rootkit hides malicious activity; it is not defined by the ransom note.",
+      "number": 52
+    },
+    {
+      "id": "sy0701-pr-017",
+      "type": "project",
+      "domain": "5",
+      "objective": "5.2",
+      "topic": "Risk analysis",
+      "fact_key": "control-must-cost-less-than-the-loss-it-removes",
+      "stem": "A risk has a single loss expectancy of $100,000 and an annualized rate of occurrence of 0.2. A proposed control costs $15,000 per year and would cut the annualized rate of occurrence in half. No other benefit is claimed.",
+      "task": "Compute the current and residual annualized loss expectancy and say whether the control is justified on cost.",
+      "answer": {
+        "model_answer": "Current ALE is $100,000 times 0.2, which is $20,000. After the control the ALE is $10,000. The control saves $10,000 a year and costs $15,000, so it is not justified on cost alone. Accept the risk or find a cheaper control.",
+        "required_points": [
+          "Current ALE is calculated as $20,000",
+          "Residual ALE is calculated as $10,000",
+          "Annual savings are compared with the $15,000 cost",
+          "The control is rejected on cost, or a cheaper option is required"
+        ]
+      },
+      "explanation": "A control that costs more per year than the loss it removes does not pay for itself. That comparison is the point of annualized loss expectancy.",
+      "number": 53,
+      "pbq": {
+        "kind": "blanks",
+        "instruction": "Compute the loss figures, then decide. Current ALE is single loss expectancy times the annualized rate. The control cuts that rate in half.",
+        "blanks": [
+          {
+            "id": "ale",
+            "label": "Current ALE, in dollars",
+            "mode": "money",
+            "accept": [
+              "20000"
+            ]
+          },
+          {
+            "id": "residual",
+            "label": "Residual ALE after the control, in dollars",
+            "mode": "money",
+            "accept": [
+              "10000"
+            ]
+          },
+          {
+            "id": "decision",
+            "label": "Is the $15,000 control justified on cost? Yes or no",
+            "mode": "yesno",
+            "accept": [
+              "no"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sy0701-mc-030",
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.2",
+      "topic": "Port security",
+      "fact_key": "8021x-authenticates-before-port-access",
+      "stem": "A switch port should not carry user traffic until the attached device presents credentials to an authentication server. Which control does that?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Disabling spanning tree"
+        },
+        {
+          "id": "B",
+          "text": "IEEE 802.1X"
+        },
+        {
+          "id": "C",
+          "text": "A static route"
+        },
+        {
+          "id": "D",
+          "text": "Enabling an open SNMP community string"
+        }
+      ],
+      "answer": "B",
+      "explanation": "802.1X authenticates a device before the port is allowed to pass normal traffic. Limiting MAC addresses is a different, weaker control.",
+      "number": 54
+    },
+    {
+      "id": "sy0701-pr-007",
+      "type": "project",
+      "domain": "3",
+      "objective": "3.2",
+      "topic": "Secure infrastructures",
+      "fact_key": "web-tier-in-dmz-database-inside",
+      "stem": "A new public website must be reachable from the internet. Its database holds customer accounts and must not be reachable from the internet. Employees on the internal network also use the application.",
+      "task": "Place the web servers and the database, and describe the firewall boundaries.",
+      "answer": {
+        "model_answer": "Put the web servers in a screened subnet (DMZ) behind an edge firewall. Put the database on the internal network behind a second firewall. The internet can reach only the web service. The database accepts connections only from the web tier on the required port, not from the internet.",
+        "required_points": [
+          "Web servers sit in a DMZ or screened subnet",
+          "An edge firewall stands between the internet and that subnet",
+          "The database is on the internal network, not in the DMZ",
+          "Only the web tier, on required ports, can reach the database"
+        ]
+      },
+      "explanation": "A screened subnet exposes only the service that must be public. The data store stays behind another boundary.",
+      "number": 55,
+      "pbq": {
+        "kind": "network",
+        "instruction": "Place the web servers and the database, then set the firewall. The database must not be reachable from the internet.",
+        "zones": [
+          {
+            "id": "dmz",
+            "label": "DMZ"
+          },
+          {
+            "id": "internal",
+            "label": "Internal network"
+          }
+        ],
+        "nodes": [
+          {
+            "id": "web",
+            "text": "Public web servers",
+            "zone": "dmz"
+          },
+          {
+            "id": "db",
+            "text": "Customer account database",
+            "zone": "internal"
+          }
+        ],
+        "rules": [
+          {
+            "id": "in-web",
+            "label": "Internet → web servers, TCP 443",
+            "answer": "allow"
+          },
+          {
+            "id": "in-db",
+            "label": "Internet → database, any port",
+            "answer": "deny"
+          },
+          {
+            "id": "web-db",
+            "label": "Web servers → database, TCP 5432",
+            "answer": "allow"
+          },
+          {
+            "id": "other-db",
+            "label": "Other internal hosts → database",
+            "answer": "deny"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sy0701-mc-024",
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "On-path attacks",
+      "fact_key": "on-path-relays-and-can-alter-traffic",
+      "stem": "On a shared wireless network, an attacker relays a user's session and can change what the user and the server each see. Which attack is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Password spraying"
+        },
+        {
+          "id": "B",
+          "text": "A logic bomb waiting for a date"
+        },
+        {
+          "id": "C",
+          "text": "Tailgating"
+        },
+        {
+          "id": "D",
+          "text": "An on-path attack"
+        }
+      ],
+      "answer": "D",
+      "explanation": "An on-path attack sits in the conversation and can observe or alter it. Tailgating is physical, and spraying is an authentication attack.",
+      "number": 56
+    },
+    {
+      "id": "sy0701-mc-046",
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.4",
+      "topic": "Security monitoring",
+      "fact_key": "netflow-records-conversations-not-payloads",
+      "stem": "An investigator wants to know which internal host talked to which external address, on which port, and for how long, without storing every packet. Which source fits?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A photograph of the data center"
+        },
+        {
+          "id": "B",
+          "text": "NetFlow or IPFIX records"
+        },
+        {
+          "id": "C",
+          "text": "A full packet capture kept as the only option described"
+        },
+        {
+          "id": "D",
+          "text": "The printed acceptable-use policy"
+        }
+      ],
+      "answer": "B",
+      "explanation": "NetFlow records the conversation metadata, not the full contents. A packet capture stores the payloads and is much heavier.",
+      "number": 57
+    },
+    {
+      "id": "sy0701-pr-005",
+      "type": "project",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "Indicators of compromise",
+      "fact_key": "ioc-leads-to-isolation-not-ignore",
+      "stem": "An endpoint agent reports a new process that opened a network connection to an address the company has never used, at 02:10, under a finance user's account. The user is not traveling and says they were asleep.",
+      "task": "Name this as an indicator of compromise and state the first containment action the operations team should take.",
+      "answer": {
+        "model_answer": "This is an indicator of compromise: an unexpected process and an outbound connection the user did not make. The first containment step is to isolate that endpoint from the network so the activity cannot continue while the team investigates.",
+        "required_points": [
+          "The event is treated as an indicator of compromise",
+          "The unexpected process and outbound connection are cited as the indicators",
+          "The endpoint is isolated from the network",
+          "Isolation happens before the machine is reimaged or returned to the user"
+        ]
+      },
+      "explanation": "An indicator is evidence that malicious activity may be underway. Containment limits the damage before cleanup.",
+      "number": 58,
+      "pbq": {
+        "kind": "terminal",
+        "instruction": "Confirm the unexpected connection, then contain the host. Reimaging is not the first command.",
+        "prompt": "analyst@soc:~$",
+        "unknown": "command not found. Type help.",
+        "require": [
+          {
+            "id": "look",
+            "pattern": "^(netstat|ss)\\b",
+            "label": "Inspect connections with netstat or ss"
+          },
+          {
+            "id": "isolate",
+            "pattern": "^isolate\\b",
+            "label": "Isolate the host"
+          }
+        ],
+        "responses": [
+          {
+            "pattern": "^help$",
+            "output": "Commands: netstat, ss, ps, ping, nmap, isolate"
+          },
+          {
+            "pattern": "^(netstat|ss)\\b",
+            "output": "TCP 10.1.4.20:49822  203.0.113.50:443  ESTABLISHED  user=finance  started=02:10"
+          },
+          {
+            "pattern": "^ps\\b",
+            "output": "finance  4412  /tmp/.upd   started 02:10"
+          },
+          {
+            "pattern": "^ping\\b",
+            "output": "64 bytes from 203.0.113.50: icmp_seq=1 time=18 ms"
+          },
+          {
+            "pattern": "^nmap\\b",
+            "output": "10.1.4.20 has an outbound session. nmap does not name the account. Use netstat or ss."
+          },
+          {
+            "pattern": "^isolate\\b",
+            "output": "10.1.4.20 is isolated from the network. The disk was left intact."
+          },
+          {
+            "pattern": "^(reimage|shutdown|wipe)\\b",
+            "output": "Refused. That destroys the live state before the host is contained."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sy0701-pr-009",
+      "type": "project",
+      "domain": "3",
+      "objective": "3.4",
+      "topic": "Resiliency",
+      "fact_key": "backup-frequency-must-meet-rpo",
+      "stem": "The order database has an RPO of 15 minutes and an RTO of 4 hours. The only copy today is a full backup taken every night at 01:00 and stored on the same server.",
+      "task": "Say why the current copy fails the objectives, and specify a design that can meet both.",
+      "answer": {
+        "model_answer": "A nightly backup can lose up to a day of orders, which misses a 15-minute RPO, and a copy on the same server is lost if that server is destroyed. Take a backup or replica at least every 15 minutes, keep a copy off the server, and test that restore finishes within 4 hours.",
+        "required_points": [
+          "The nightly backup can lose more data than the 15-minute RPO allows",
+          "A copy on the same server does not survive loss of that server",
+          "Recovery points are taken at least every 15 minutes",
+          "Restore is tested against the 4-hour RTO"
+        ]
+      },
+      "explanation": "RPO sets how recent the last copy must be. RTO sets how fast that copy must be usable. The copy also has to be somewhere else.",
+      "number": 59,
+      "pbq": {
+        "kind": "match",
+        "instruction": "Match each copy to the objective it meets or misses. RPO is 15 minutes. RTO is 4 hours.",
+        "bins": [
+          {
+            "id": "rpo",
+            "label": "Misses the 15-minute RPO"
+          },
+          {
+            "id": "site",
+            "label": "Lost if the database server is lost"
+          },
+          {
+            "id": "meet",
+            "label": "Meets the RPO and survives loss of that server"
+          },
+          {
+            "id": "rto",
+            "label": "The test that the 4-hour RTO is real"
+          }
+        ],
+        "items": [
+          {
+            "id": "nightly",
+            "text": "A full backup taken once a night at 01:00",
+            "bin": "rpo"
+          },
+          {
+            "id": "same",
+            "text": "The only copy, stored on the order database server",
+            "bin": "site"
+          },
+          {
+            "id": "ship",
+            "text": "A copy taken at least every 15 minutes and stored on another system",
+            "bin": "meet"
+          },
+          {
+            "id": "test",
+            "text": "A restore exercise timed against 4 hours",
+            "bin": "rto"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sy0701-mc-048",
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.5",
+      "topic": "Email security",
+      "fact_key": "spf-names-allowed-sending-servers",
+      "stem": "Mail from the company domain is being forged by outsiders. The team wants a DNS record that lists which servers are allowed to send mail for that domain. Which record is that?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A PTR record used only for reverse lookup, with no sender policy"
+        },
+        {
+          "id": "B",
+          "text": "An MX record, which names where inbound mail is delivered"
+        },
+        {
+          "id": "C",
+          "text": "A CNAME that aliases the website"
+        },
+        {
+          "id": "D",
+          "text": "SPF"
+        }
+      ],
+      "answer": "D",
+      "explanation": "SPF lists the hosts allowed to send mail for a domain. MX tells other servers where to deliver inbound mail.",
+      "number": 60
+    },
+    {
+      "id": "sy0701-mc-029",
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.1",
+      "topic": "Infrastructure considerations",
+      "fact_key": "ics-prioritizes-availability-and-safety",
+      "stem": "A plant network runs controllers that must keep a process safe. The vendor rarely allows prompt patching, and an unexpected reboot can stop production. Which environment is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Industrial control systems / SCADA"
+        },
+        {
+          "id": "B",
+          "text": "A public guest wireless network"
+        },
+        {
+          "id": "C",
+          "text": "A software-as-a-service word processor"
+        },
+        {
+          "id": "D",
+          "text": "A laptop used only for email"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Industrial control systems prioritize safety and availability, so they cannot be patched and rebooted like an office laptop.",
+      "number": 61
+    },
+    {
+      "id": "sy0701-mc-061",
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.2",
+      "topic": "Risk strategies",
+      "fact_key": "insurance-transfers-risk",
+      "stem": "A company buys cyber insurance so a covered incident is paid by the insurer rather than entirely by the company. Which risk strategy is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Transfer"
+        },
+        {
+          "id": "B",
+          "text": "Avoid, which would mean stopping the activity"
+        },
+        {
+          "id": "C",
+          "text": "Accept, which would mean taking no action"
+        },
+        {
+          "id": "D",
+          "text": "Mitigate, which would mean adding a control that reduces the likelihood"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Insurance transfers the financial impact to another party. Avoidance stops the activity. Mitigation reduces the risk with a control.",
+      "number": 62
+    },
+    {
+      "id": "sy0701-mc-060",
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.2",
+      "topic": "Risk analysis",
+      "fact_key": "ale-equals-sle-times-aro",
+      "stem": "A loss event costs $50,000 when it happens, and it is expected twice a year. Which figure is the annualized loss expectancy?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "$25,000"
+        },
+        {
+          "id": "B",
+          "text": "$50,000"
+        },
+        {
+          "id": "C",
+          "text": "$52,000"
+        },
+        {
+          "id": "D",
+          "text": "$100,000"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Annualized loss expectancy is single loss expectancy times annualized rate of occurrence: $50,000 times 2 is $100,000.",
+      "number": 63
+    },
+    {
+      "id": "sy0701-mc-019",
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.3",
+      "topic": "Malicious update",
+      "fact_key": "vendor-update-installs-a-backdoor",
+      "stem": "A network appliance installs a firmware update signed and delivered by its vendor. The update also contains a backdoor. Which vulnerability class is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A watering-hole attack on a news site"
+        },
+        {
+          "id": "B",
+          "text": "Cross-site request forgery"
+        },
+        {
+          "id": "C",
+          "text": "A malicious update"
+        },
+        {
+          "id": "D",
+          "text": "Bluesnarfing"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A malicious update abuses the normal patch channel. A watering hole would compromise some other site the staff already browse.",
+      "number": 64
+    },
+    {
+      "id": "sy0701-mc-067",
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.5",
+      "topic": "Audits",
+      "fact_key": "internal-audit-is-done-by-the-organization",
+      "stem": "The company's own audit staff reviews whether backups match the backup standard. No outside firm is involved. Which assessment is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "An external audit"
+        },
+        {
+          "id": "B",
+          "text": "A vendor attestation that replaces all internal review"
+        },
+        {
+          "id": "C",
+          "text": "An internal audit"
+        },
+        {
+          "id": "D",
+          "text": "A tabletop exercise of a fire drill"
+        }
+      ],
+      "answer": "C",
+      "explanation": "An internal audit is performed by the organization on itself. An external audit is performed by an outside party.",
+      "number": 65
+    },
+    {
+      "id": "sy0701-pr-002",
+      "type": "project",
+      "domain": "1",
+      "objective": "1.2",
+      "topic": "Gap analysis",
+      "fact_key": "gap-analysis-compares-current-to-target",
+      "stem": "Leadership adopts a target that every administrator account uses multifactor authentication and that every internet-facing system is patched within 14 days. Today, half of the administrator accounts use passwords only, and two internet-facing servers are 60 days behind on patches.",
+      "task": "Describe the analysis you would perform and the result you would hand to leadership.",
+      "answer": {
+        "model_answer": "Perform a gap analysis that compares the current state with the approved target. Report two gaps: administrator accounts without multifactor authentication, and internet-facing servers outside the 14-day patch window. The result is the list of missing controls, not a claim that the target is already met.",
+        "required_points": [
+          "Name the activity as a gap analysis",
+          "Compare the current state with the stated target",
+          "Identify the missing multifactor authentication coverage",
+          "Identify the servers that miss the patch window"
+        ]
+      },
+      "explanation": "A gap analysis measures the difference between where security is and where the organization has decided it should be.",
+      "number": 66,
+      "pbq": {
+        "kind": "match",
+        "instruction": "Compare today with the target. Sort the name of the work and each fact.",
+        "bins": [
+          {
+            "id": "name",
+            "label": "Name of this work"
+          },
+          {
+            "id": "gap",
+            "label": "A gap against the target"
+          },
+          {
+            "id": "skip",
+            "label": "Does not belong in the result"
+          }
+        ],
+        "items": [
+          {
+            "id": "name",
+            "text": "Gap analysis",
+            "bin": "name"
+          },
+          {
+            "id": "mfa",
+            "text": "Half of the administrator accounts still use only a password",
+            "bin": "gap"
+          },
+          {
+            "id": "patch",
+            "text": "Two internet-facing servers are 60 days behind on patches",
+            "bin": "gap"
+          },
+          {
+            "id": "skip",
+            "text": "Report that the target is already met, with no comparison",
+            "bin": "skip"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sy0701-mc-044",
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.3",
+      "topic": "Vulnerability remediation",
+      "fact_key": "rescan-confirms-the-fix",
+      "stem": "A critical finding was patched last week. The ticket is about to be closed. Which step shows the finding is actually gone?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Deleting the original ticket with no further check"
+        },
+        {
+          "id": "B",
+          "text": "Assuming the patch worked because the installer exited"
+        },
+        {
+          "id": "C",
+          "text": "Waiting for the next annual audit only"
+        },
+        {
+          "id": "D",
+          "text": "A rescan or other verification of that finding"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Remediation is not finished until someone verifies the vulnerability is closed, usually with another scan.",
+      "number": 67
+    },
+    {
+      "id": "sy0701-mc-001",
+      "type": "multiple_choice",
+      "domain": "1",
+      "objective": "1.1",
+      "topic": "Security controls",
+      "fact_key": "managerial-control-is-policy",
+      "stem": "A company publishes a rule that employees must lock their screens and must not share passwords. The security team later configures the operating system to enforce the lock. Which category is the written rule?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Technical, because it will be enforced by software"
+        },
+        {
+          "id": "B",
+          "text": "Managerial, because it sets management direction"
+        },
+        {
+          "id": "C",
+          "text": "Physical, because it protects the workspace"
+        },
+        {
+          "id": "D",
+          "text": "Operational, because people perform it every day"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Managerial controls are policies and other direction from management. The operating-system setting that enforces the lock is the technical control.",
+      "number": 68
+    },
+    {
+      "id": "sy0701-mc-058",
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.1",
+      "topic": "Security governance",
+      "fact_key": "procedure-is-the-step-by-step",
+      "stem": "The help desk needs the exact clicks to disable a departed employee's accounts. A one-page management statement says accounts of former employees must be disabled, but it has no steps. Which document should hold the clicks?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A guideline, because the steps are optional advice"
+        },
+        {
+          "id": "B",
+          "text": "A procedure"
+        },
+        {
+          "id": "C",
+          "text": "A service-level agreement with a cloud vendor"
+        },
+        {
+          "id": "D",
+          "text": "A business-impact analysis"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A procedure is the step-by-step instruction. The management statement is the policy. A guideline is recommended practice, not the required click path.",
+      "number": 69
+    },
+    {
+      "id": "sy0701-mc-034",
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.3",
+      "topic": "Data types",
+      "fact_key": "phi-is-health-information-about-a-person",
+      "stem": "A clinic stores diagnoses, treatment notes, and the patient's name in the same record. Which data type is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Public unclassified marketing copy"
+        },
+        {
+          "id": "B",
+          "text": "Protected health information"
+        },
+        {
+          "id": "C",
+          "text": "A trade secret that is only a recipe with no person attached"
+        },
+        {
+          "id": "D",
+          "text": "Non-human-readable barcode data with no health meaning"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Health details tied to a person are protected health information. A trade secret is confidential business know-how, not a patient chart.",
+      "number": 70
+    },
+    {
+      "id": "sy0701-pr-006",
+      "type": "project",
+      "domain": "2",
+      "objective": "2.5",
+      "topic": "Segmentation",
+      "fact_key": "separate-guest-pos-and-finance",
+      "stem": "A retail network is flat. Guest phones, point-of-sale terminals, and the finance file share can all reach one another. A guest device was recently seen connecting to a point-of-sale host.",
+      "task": "Propose a segmentation design. Name the zones and the default path between them.",
+      "answer": {
+        "model_answer": "Put guests, point-of-sale, and finance in separate zones. Guests get internet access only and no route to the other two zones. Point-of-sale cannot reach finance. Traffic between zones is denied unless a specific business rule allows it.",
+        "required_points": [
+          "Guest, point-of-sale, and finance are separate zones",
+          "Guests cannot reach point-of-sale or finance",
+          "Point-of-sale cannot reach finance",
+          "Cross-zone traffic is denied by default"
+        ]
+      },
+      "explanation": "Segmentation limits how far a compromised guest or register can move. A flat network makes that path easy.",
+      "number": 71,
+      "pbq": {
+        "kind": "network",
+        "instruction": "Place each system in its own zone, then set the paths between them.",
+        "zones": [
+          {
+            "id": "guest",
+            "label": "Guest"
+          },
+          {
+            "id": "pos",
+            "label": "Point of sale"
+          },
+          {
+            "id": "finance",
+            "label": "Finance"
+          }
+        ],
+        "nodes": [
+          {
+            "id": "phones",
+            "text": "Guest phones",
+            "zone": "guest"
+          },
+          {
+            "id": "pos",
+            "text": "Point-of-sale terminals",
+            "zone": "pos"
+          },
+          {
+            "id": "files",
+            "text": "Finance file share",
+            "zone": "finance"
+          }
+        ],
+        "rules": [
+          {
+            "id": "g-pos",
+            "label": "Guest → point of sale",
+            "answer": "deny"
+          },
+          {
+            "id": "g-fin",
+            "label": "Guest → finance",
+            "answer": "deny"
+          },
+          {
+            "id": "pos-fin",
+            "label": "Point of sale → finance",
+            "answer": "deny"
+          },
+          {
+            "id": "pos-pay",
+            "label": "Point of sale → its payment processor",
+            "answer": "allow"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sy0701-mc-020",
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.3",
+      "topic": "Zero-day",
+      "fact_key": "zero-day-has-no-vendor-fix-yet",
+      "stem": "Attackers are using a flaw in a mail server. The vendor has no patch and did not know about the flaw yesterday. Which term fits?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A legacy cipher suite"
+        },
+        {
+          "id": "B",
+          "text": "An end-of-life operating system with a known patch"
+        },
+        {
+          "id": "C",
+          "text": "A misconfigured default password"
+        },
+        {
+          "id": "D",
+          "text": "A zero-day vulnerability"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A zero-day is exploited before the vendor has a fix, often before the vendor knows. A missing patch for a known flaw is not a zero-day.",
+      "number": 72
+    },
+    {
+      "id": "sy0701-mc-026",
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.1",
+      "topic": "Cloud infrastructures",
+      "fact_key": "hybrid-cloud-mixes-private-and-public",
+      "stem": "Payroll runs in the company's own data center. The public website runs at a public cloud provider, and some data moves between them. Which model is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Public cloud only"
+        },
+        {
+          "id": "B",
+          "text": "Hybrid cloud"
+        },
+        {
+          "id": "C",
+          "text": "A community cloud shared by unrelated competitors with no private systems"
+        },
+        {
+          "id": "D",
+          "text": "Software as a service for every workload, including the data center"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Hybrid cloud combines private infrastructure with a public cloud. A community cloud is shared by organizations with a common mission.",
+      "number": 73
+    },
+    {
+      "id": "sy0701-mc-059",
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.1",
+      "topic": "Data roles",
+      "fact_key": "data-owner-is-accountable-for-classification",
+      "stem": "Someone must decide whether a customer extract is confidential and who may access it. The database administrators store and back it up, but they do not make that decision. Who decides?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The data custodian"
+        },
+        {
+          "id": "B",
+          "text": "The data processor acting only on another company's instructions"
+        },
+        {
+          "id": "C",
+          "text": "The data owner"
+        },
+        {
+          "id": "D",
+          "text": "The facilities manager"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The data owner is accountable for classification and access decisions. The custodian handles day-to-day storage and protection.",
+      "number": 74
+    },
+    {
+      "id": "sy0701-pr-001",
+      "type": "project",
+      "domain": "1",
+      "objective": "1.1",
+      "topic": "Security controls",
+      "fact_key": "classify-controls-by-category-and-type",
+      "stem": "A reviewer lists six controls: a written acceptable-use policy, a firewall rule that blocks inbound administration, a guard who checks badges, a bollard in front of the loading dock, a log alert that fires after repeated failed logins, and a restored backup used after a server is wiped.",
+      "task": "Classify each control by category (technical, managerial, operational, or physical) and by type (preventive, detective, corrective, or directive).",
+      "answer": {
+        "model_answer": "The acceptable-use policy is a managerial directive control. The firewall rule is a technical preventive control. The guard is an operational preventive control. The bollard is a physical preventive control. The log alert is a technical detective control. Restoring the backup is a technical corrective control.",
+        "required_points": [
+          "Acceptable-use policy is classified as managerial and directive",
+          "Firewall rule is technical and preventive",
+          "Guard is operational and bollard is physical, both preventive",
+          "Log alert is detective and the restored backup is corrective"
+        ]
+      },
+      "explanation": "Category says how the control is implemented. Type says whether it stops an event, reveals it, or repairs the damage.",
+      "number": 75,
+      "pbq": {
+        "kind": "match",
+        "instruction": "Classify each control by its category and its type.",
+        "bins": [
+          {
+            "id": "md",
+            "label": "Managerial, directive"
+          },
+          {
+            "id": "tp",
+            "label": "Technical, preventive"
+          },
+          {
+            "id": "op",
+            "label": "Operational, preventive"
+          },
+          {
+            "id": "pp",
+            "label": "Physical, preventive"
+          },
+          {
+            "id": "td",
+            "label": "Technical, detective"
+          },
+          {
+            "id": "tc",
+            "label": "Technical, corrective"
+          }
+        ],
+        "items": [
+          {
+            "id": "aup",
+            "text": "Written acceptable-use policy",
+            "bin": "md"
+          },
+          {
+            "id": "fw",
+            "text": "Firewall rule that blocks inbound administration",
+            "bin": "tp"
+          },
+          {
+            "id": "guard",
+            "text": "Guard who checks badges",
+            "bin": "op"
+          },
+          {
+            "id": "bollard",
+            "text": "Bollard in front of the loading dock",
+            "bin": "pp"
+          },
+          {
+            "id": "alert",
+            "text": "Log alert after repeated failed logins",
+            "bin": "td"
+          },
+          {
+            "id": "backup",
+            "text": "Restored backup after a server is wiped",
+            "bin": "tc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sy0701-mc-042",
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.3",
+      "topic": "Vulnerability management",
+      "fact_key": "cve-identifies-cvss-scores",
+      "stem": "A report lists CVE-2024-12345 with a CVSS score of 9.8. What do those two labels mean?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "CVE is the severity score and CVSS is the product serial number"
+        },
+        {
+          "id": "B",
+          "text": "CVE identifies the vulnerability and CVSS scores its severity"
+        },
+        {
+          "id": "C",
+          "text": "Both labels are backup types"
+        },
+        {
+          "id": "D",
+          "text": "CVSS is a firewall vendor and CVE is a wireless standard"
+        }
+      ],
+      "answer": "B",
+      "explanation": "CVE is the identifier for a publicly known vulnerability. CVSS is a severity score, not the name of the flaw.",
+      "number": 76
+    },
+    {
+      "id": "sy0701-pr-012",
+      "type": "project",
+      "domain": "4",
+      "objective": "4.4",
+      "topic": "Security monitoring",
+      "fact_key": "impossible-travel-check-before-reset",
+      "stem": "The identity provider alerts that one account signed in from the office and, four minutes later, from another country. The company uses a VPN with an exit node in that country. The user is at their desk.",
+      "task": "Describe how you decide whether this is a false positive, and what you do if it is not.",
+      "answer": {
+        "model_answer": "Compare the second sign-in with VPN logs and known company exit addresses. If that session is the user's VPN, document it as a false positive. If it is not, revoke the session, reset the credential, and review the other sign-ins before calling the event benign.",
+        "required_points": [
+          "VPN and identity logs are compared before a conclusion",
+          "A company VPN exit can explain the second country",
+          "An unexplained session is revoked",
+          "The credential is reset only after the session is treated as unauthorized"
+        ]
+      },
+      "explanation": "Impossible-travel alerts are real often enough to check, and common enough as VPN false positives that the logs have to decide.",
+      "number": 77,
+      "pbq": {
+        "kind": "order",
+        "instruction": "Order the decision. Do not reset the password before you know the session is unauthorized.",
+        "steps": [
+          {
+            "id": "compare",
+            "text": "Compare the identity alert with the VPN logs"
+          },
+          {
+            "id": "explain",
+            "text": "Decide whether the second country is the company VPN exit"
+          },
+          {
+            "id": "revoke",
+            "text": "If the VPN does not explain the session, revoke it"
+          },
+          {
+            "id": "reset",
+            "text": "Reset the credential only after the session is treated as unauthorized"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sy0701-mc-003",
+      "type": "multiple_choice",
+      "domain": "1",
+      "objective": "1.2",
+      "topic": "CIA triad",
+      "fact_key": "hash-mismatch-breaks-integrity",
+      "stem": "A technician downloads an installer and compares its hash with the hash published by the vendor. The values do not match. Which security principle is in doubt?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Confidentiality"
+        },
+        {
+          "id": "B",
+          "text": "Integrity"
+        },
+        {
+          "id": "C",
+          "text": "Availability"
+        },
+        {
+          "id": "D",
+          "text": "Non-repudiation"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A hash detects unauthorized change, which is integrity. Confidentiality is about keeping the file secret, and availability is about keeping it reachable.",
+      "number": 78
+    },
+    {
+      "id": "sy0701-mc-040",
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.1",
+      "topic": "Wireless security",
+      "fact_key": "wpa3-personal-uses-sae",
+      "stem": "A small office wants personal-mode Wi-Fi that does not use the older pre-shared-key handshake known for offline guessing. Which choice matches that goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "WEP"
+        },
+        {
+          "id": "B",
+          "text": "An open network with a hidden SSID"
+        },
+        {
+          "id": "C",
+          "text": "WPA2-Personal with a short shared password"
+        },
+        {
+          "id": "D",
+          "text": "WPA3-Personal, which uses SAE"
+        }
+      ],
+      "answer": "D",
+      "explanation": "WPA3-Personal uses Simultaneous Authentication of Equals instead of the older WPA2-Personal pre-shared-key handshake. Hiding the network name is not encryption.",
+      "number": 79
+    },
+    {
+      "id": "sy0701-pr-004",
+      "type": "project",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "Password attacks",
+      "fact_key": "distinguish-spraying-from-brute-force",
+      "stem": "Monday's identity logs show two patterns. Pattern 1: account jsmith failed 4,000 times in ten minutes from one address. Pattern 2: 800 different accounts each failed once, all with the same password, from several addresses.",
+      "task": "Name each pattern and give one control that fits each pattern.",
+      "answer": {
+        "model_answer": "Pattern 1 is brute force against a single account and should trigger a lockout or a tighter rate limit on that account. Pattern 2 is password spraying and will slip past a lockout that only watches one account, so it needs detection across accounts plus stronger authentication such as MFA.",
+        "required_points": [
+          "Pattern 1 is identified as brute force against one account",
+          "Pattern 2 is identified as password spraying",
+          "Brute force is paired with a lockout or per-account rate limit",
+          "Spraying is paired with cross-account detection or MFA"
+        ]
+      },
+      "explanation": "The two attacks look different in the logs, and a control that stops one of them can miss the other.",
+      "number": 80,
+      "pbq": {
+        "kind": "match",
+        "instruction": "Name each Monday pattern, and match it to the control that fits it.",
+        "bins": [
+          {
+            "id": "brute",
+            "label": "Brute force"
+          },
+          {
+            "id": "spray",
+            "label": "Password spraying"
+          },
+          {
+            "id": "brute-ctl",
+            "label": "Control for brute force"
+          },
+          {
+            "id": "spray-ctl",
+            "label": "Control for password spraying"
+          }
+        ],
+        "items": [
+          {
+            "id": "p1",
+            "text": "jsmith failed 4,000 times in ten minutes from one address",
+            "bin": "brute"
+          },
+          {
+            "id": "p2",
+            "text": "800 accounts each failed once, all with the same password",
+            "bin": "spray"
+          },
+          {
+            "id": "c1",
+            "text": "Lock or slow repeated guesses against one account",
+            "bin": "brute-ctl"
+          },
+          {
+            "id": "c2",
+            "text": "Alert when many accounts fail the same password, and require MFA",
+            "bin": "spray-ctl"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sy0701-mc-023",
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "DNS attacks",
+      "fact_key": "dns-poisoning-sends-users-to-the-wrong-host",
+      "stem": "Users who type the company intranet name are sent to an attacker's server. Their DNS resolver cached a forged answer. Which attack is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A replay of an old password hash"
+        },
+        {
+          "id": "B",
+          "text": "Domain hijacking at the registrar"
+        },
+        {
+          "id": "C",
+          "text": "DNS poisoning"
+        },
+        {
+          "id": "D",
+          "text": "A distributed denial of service that only floods bandwidth"
+        }
+      ],
+      "answer": "C",
+      "explanation": "DNS poisoning puts a false resolution in the cache so a correct name leads to the wrong address. Registrar hijacking changes the domain's ownership, which is a different event.",
+      "number": 81
+    },
+    {
+      "id": "sy0701-pr-011",
+      "type": "project",
+      "domain": "4",
+      "objective": "4.3",
+      "topic": "Analyzing vulnerabilities",
+      "fact_key": "prioritize-by-exposure-not-score-alone",
+      "stem": "Three findings are open. Finding A is a critical remote-code flaw on a server that answers on the internet. Finding B is a critical flaw on a lab server with no network path to production. Finding C is a low-severity information leak on an internal printer.",
+      "task": "Put the three findings in the order they should be fixed and give the reason for the first choice.",
+      "answer": {
+        "model_answer": "Fix A first because it is critical and exposed to the internet. Fix B next because the severity is still critical even though exposure is limited. Schedule C after those, because the impact is low. The internet-facing critical flaw outranks a higher or equal score that attackers cannot reach.",
+        "required_points": [
+          "The internet-facing critical flaw is fixed first",
+          "The reason cites both severity and exposure",
+          "The isolated lab flaw comes before the low-severity printer issue",
+          "The low-severity finding is not treated as equal to the critical ones"
+        ]
+      },
+      "explanation": "A score is not the whole decision. Exposure and impact decide which critical finding is actually urgent.",
+      "number": 82,
+      "pbq": {
+        "kind": "order",
+        "instruction": "Order the findings from first to fix to last.",
+        "steps": [
+          {
+            "id": "inet",
+            "text": "Critical remote-code flaw on the internet-facing server"
+          },
+          {
+            "id": "lab",
+            "text": "Critical flaw on the lab server with no path to production"
+          },
+          {
+            "id": "printer",
+            "text": "Low-severity information leak on the internal printer"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sy0701-mc-056",
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.8",
+      "topic": "Incident response",
+      "fact_key": "isolation-is-containment-not-eradication",
+      "stem": "Malware on one laptop is confirmed. The analyst disconnects that laptop from the network but has not removed the malware yet. Which phase is the disconnect?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Lessons learned"
+        },
+        {
+          "id": "B",
+          "text": "Eradication"
+        },
+        {
+          "id": "C",
+          "text": "Recovery of a clean system already returned to the user"
+        },
+        {
+          "id": "D",
+          "text": "Containment"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Isolating the host limits the incident, which is containment. Eradication is the later removal of the malware.",
+      "number": 83
+    },
+    {
+      "id": "sy0701-mc-047",
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.5",
+      "topic": "Secure protocols",
+      "fact_key": "sftp-transfers-files-over-ssh",
+      "stem": "File transfer must be encrypted and is required to run inside SSH. Which protocol matches?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "FTP"
+        },
+        {
+          "id": "B",
+          "text": "Telnet"
+        },
+        {
+          "id": "C",
+          "text": "SFTP"
+        },
+        {
+          "id": "D",
+          "text": "HTTP on port 80"
+        }
+      ],
+      "answer": "C",
+      "explanation": "SFTP transfers files over SSH. FTP, Telnet, and plain HTTP send traffic without that protection.",
+      "number": 84
+    },
+    {
+      "id": "sy0701-mc-043",
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.3",
+      "topic": "Vulnerability scanning",
+      "fact_key": "credentialed-scan-sees-missing-patches",
+      "stem": "A scan that does not log in reports almost nothing on a server. A second scan logs in with an authorized account and lists missing patches. What is the second scan?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A zero-knowledge social-engineering exercise"
+        },
+        {
+          "id": "B",
+          "text": "A tabletop exercise"
+        },
+        {
+          "id": "C",
+          "text": "A credentialed vulnerability scan"
+        },
+        {
+          "id": "D",
+          "text": "A power resiliency test"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A credentialed scan authenticates to the host and can see installed patches. A scan from the outside often misses those details.",
+      "number": 85
+    },
+    {
+      "id": "sy0701-mc-010",
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.1",
+      "topic": "Threat actors",
+      "fact_key": "insider-already-has-authorized-access",
+      "stem": "A contractor with a valid account copies a customer list to personal storage on their last day. No external host broke through the firewall. Which actor type fits this event?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Nation-state with no prior access"
+        },
+        {
+          "id": "B",
+          "text": "Insider"
+        },
+        {
+          "id": "C",
+          "text": "Unskilled attacker scanning from the internet"
+        },
+        {
+          "id": "D",
+          "text": "Shadow IT product chosen by a department"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An insider already has authorized access and misuses it. An external scan would show connection attempts from outside, which this event does not.",
+      "number": 86
+    },
+    {
+      "id": "sy0701-pr-008",
+      "type": "project",
+      "domain": "3",
+      "objective": "3.3",
+      "topic": "Data classifications",
+      "fact_key": "classify-public-phi-and-proprietary",
+      "stem": "Three items are awaiting labels. Item 1 is a press release already posted on the website. Item 2 is a patient's diagnosis with their name. Item 3 is the unpublished formula for a product, known only inside the company.",
+      "task": "Classify each item and name one handling rule for the two items that are not public.",
+      "answer": {
+        "model_answer": "The press release is public. The diagnosis is protected health information and also sensitive or confidential, so access is limited to people who need it for care. The formula is proprietary or confidential, so it is not posted publicly and is shared only under a business need, often with a nondisclosure agreement.",
+        "required_points": [
+          "The press release is classified as public",
+          "The diagnosis is classified as protected health information or confidential",
+          "The formula is classified as proprietary or confidential",
+          "The health record and the formula are restricted to people with a need to know"
+        ]
+      },
+      "explanation": "Classification drives who may see the data. Public material and a patient chart do not get the same handling.",
+      "number": 87,
+      "pbq": {
+        "kind": "match",
+        "instruction": "Classify each item. The two that are not public stay with people who need them for their job.",
+        "bins": [
+          {
+            "id": "public",
+            "label": "Public"
+          },
+          {
+            "id": "phi",
+            "label": "Protected health information"
+          },
+          {
+            "id": "prop",
+            "label": "Proprietary"
+          }
+        ],
+        "items": [
+          {
+            "id": "press",
+            "text": "Press release already posted on the website",
+            "bin": "public"
+          },
+          {
+            "id": "dx",
+            "text": "A patient's diagnosis with their name",
+            "bin": "phi"
+          },
+          {
+            "id": "formula",
+            "text": "Unpublished product formula, known only inside the company",
+            "bin": "prop"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sy0701-mc-007",
+      "type": "multiple_choice",
+      "domain": "1",
+      "objective": "1.3",
+      "topic": "Change management",
+      "fact_key": "change-requires-approval-before-window",
+      "stem": "An engineer wants to add a firewall rule tonight so a vendor can connect. The change has not been reviewed, and there is no record of who owns it. What is missing before the rule should be installed?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A penetration test of the vendor"
+        },
+        {
+          "id": "B",
+          "text": "Approval through the change process, including an owner and a backout plan"
+        },
+        {
+          "id": "C",
+          "text": "A new digital certificate for every employee"
+        },
+        {
+          "id": "D",
+          "text": "A full backup of every laptop"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Security-relevant changes need an owner, review, and a backout plan before they are made. Skipping that step is how an untracked rule becomes an outage or a hole.",
+      "number": 88
+    },
+    {
+      "id": "sy0701-pr-016",
+      "type": "project",
+      "domain": "5",
+      "objective": "5.1",
+      "topic": "Security governance",
+      "fact_key": "policy-standard-and-procedure-are-different",
+      "stem": "A new backup program has three gaps. Managers have never stated that backups are required. Nobody has defined that production databases must be recoverable within 4 hours. The operators do not have written restore steps.",
+      "task": "Name the document type that fills each gap.",
+      "answer": {
+        "model_answer": "A policy states management's requirement that backups happen. A standard sets the specific requirement, including the 4-hour recovery target. A procedure gives the operators the restore steps.",
+        "required_points": [
+          "The management requirement is a policy",
+          "The specific recovery target is a standard",
+          "The restore steps are a procedure",
+          "The three documents are not collapsed into one unlabeled file"
+        ]
+      },
+      "explanation": "Policy sets direction, a standard sets the mandatory specifics, and a procedure tells people the steps.",
+      "number": 89,
+      "pbq": {
+        "kind": "match",
+        "instruction": "Match each gap to the document that fills it.",
+        "bins": [
+          {
+            "id": "policy",
+            "label": "Policy"
+          },
+          {
+            "id": "standard",
+            "label": "Standard"
+          },
+          {
+            "id": "procedure",
+            "label": "Procedure"
+          },
+          {
+            "id": "no",
+            "label": "Not a substitute for the three documents"
+          }
+        ],
+        "items": [
+          {
+            "id": "policy",
+            "text": "Managers state that backups are required",
+            "bin": "policy"
+          },
+          {
+            "id": "standard",
+            "text": "Production databases must be recoverable within 4 hours",
+            "bin": "standard"
+          },
+          {
+            "id": "procedure",
+            "text": "Operators have written restore steps",
+            "bin": "procedure"
+          },
+          {
+            "id": "blob",
+            "text": "One unlabeled file that tries to be all three",
+            "bin": "no"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sy0701-mc-016",
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.3",
+      "topic": "Race conditions",
+      "fact_key": "race-condition-is-timing-flaw",
+      "stem": "Two requests update the same account balance. Both read the old balance before either write finishes, so one update disappears. Which vulnerability is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Cross-site scripting"
+        },
+        {
+          "id": "B",
+          "text": "A zero-day in the processor firmware"
+        },
+        {
+          "id": "C",
+          "text": "Directory traversal"
+        },
+        {
+          "id": "D",
+          "text": "A race condition"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A race condition is a timing flaw in which the result depends on the order of operations. The other choices are different classes of bug.",
+      "number": 90
+    }
+  ]
+}

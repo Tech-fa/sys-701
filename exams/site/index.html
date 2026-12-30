@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Security+ practice exam</title>
+  <link rel="stylesheet" href="styles.css?v=7">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <p class="eyebrow" id="eyebrow">Practice exam</p>
+      <h1 id="title">Loading exam…</h1>
+    </div>
+    <div class="top-actions">
+      <label class="exam-picker">Exam
+        <select id="exam-select"></select>
+      </label>
+      <p class="score" id="score" aria-live="polite"></p>
+      <button type="button" class="text-button" id="reset">Start over</button>
+    </div>
+  </header>
+  <nav class="map" id="map" aria-label="Questions"></nav>
+  <div class="workspace">
+    <main id="main">
+      <p class="status">Loading questions…</p>
+    </main>
+    <aside id="tutor" class="tutor" hidden>
+      <div class="tutor-bar">
+        <p class="tutor-title">Ask</p>
+        <div class="tutor-scope" role="group" aria-label="What the agent can see">
+          <button type="button" data-scope="question" aria-pressed="true">This question</button>
+          <button type="button" data-scope="exam">Whole exam</button>
+        </div>
+      </div>
+      <div id="tutor-log" class="tutor-log" role="log"></div>
+      <form id="tutor-form">
+        <label class="tutor-prompt">
+          <span class="prompt">you ›</span>
+          <input id="tutor-input" autocomplete="off" placeholder="Ask about this">
+        </label>
+        <button type="submit">Send</button>
+      </form>
+      <p id="tutor-status" class="tutor-status"></p>
+    </aside>
+  </div>
+  <script type="module" src="app.js?v=8"></script>
+</body>
+</html>

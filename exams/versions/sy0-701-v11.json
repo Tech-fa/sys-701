@@ -1,0 +1,3517 @@
+{
+  "exam_id": "sy0-701-v11",
+  "title": "Security+ SY0-701 Hard Exam 10",
+  "version": 11,
+  "created": "2026-12-08",
+  "question_count": 90,
+  "note": "Unofficial practice exam for study. It is not a CompTIA exam and it does not reuse questions from earlier versions in this bank.",
+  "domain_counts": {
+    "1": 11,
+    "2": 20,
+    "3": 16,
+    "4": 25,
+    "5": 18
+  },
+  "type_counts": {
+    "multiple_choice": 70,
+    "project": 20
+  },
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.6",
+      "topic": "Step-up channel",
+      "fact_key": "h-step-up-same-device",
+      "stem": "A step-up code is sent to the same browser session that is already stolen. The attacker reads it in the session. Why did the step-up fail?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Codes are always weak"
+        },
+        {
+          "id": "B",
+          "text": "The user was asked too politely"
+        },
+        {
+          "id": "C",
+          "text": "Step-up should reuse the stolen channel"
+        },
+        {
+          "id": "D",
+          "text": "The second factor traveled through the channel the attacker already had"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A second factor has to be a different channel or a device the attacker does not hold.",
+      "id": "sy0701-mc-622",
+      "number": 1
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "1",
+      "objective": "1.4",
+      "topic": "Certificates",
+      "fact_key": "h-public-ca-vs-private-ca",
+      "stem": "Employees' laptops must trust an internal intranet name that the public must never resolve or trust. A public CA will not issue for a name that is not on the public internet. Which CA should issue that certificate?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The company's private CA, with its root or intermediate trusted only on company devices"
+        },
+        {
+          "id": "B",
+          "text": "A public CA, because browsers already trust it for intranet names that do not exist on the internet"
+        },
+        {
+          "id": "C",
+          "text": "A self-signed certificate emailed to customers"
+        },
+        {
+          "id": "D",
+          "text": "No certificate, because intranet traffic should be cleartext"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Names that exist only inside the company are issued by a private CA that company devices are configured to trust.",
+      "id": "sy0701-mc-160",
+      "number": 2
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.4",
+      "topic": "Dependencies",
+      "fact_key": "h-restore-order",
+      "stem": "A restore brings up the application before the directory service it uses to log in. The application is 'up' and nobody can authenticate. What did the plan omit?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The paint color of the racks"
+        },
+        {
+          "id": "B",
+          "text": "Dependency order. The directory has to exist before the application that requires it"
+        },
+        {
+          "id": "C",
+          "text": "A second copy of the same mistake"
+        },
+        {
+          "id": "D",
+          "text": "Disabling authentication so the order does not matter"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Recovery order is part of the architecture. An application without its directory is not recovered.",
+      "id": "sy0701-mc-466",
+      "number": 3
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.2",
+      "topic": "Shadow inventory",
+      "fact_key": "h-cloud-accounts-are-assets",
+      "stem": "A developer opens a second cloud account with a credit card and runs a database of customer names. Corporate inventory shows only the main account. What is missing?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The second account is an asset and has an owner, a data class, and a path into inventory"
+        },
+        {
+          "id": "B",
+          "text": "Personal credit cards are invisible to security by law"
+        },
+        {
+          "id": "C",
+          "text": "Customer names in an unknown account are out of scope"
+        },
+        {
+          "id": "D",
+          "text": "Inventory applies only to laptops"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Cloud accounts are assets. An uninventoried one is shadow IT with production data.",
+      "id": "sy0701-mc-757",
+      "number": 4
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.5",
+      "topic": "Issue severity consistency",
+      "fact_key": "h-same-issue-different-rating",
+      "stem": "Two auditors rate the same missing review differently, one high and one low, with no criteria. What would make the ratings consistent?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Whichever auditor is louder"
+        },
+        {
+          "id": "B",
+          "text": "A coin flip"
+        },
+        {
+          "id": "C",
+          "text": "A ban on ratings"
+        },
+        {
+          "id": "D",
+          "text": "Written criteria for severity"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Without criteria, severity is a mood. Criteria make two auditors land in the same place.",
+      "id": "sy0701-mc-1116",
+      "number": 5
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.3",
+      "topic": "Assess subprocessors",
+      "fact_key": "h-you-can-object",
+      "stem": "A contract lets you object to a new subprocessor before your data is sent to them. The vendor adds one and gives you no notice. Which right was denied?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The right to object before the new party gets the data"
+        },
+        {
+          "id": "B",
+          "text": "A right that does not exist"
+        },
+        {
+          "id": "C",
+          "text": "The right to ignore subprocessors"
+        },
+        {
+          "id": "D",
+          "text": "A right to set their prices"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The objection right is useless without notice. No notice is the breach of that clause.",
+      "id": "sy0701-mc-1119",
+      "number": 6
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.2",
+      "topic": "Remote",
+      "fact_key": "h-rdp-exposed",
+      "stem": "Remote desktop is published to the internet on every server so administrators can avoid a VPN. Which architecture comment is fair?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Publishing remote desktop is the same as a jump host"
+        },
+        {
+          "id": "B",
+          "text": "Internet-exposed administration is acceptable if the port is above 1024"
+        },
+        {
+          "id": "C",
+          "text": "Administration should not be reachable from the internet on every server. Concentrate it and authenticate it"
+        },
+        {
+          "id": "D",
+          "text": "Remote desktop encrypts so well that exposure does not matter"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Every exposed admin port is an independent login surface. Concentration and a stronger front door are the architecture.",
+      "id": "sy0701-mc-447",
+      "number": 7
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.4",
+      "topic": "Subject access search",
+      "fact_key": "h-search-all-stores",
+      "stem": "An access request is answered from the main database only. A second system and a vendor also hold the person's data. Why is the answer incomplete?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The main database is always complete"
+        },
+        {
+          "id": "B",
+          "text": "Vendors are exempt from access requests"
+        },
+        {
+          "id": "C",
+          "text": "The request covers the person, not one database"
+        },
+        {
+          "id": "D",
+          "text": "Second systems are not processing"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The right follows the person. Every store you control or direct has to be searched.",
+      "id": "sy0701-mc-1106",
+      "number": 8
+    },
+    {
+      "type": "project",
+      "domain": "4",
+      "objective": "4.4",
+      "topic": "Hunt",
+      "fact_key": "h-proj-hunt",
+      "stem": "No alert fired, but a peer company was hit with a technique you can search for.",
+      "task": "Run a hunt.",
+      "answer": {
+        "model_answer": "Search for that technique in your logs and endpoints for the relevant window. If you find it, start the incident process. If you do not, record the search so it is not a rumor. Do not wait for a rule you do not have.",
+        "required_points": [
+          "The technique is searched",
+          "A hit becomes an incident",
+          "A miss is recorded",
+          "Waiting for a nonexistent rule is rejected"
+        ]
+      },
+      "explanation": "Hunting is how you look before a rule exists.",
+      "id": "sy0701-pr-197",
+      "number": 9,
+      "pbq": {
+        "kind": "match",
+        "instruction": "Which of these statements belong in the correct response to this situation?",
+        "bins": [
+          {
+            "id": "do",
+            "label": "Belongs in the response"
+          },
+          {
+            "id": "dont",
+            "label": "Does not belong in the response"
+          }
+        ],
+        "items": [
+          {
+            "id": "c0",
+            "text": "The technique is searched",
+            "bin": "do"
+          },
+          {
+            "id": "c1",
+            "text": "A hit becomes an incident",
+            "bin": "do"
+          },
+          {
+            "id": "c2",
+            "text": "A miss is recorded",
+            "bin": "do"
+          },
+          {
+            "id": "c3",
+            "text": "Waiting for a nonexistent rule is rejected",
+            "bin": "do"
+          },
+          {
+            "id": "w0",
+            "text": "Waiting for a nonexistent rule",
+            "bin": "dont"
+          },
+          {
+            "id": "w1",
+            "text": "The technique is not searched",
+            "bin": "dont"
+          },
+          {
+            "id": "w2",
+            "text": "A miss is not recorded",
+            "bin": "dont"
+          }
+        ]
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.6",
+      "topic": "Federation logout",
+      "fact_key": "h-slo",
+      "stem": "A user signs out of one application and remains signed in at the identity provider, so the next application opens without a prompt. An attacker is at the unlocked laptop. Why did the application logout not finish the job?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Logout always kills the identity provider"
+        },
+        {
+          "id": "B",
+          "text": "The laptop is encrypted and therefore safe while unlocked"
+        },
+        {
+          "id": "C",
+          "text": "Federation cannot share a session"
+        },
+        {
+          "id": "D",
+          "text": "The identity-provider session was still alive. Logout has to include that session"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Single sign-on means single sign-out has to reach the identity provider, or the session continues.",
+      "id": "sy0701-mc-614",
+      "number": 10
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "Wireless",
+      "fact_key": "h-war-driving",
+      "stem": "Someone drives the industrial park mapping wireless network names, encryption types, and signal strength, without joining any network. What is that reconnaissance?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A deauthentication flood"
+        },
+        {
+          "id": "B",
+          "text": "War driving"
+        },
+        {
+          "id": "C",
+          "text": "A certificate signing request"
+        },
+        {
+          "id": "D",
+          "text": "A tabletop exercise"
+        }
+      ],
+      "answer": "B",
+      "explanation": "War driving is surveying wireless networks from a moving vehicle. Joining them would be a further step.",
+      "id": "sy0701-mc-275",
+      "number": 11
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.2",
+      "topic": "Break glass",
+      "fact_key": "h-break-glass-is-logged",
+      "stem": "A sealed local account can administer a system when the identity provider is down. It is used on a Tuesday when the identity provider is healthy, and nobody reviews it. What is missing?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Alarming and review of break-glass use, and a rule that healthy days are not a reason to use it"
+        },
+        {
+          "id": "B",
+          "text": "Using the account every day so the password is remembered"
+        },
+        {
+          "id": "C",
+          "text": "Sharing the password in a ticket"
+        },
+        {
+          "id": "D",
+          "text": "Disabling logs on break-glass because it is an emergency tool"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Break-glass exists for the failure case. Use outside that case, without review, is a backdoor you issued yourself.",
+      "id": "sy0701-mc-467",
+      "number": 12
+    },
+    {
+      "type": "project",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "Keylogger",
+      "fact_key": "h-proj-shared-kiosk",
+      "stem": "A clinic kiosk used for patient lookup is found to have been recording keystrokes for a month, including staff passwords typed into the same browser.",
+      "task": "State the credential action and the kiosk control.",
+      "answer": {
+        "model_answer": "Reset every credential typed on that kiosk and revoke sessions. Stop using a shared browser profile for staff passwords. Prefer individual logins and a kiosk mode that does not accept arbitrary software. Check how the recorder was installed.",
+        "required_points": [
+          "Credentials typed on the kiosk are reset",
+          "Sessions are revoked",
+          "Staff passwords are not typed into the shared kiosk session anymore",
+          "The installation path of the recorder is investigated"
+        ]
+      },
+      "explanation": "A month of keystrokes is a month of passwords. The kiosk has to stop being a shared secret box.",
+      "id": "sy0701-pr-078",
+      "number": 13,
+      "pbq": {
+        "kind": "match",
+        "instruction": "State the credential action and the kiosk control. Which of these statements belong in that answer?",
+        "bins": [
+          {
+            "id": "do",
+            "label": "Belongs in the response"
+          },
+          {
+            "id": "dont",
+            "label": "Does not belong in the response"
+          }
+        ],
+        "items": [
+          {
+            "id": "c0",
+            "text": "Credentials typed on the kiosk are reset",
+            "bin": "do"
+          },
+          {
+            "id": "c1",
+            "text": "Sessions are revoked",
+            "bin": "do"
+          },
+          {
+            "id": "c2",
+            "text": "Staff passwords are not typed into the shared kiosk session anymore",
+            "bin": "do"
+          },
+          {
+            "id": "c3",
+            "text": "The installation path of the recorder is investigated",
+            "bin": "do"
+          },
+          {
+            "id": "w0",
+            "text": "Staff passwords are typed into the shared kiosk session anymore",
+            "bin": "dont"
+          },
+          {
+            "id": "w1",
+            "text": "Credentials typed on the kiosk are not reset",
+            "bin": "dont"
+          },
+          {
+            "id": "w2",
+            "text": "Sessions are not revoked",
+            "bin": "dont"
+          }
+        ]
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "Malware",
+      "fact_key": "h-wiper-versus-ransomware",
+      "stem": "Disks are overwritten and no payment address is provided. Backups are the only recovery. Why is this a poor fit for ordinary ransomware?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Ransomware's leverage is a key you might buy. A wiper does not intend to give the data back"
+        },
+        {
+          "id": "B",
+          "text": "Wipers always include a negotiation portal"
+        },
+        {
+          "id": "C",
+          "text": "A wiper is a backup type"
+        },
+        {
+          "id": "D",
+          "text": "Ransomware never encrypts files"
+        }
+      ],
+      "answer": "A",
+      "explanation": "If there is no key and no demand, the goal is destruction, not extortion.",
+      "id": "sy0701-mc-281",
+      "number": 14
+    },
+    {
+      "type": "project",
+      "domain": "5",
+      "objective": "5.6",
+      "topic": "Insider signals",
+      "fact_key": "h-d5p-insider-pattern",
+      "stem": "A departing employee downloads the whole customer list on their last Friday. The download is allowed by policy because 'everyone can export.' No one is alerted.",
+      "task": "Name the awareness and the control gap together.",
+      "answer": {
+        "model_answer": "People should recognize a mass export by someone who is leaving as a signal and report it. The control gap is that the export is silent and unbounded. Add a rule that alerts on large exports, especially by leavers, and train managers to expect that alert. Policy that allows everything is not awareness.",
+        "required_points": [
+          "The leaver mass export is a reportable signal",
+          "An alert on large exports is required",
+          "Leaving employees are a heightened case",
+          "An allow-all policy is not accepted as the control"
+        ]
+      },
+      "explanation": "Awareness names the pattern. A control has to make the pattern visible.",
+      "id": "sy0701-pr-245",
+      "number": 15,
+      "pbq": {
+        "kind": "match",
+        "instruction": "Name the awareness and the control gap together. Which of these statements belong in that answer?",
+        "bins": [
+          {
+            "id": "do",
+            "label": "Belongs in the response"
+          },
+          {
+            "id": "dont",
+            "label": "Does not belong in the response"
+          }
+        ],
+        "items": [
+          {
+            "id": "c0",
+            "text": "The leaver mass export is a reportable signal",
+            "bin": "do"
+          },
+          {
+            "id": "c1",
+            "text": "An alert on large exports is required",
+            "bin": "do"
+          },
+          {
+            "id": "c2",
+            "text": "Leaving employees are a heightened case",
+            "bin": "do"
+          },
+          {
+            "id": "c3",
+            "text": "An allow-all policy is not accepted as the control",
+            "bin": "do"
+          },
+          {
+            "id": "w0",
+            "text": "An allow-all policy is accepted as the control",
+            "bin": "dont"
+          },
+          {
+            "id": "w1",
+            "text": "The leaver mass export is not a reportable signal",
+            "bin": "dont"
+          },
+          {
+            "id": "w2",
+            "text": "An alert on large exports is optional",
+            "bin": "dont"
+          }
+        ]
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.4",
+      "topic": "Exercise",
+      "fact_key": "h-after-action",
+      "stem": "A failover test succeeds, and three awkward manual steps were required that the runbook did not mention. What is the useful output?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "An update to the runbook and owners for those steps, not a slide that says the test passed"
+        },
+        {
+          "id": "B",
+          "text": "Deleting the notes so the test looks clean"
+        },
+        {
+          "id": "C",
+          "text": "Declaring the RTO met because the data eventually appeared"
+        },
+        {
+          "id": "D",
+          "text": "Cancelling future tests"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The awkward steps are the finding. A pass that hides them will repeat them during the real event.",
+      "id": "sy0701-mc-474",
+      "number": 16
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.9",
+      "topic": "Sensitive export",
+      "fact_key": "h-approve-export",
+      "stem": "Any analyst can export all mail logs without a second person. A curious analyst exports a executive's mailbox history. What control would make that harder and visible?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A larger export button"
+        },
+        {
+          "id": "B",
+          "text": "Anonymous mode"
+        },
+        {
+          "id": "C",
+          "text": "A second-person approval and an alert on broad exports"
+        },
+        {
+          "id": "D",
+          "text": "Deleting the logs"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Broad exports of sensitive logs are a privilege. They should be rare, approved, and obvious.",
+      "id": "sy0701-mc-674",
+      "number": 17
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.2",
+      "topic": "Proxy",
+      "fact_key": "h-explicit-versus-transparent",
+      "stem": "Browsers are configured with a proxy address and refuse to go direct if the proxy is down. A different network intercepts web traffic without the browser's knowledge. Which pairing is right?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Both are transparent"
+        },
+        {
+          "id": "B",
+          "text": "The configured one is transparent. The intercept is explicit"
+        },
+        {
+          "id": "C",
+          "text": "The configured proxy is explicit. The intercept is transparent"
+        },
+        {
+          "id": "D",
+          "text": "Neither can log URLs"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Explicit means the client is told. Transparent means the client is intercepted and may not know.",
+      "id": "sy0701-mc-443",
+      "number": 18
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "Denial of service",
+      "fact_key": "h-syn-flood",
+      "stem": "A server's table of half-open connections fills and it stops accepting new sessions. Bandwidth is not saturated. Which attack fits?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A volumetric flood that fills the link"
+        },
+        {
+          "id": "B",
+          "text": "Shoulder surfing"
+        },
+        {
+          "id": "C",
+          "text": "A certificate expiration"
+        },
+        {
+          "id": "D",
+          "text": "A SYN flood"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A SYN flood exhausts connection state with half-open handshakes. It does not have to fill the circuit.",
+      "id": "sy0701-mc-266",
+      "number": 19
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "1",
+      "objective": "1.4",
+      "topic": "Certificates",
+      "fact_key": "h-offline-root-limits-exposure",
+      "stem": "Why is a root CA often kept offline after it signs the intermediate CA?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "An offline root cannot be part of any chain"
+        },
+        {
+          "id": "B",
+          "text": "The root key is used rarely, so keeping it offline reduces the chance it is stolen"
+        },
+        {
+          "id": "C",
+          "text": "Offline roots make OCSP unnecessary"
+        },
+        {
+          "id": "D",
+          "text": "An offline root means certificates cannot be revoked"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The root is the trust anchor. If it is stolen, every certificate under it is suspect. It does not need to be online to issue daily certificates.",
+      "id": "sy0701-mc-151",
+      "number": 20
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "Persistence",
+      "fact_key": "h-scheduled-task-persistence",
+      "stem": "Malware creates a scheduled task that relaunches it at logon. Deleting the running process does not keep it gone. What did the task provide?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Persistence"
+        },
+        {
+          "id": "B",
+          "text": "A salt"
+        },
+        {
+          "id": "C",
+          "text": "A backout plan"
+        },
+        {
+          "id": "D",
+          "text": "Perfect forward secrecy"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Persistence is how the attacker survives a reboot or a killed process. The scheduled task is that mechanism.",
+      "id": "sy0701-mc-269",
+      "number": 21
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "Session attacks",
+      "fact_key": "h-stolen-cookie-is-session-hijack",
+      "stem": "An attacker copies a session cookie from an unencrypted request and presents it as their own. They never learned the password. Which attack is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A brute-force attack on the password"
+        },
+        {
+          "id": "B",
+          "text": "A logic bomb"
+        },
+        {
+          "id": "C",
+          "text": "Session hijacking"
+        },
+        {
+          "id": "D",
+          "text": "A change freeze"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The cookie is the session. Replaying it hijacks the session without a password guess.",
+      "id": "sy0701-mc-268",
+      "number": 22
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.2",
+      "topic": "East west",
+      "fact_key": "h-flat-vpc",
+      "stem": "A cloud network has one route table and every workload can reach every other workload on every port. A compromised build server scans the payroll database. Which architecture choice made the scan possible?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Using TLS on the payroll login"
+        },
+        {
+          "id": "B",
+          "text": "A flat network with no segmentation between build and payroll"
+        },
+        {
+          "id": "C",
+          "text": "The existence of logs"
+        },
+        {
+          "id": "D",
+          "text": "A private CA"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The scan succeeded because nothing in the network said a build server has no business opening a database port.",
+      "id": "sy0701-mc-471",
+      "number": 23
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "1",
+      "objective": "1.4",
+      "topic": "Hashing",
+      "fact_key": "h-hmac-needs-a-key",
+      "stem": "Two servers want to detect modification of API calls and prove the caller knows a shared secret. A bare hash of the body can be recomputed by anyone who can see the body. What should they use instead?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A longer unsalted hash of the same body"
+        },
+        {
+          "id": "B",
+          "text": "Steganography"
+        },
+        {
+          "id": "C",
+          "text": "A keyed hash such as HMAC"
+        },
+        {
+          "id": "D",
+          "text": "A CRL"
+        }
+      ],
+      "answer": "C",
+      "explanation": "HMAC mixes a secret key into the hash, so an observer who can see the message still cannot forge the tag without the key.",
+      "id": "sy0701-mc-140",
+      "number": 24
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "Wireless",
+      "fact_key": "h-rogue-dhcp",
+      "stem": "Laptops suddenly receive a gateway and DNS server that the company did not deploy. A small device was plugged into a conference-room jack. What is that device acting as?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A rogue DHCP server"
+        },
+        {
+          "id": "B",
+          "text": "A TPM"
+        },
+        {
+          "id": "C",
+          "text": "A CRL"
+        },
+        {
+          "id": "D",
+          "text": "A differential backup"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A rogue DHCP server hands out attacker-controlled network settings, often to become the gateway or the resolver.",
+      "id": "sy0701-mc-277",
+      "number": 25
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "1",
+      "objective": "1.4",
+      "topic": "Key exchange",
+      "fact_key": "h-public-key-solves-symmetric-distribution",
+      "stem": "Twenty servers need to encrypt traffic to each other. Sharing a unique symmetric key by hand between every pair does not scale. Which approach avoids shipping every session key by hand?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Email each symmetric key in cleartext once"
+        },
+        {
+          "id": "B",
+          "text": "Use public-key operations or Diffie-Hellman so a shared secret can be established without a prior pairwise key"
+        },
+        {
+          "id": "C",
+          "text": "Use the same password on all servers and call it a key hierarchy"
+        },
+        {
+          "id": "D",
+          "text": "Replace encryption with a hash of the payload"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Public-key cryptography and Diffie-Hellman exist so parties can agree on a secret without a pre-shared key for every pair.",
+      "id": "sy0701-mc-157",
+      "number": 26
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.3",
+      "topic": "KeV",
+      "fact_key": "h-known-exploited",
+      "stem": "A catalog of vulnerabilities known to be exploited is published by a national authority. Your exposed system is on that list with a patch available. How should that catalog be used?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "As a priority list ahead of theoretical bugs of similar score"
+        },
+        {
+          "id": "B",
+          "text": "As a list to ignore because it is public"
+        },
+        {
+          "id": "C",
+          "text": "As a reason to wait"
+        },
+        {
+          "id": "D",
+          "text": "As a substitute for knowing whether you are exposed"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Known-exploited and exposed is the front of the queue. You still confirm it is your asset.",
+      "id": "sy0701-mc-632",
+      "number": 27
+    },
+    {
+      "type": "project",
+      "domain": "4",
+      "objective": "4.9",
+      "topic": "Log fields",
+      "fact_key": "h-proj-auth-log-standard",
+      "stem": "Authentication logs from three apps cannot answer who failed, from where, or when, in one time standard.",
+      "task": "Write the minimum standard for those logs.",
+      "answer": {
+        "model_answer": "Each failure and success records the account, the source, the result, and a zoned timestamp in one standard. Secrets are not logged. Logs are forwarded off the app. Retention covers the investigation window.",
+        "required_points": [
+          "Account, source, and result are required",
+          "Timestamps share a standard and a zone",
+          "Secrets are excluded",
+          "Logs are forwarded and retained"
+        ]
+      },
+      "explanation": "A log that cannot name the account is not an authentication log.",
+      "id": "sy0701-pr-127",
+      "number": 28,
+      "pbq": {
+        "kind": "match",
+        "instruction": "Write the minimum standard for those logs. Which of these statements belong in that answer?",
+        "bins": [
+          {
+            "id": "do",
+            "label": "Belongs in the response"
+          },
+          {
+            "id": "dont",
+            "label": "Does not belong in the response"
+          }
+        ],
+        "items": [
+          {
+            "id": "c0",
+            "text": "Account, source, and result are required",
+            "bin": "do"
+          },
+          {
+            "id": "c1",
+            "text": "Timestamps share a standard and a zone",
+            "bin": "do"
+          },
+          {
+            "id": "c2",
+            "text": "Secrets are excluded",
+            "bin": "do"
+          },
+          {
+            "id": "c3",
+            "text": "Logs are forwarded and retained",
+            "bin": "do"
+          },
+          {
+            "id": "w0",
+            "text": "Account, source, and result are optional",
+            "bin": "dont"
+          },
+          {
+            "id": "w1",
+            "text": "Secrets are not excluded",
+            "bin": "dont"
+          },
+          {
+            "id": "w2",
+            "text": "Logs are not forwarded and retained",
+            "bin": "dont"
+          }
+        ]
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "1",
+      "objective": "1.4",
+      "topic": "Certificates",
+      "fact_key": "h-name-mismatch-fails-even-if-chain-is-valid",
+      "stem": "A certificate chains to a trusted root and is unexpired, but the site name in the browser is not in the certificate. Why is the connection still untrusted?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Trusted roots ignore names"
+        },
+        {
+          "id": "B",
+          "text": "The certificate binds a key to specific names. A valid chain for a different name does not authenticate this site"
+        },
+        {
+          "id": "C",
+          "text": "The failure proves the private key was stolen"
+        },
+        {
+          "id": "D",
+          "text": "Unexpired certificates skip name checks"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The chain says a CA vouched for the names in the certificate. If the site you reached is not one of those names, the binding does not apply.",
+      "id": "sy0701-mc-143",
+      "number": 29
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.3",
+      "topic": "Waiver",
+      "fact_key": "h-waiver-review-date",
+      "stem": "A critical finding is waived with the words 'business decision' and no date. Two years later it is the entry point. What should the waiver have included?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "No owner and no date, so it is flexible"
+        },
+        {
+          "id": "B",
+          "text": "A rule that waivers cannot expire"
+        },
+        {
+          "id": "C",
+          "text": "Automatic renewal"
+        },
+        {
+          "id": "D",
+          "text": "An owner, a reason, a compensating control, and a date to look again"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A waiver without a date is a decision to keep the hole.",
+      "id": "sy0701-mc-640",
+      "number": 30
+    },
+    {
+      "type": "project",
+      "domain": "4",
+      "objective": "4.8",
+      "topic": "Custody",
+      "fact_key": "h-proj-custody-log",
+      "stem": "A seized drive was left in an unlocked drawer over a weekend. No one recorded who took it from the desk.",
+      "task": "State what the custody record must contain before this evidence is relied on.",
+      "answer": {
+        "model_answer": "Who had it, when, and what was done to it, with no unexplained gaps. The weekend gap has to be acknowledged and the storage fixed. Do not pretend the chain is intact.",
+        "required_points": [
+          "The record names each handler and time",
+          "Actions such as imaging are included",
+          "The unexplained gap is not ignored",
+          "Future storage is controlled"
+        ]
+      },
+      "explanation": "Chain of custody is a continuous story. A gap is part of the story.",
+      "id": "sy0701-pr-119",
+      "number": 31,
+      "pbq": {
+        "kind": "match",
+        "instruction": "State what the custody record must contain before this evidence is relied on. Which of these statements belong in that answer?",
+        "bins": [
+          {
+            "id": "do",
+            "label": "Belongs in the response"
+          },
+          {
+            "id": "dont",
+            "label": "Does not belong in the response"
+          }
+        ],
+        "items": [
+          {
+            "id": "c0",
+            "text": "The record names each handler and time",
+            "bin": "do"
+          },
+          {
+            "id": "c1",
+            "text": "Actions such as imaging are included",
+            "bin": "do"
+          },
+          {
+            "id": "c2",
+            "text": "The unexplained gap is not ignored",
+            "bin": "do"
+          },
+          {
+            "id": "c3",
+            "text": "Future storage is controlled",
+            "bin": "do"
+          },
+          {
+            "id": "w0",
+            "text": "The unexplained gap is ignored",
+            "bin": "dont"
+          },
+          {
+            "id": "w1",
+            "text": "Actions such as imaging are not included",
+            "bin": "dont"
+          },
+          {
+            "id": "w2",
+            "text": "Future storage is not controlled",
+            "bin": "dont"
+          }
+        ]
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.4",
+      "topic": "Threat hunt",
+      "fact_key": "h-hunt-versus-alert",
+      "stem": "No alert fired. An analyst searches for the technique anyway, starting from a hypothesis, and finds a host. What kind of work was that?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Waiting for the SIEM"
+        },
+        {
+          "id": "B",
+          "text": "A compliance waiver"
+        },
+        {
+          "id": "C",
+          "text": "A hunt"
+        },
+        {
+          "id": "D",
+          "text": "A backup test"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Hunting starts from a hypothesis. Alert response starts from a rule that already fired.",
+      "id": "sy0701-mc-642",
+      "number": 32
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.5",
+      "topic": "Report distribution",
+      "fact_key": "h-audit-report-audience",
+      "stem": "A detailed audit report with system names goes to a wide mailing list that includes vendors. What should have limited the distribution?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Nothing. Audit reports are public"
+        },
+        {
+          "id": "B",
+          "text": "The vendors' curiosity"
+        },
+        {
+          "id": "C",
+          "text": "A requirement to include attackers"
+        },
+        {
+          "id": "D",
+          "text": "Need to know. System detail is not for every vendor on a list"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Audit reports are sensitive. The audience is part of the control.",
+      "id": "sy0701-mc-1124",
+      "number": 33
+    },
+    {
+      "type": "project",
+      "domain": "4",
+      "objective": "4.5",
+      "topic": "Safe links",
+      "fact_key": "h-proj-rewritten-urls",
+      "stem": "Safe-link rewriting makes every link look like the security vendor. Users were trained to read the domain and can no longer do that.",
+      "task": "Reconcile the control and the training.",
+      "answer": {
+        "model_answer": "Either show the real destination before the click or retrain people on the new cue. Do not tell people to read a domain your rewriter hides. Keep click-time scanning.",
+        "required_points": [
+          "The hidden domain is acknowledged",
+          "Users get a way to see the real destination or a new cue",
+          "The old training is not left in conflict",
+          "Click-time scanning stays"
+        ]
+      },
+      "explanation": "A control that hides the signal you trained is a confused system.",
+      "id": "sy0701-pr-192",
+      "number": 34,
+      "pbq": {
+        "kind": "match",
+        "instruction": "Which of these statements belong in the correct response to this situation?",
+        "bins": [
+          {
+            "id": "do",
+            "label": "Belongs in the response"
+          },
+          {
+            "id": "dont",
+            "label": "Does not belong in the response"
+          }
+        ],
+        "items": [
+          {
+            "id": "c0",
+            "text": "The hidden domain is acknowledged",
+            "bin": "do"
+          },
+          {
+            "id": "c1",
+            "text": "Users get a way to see the real destination or a new cue",
+            "bin": "do"
+          },
+          {
+            "id": "c2",
+            "text": "The old training is not left in conflict",
+            "bin": "do"
+          },
+          {
+            "id": "c3",
+            "text": "Click-time scanning stays",
+            "bin": "do"
+          },
+          {
+            "id": "w0",
+            "text": "The old training is left in conflict",
+            "bin": "dont"
+          },
+          {
+            "id": "w1",
+            "text": "The hidden domain is not acknowledged",
+            "bin": "dont"
+          }
+        ]
+      }
+    },
+    {
+      "type": "project",
+      "domain": "3",
+      "objective": "3.4",
+      "topic": "Dependencies",
+      "fact_key": "h-proj-restore-order",
+      "stem": "A restore runbook starts the customer application, then the database, then the directory. In a test, the application came up first and failed every login, and the database came up before the directory it uses for its service account.",
+      "task": "Rewrite the order and the success check.",
+      "answer": {
+        "model_answer": "Start the directory first, then the database, then the application. Success is a user login that reaches data, not a process that is merely running. The runbook should stop and fix a dependency rather than continue past a failed login.",
+        "required_points": [
+          "The directory comes before services that need it",
+          "The database comes up before the application",
+          "Success is a real login, not a running process",
+          "The old order is rejected"
+        ]
+      },
+      "explanation": "Boot order is a dependency graph. A running process that cannot log in is not recovered.",
+      "id": "sy0701-pr-096",
+      "number": 35,
+      "pbq": {
+        "kind": "order",
+        "instruction": "Put the restore in the order that can succeed. A running process is not the success check.",
+        "steps": [
+          {
+            "id": "s0",
+            "text": "Start the directory"
+          },
+          {
+            "id": "s1",
+            "text": "Start the database"
+          },
+          {
+            "id": "s2",
+            "text": "Start the application"
+          },
+          {
+            "id": "s3",
+            "text": "Treat a real login as success, not merely a running process"
+          }
+        ]
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.1",
+      "topic": "Application security",
+      "fact_key": "h-static-versus-dynamic",
+      "stem": "One test reads source and finds a dangerous function without running the program. Another test runs the program and sends inputs. Which pairing is right?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The source test is dynamic. The running test is static"
+        },
+        {
+          "id": "B",
+          "text": "The source test is static analysis. The running test is dynamic analysis"
+        },
+        {
+          "id": "C",
+          "text": "Both are penetration tests of the building"
+        },
+        {
+          "id": "D",
+          "text": "Neither can find injection bugs"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Static means not running. Dynamic means running. They find different things.",
+      "id": "sy0701-mc-682",
+      "number": 36
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.1",
+      "topic": "MDM",
+      "fact_key": "h-jailbreak-posture",
+      "stem": "A phone that can load unsigned code and disable the vendor's protection checks is enrolled and wants company mail. What should the management policy do?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Enroll it faster so it is watched"
+        },
+        {
+          "id": "B",
+          "text": "Give it administrator rights on the mail server"
+        },
+        {
+          "id": "C",
+          "text": "Refuse company data until the device is no longer jailbroken or rooted"
+        },
+        {
+          "id": "D",
+          "text": "Treat jailbreak as a wallpaper setting"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A jailbroken device can no longer be assumed to enforce the company's controls.",
+      "id": "sy0701-mc-681",
+      "number": 37
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "Password attacks",
+      "fact_key": "h-pass-the-hash",
+      "stem": "An attacker who never learned the plaintext password reuses a captured Windows password hash to authenticate to another host. Which attack is this?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A rainbow table, which still has to find the plaintext"
+        },
+        {
+          "id": "B",
+          "text": "Pass-the-hash"
+        },
+        {
+          "id": "C",
+          "text": "A QR phishing code"
+        },
+        {
+          "id": "D",
+          "text": "OCSP stapling"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Pass-the-hash authenticates with the hash itself on protocols that accept it. The plaintext is never recovered.",
+      "id": "sy0701-mc-263",
+      "number": 38
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.2",
+      "topic": "Name resolution",
+      "fact_key": "h-internal-only-ca",
+      "stem": "An intranet site uses a certificate from a private CA. Guest phones that are not managed warn, and employees' managed laptops do not. Why the difference?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Managed laptops trust the private CA. Guest phones do not, and should not be told to"
+        },
+        {
+          "id": "B",
+          "text": "Private CAs are publicly trusted"
+        },
+        {
+          "id": "C",
+          "text": "The warning means the managed laptops are wrong"
+        },
+        {
+          "id": "D",
+          "text": "Guests should install the company root because they asked for the wireless password"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A private CA is trust you install on purpose. Guests are outside that trust on purpose.",
+      "id": "sy0701-mc-463",
+      "number": 39
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.4",
+      "topic": "Objectives conflict",
+      "fact_key": "h-rto-rpo-cost",
+      "stem": "An RPO of one minute and an RTO of five minutes are requested for a system whose only copy is a weekly full backup stored offsite on tape. Which statement is honest?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The tape already meets both numbers"
+        },
+        {
+          "id": "B",
+          "text": "The request and the design contradict each other. Meeting the numbers requires a different architecture and budget"
+        },
+        {
+          "id": "C",
+          "text": "Weekly tapes are synchronous replicas"
+        },
+        {
+          "id": "D",
+          "text": "RTO and RPO are the same number"
+        }
+      ],
+      "answer": "B",
+      "explanation": "You cannot get minute-level loss and five-minute recovery from a weekly tape. Someone has to change the design or the promise.",
+      "id": "sy0701-mc-458",
+      "number": 40
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "On-path",
+      "fact_key": "h-arp-spoof-is-on-path",
+      "stem": "A host answers ARP for the gateway's address and then forwards frames. Switches were not reconfigured. Which attack is the false ARP reply?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A DNS registrar hijack"
+        },
+        {
+          "id": "B",
+          "text": "A SYN flood"
+        },
+        {
+          "id": "C",
+          "text": "ARP spoofing used to become on-path"
+        },
+        {
+          "id": "D",
+          "text": "A privacy filter"
+        }
+      ],
+      "answer": "C",
+      "explanation": "ARP spoofing poisons local address resolution so traffic detours through the attacker.",
+      "id": "sy0701-mc-276",
+      "number": 41
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "Password attacks",
+      "fact_key": "h-offline-brute-is-the-stolen-hash",
+      "stem": "A password hash file is stolen and tested on the attacker's cluster with no further contact to the company. Account lockout is enabled on the VPN. Why does the lockout not slow this work?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Lockout always slows offline guessing"
+        },
+        {
+          "id": "B",
+          "text": "The cluster is a honeynet"
+        },
+        {
+          "id": "C",
+          "text": "The guesses never hit the VPN, so the lockout never sees them"
+        },
+        {
+          "id": "D",
+          "text": "Offline guessing requires Bluetooth"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Offline attacks run against a stolen hash. Lockout only sees attempts that reach the live service.",
+      "id": "sy0701-mc-264",
+      "number": 42
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.4",
+      "topic": "Communications",
+      "fact_key": "h-out-of-band-contact",
+      "stem": "The incident bridge is the corporate chat tool. The incident this time is that corporate chat is down, along with the identity provider that chat needs. Where should the fallback contact path live?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Outside the systems that just failed, and it should have been written down before the failure"
+        },
+        {
+          "id": "B",
+          "text": "In the same chat channel"
+        },
+        {
+          "id": "C",
+          "text": "In a mailbox that also uses the down identity provider"
+        },
+        {
+          "id": "D",
+          "text": "Nowhere. If chat is down, response waits"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The communication path for a disaster cannot depend on the systems the disaster removes.",
+      "id": "sy0701-mc-470",
+      "number": 43
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.9",
+      "topic": "Sources",
+      "fact_key": "h-firewall-log-shows-blocks",
+      "stem": "You need to know which internal host tried to reach a rare external address and was denied. Which source answers that most directly?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The firewall log"
+        },
+        {
+          "id": "B",
+          "text": "A power-distribution log"
+        },
+        {
+          "id": "C",
+          "text": "A badge printer's ribbon"
+        },
+        {
+          "id": "D",
+          "text": "The lunch menu"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Firewall logs are where denies and allows of network connections are recorded.",
+      "id": "sy0701-mc-727",
+      "number": 44
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.6",
+      "topic": "Callback number source",
+      "fact_key": "h-directory-number",
+      "stem": "The verification number for a vendor must come from somewhere the attacker did not just email. Which source meets that?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The signature block of the requesting email"
+        },
+        {
+          "id": "B",
+          "text": "The vendor record already in your system"
+        },
+        {
+          "id": "C",
+          "text": "A number the requester texts you after you ask"
+        },
+        {
+          "id": "D",
+          "text": "A number in the PDF they attached"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The record you already hold is outside the attacker's message. Anything in the message is inside it.",
+      "id": "sy0701-mc-1104",
+      "number": 45
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.2",
+      "topic": "Zero trust network",
+      "fact_key": "h-identity-over-vlan",
+      "stem": "A user changes desks and receives a new address, and their access to a payroll app survives only because a policy names their identity and device, not their subnet. Which model is that?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Identity-centered access, rather than trust of the subnet"
+        },
+        {
+          "id": "B",
+          "text": "A flat VLAN"
+        },
+        {
+          "id": "C",
+          "text": "Port security as the only control"
+        },
+        {
+          "id": "D",
+          "text": "A public bucket"
+        }
+      ],
+      "answer": "A",
+      "explanation": "If moving desks changes nothing about access, the subnet was not the control. Identity and device posture were.",
+      "id": "sy0701-mc-459",
+      "number": 46
+    },
+    {
+      "type": "project",
+      "domain": "1",
+      "objective": "1.4",
+      "topic": "Key exchange",
+      "fact_key": "h-proj-forward-secrecy",
+      "stem": "Legal holds require the company to keep packet captures for a year. The TLS design uses the server's long-term RSA key to encrypt the session key.",
+      "task": "Explain the exposure and the property you would require instead.",
+      "answer": {
+        "model_answer": "Anyone who later obtains the server private key can decrypt the captured sessions. Require ephemeral Diffie-Hellman so each session key is thrown away. The long-term key then authenticates the server but does not decrypt old captures.",
+        "required_points": [
+          "The long-term key can decrypt recorded sessions in the current design",
+          "Ephemeral Diffie-Hellman is the replacement",
+          "Session keys are discarded",
+          "The long-term key still authenticates the server"
+        ]
+      },
+      "explanation": "Perfect forward secrecy is what makes a later key theft useless against old captures.",
+      "id": "sy0701-pr-037",
+      "number": 47,
+      "pbq": {
+        "kind": "match",
+        "instruction": "Explain the exposure and the property you would require instead. Which of these statements belong in that answer?",
+        "bins": [
+          {
+            "id": "do",
+            "label": "Belongs in the response"
+          },
+          {
+            "id": "dont",
+            "label": "Does not belong in the response"
+          }
+        ],
+        "items": [
+          {
+            "id": "c0",
+            "text": "The long-term key can decrypt recorded sessions in the current design",
+            "bin": "do"
+          },
+          {
+            "id": "c1",
+            "text": "Ephemeral Diffie-Hellman is the replacement",
+            "bin": "do"
+          },
+          {
+            "id": "c2",
+            "text": "Session keys are discarded",
+            "bin": "do"
+          },
+          {
+            "id": "c3",
+            "text": "The long-term key still authenticates the server",
+            "bin": "do"
+          },
+          {
+            "id": "w0",
+            "text": "Ephemeral Diffie-Hellman is not the replacement",
+            "bin": "dont"
+          },
+          {
+            "id": "w1",
+            "text": "Session keys are not discarded",
+            "bin": "dont"
+          }
+        ]
+      }
+    },
+    {
+      "type": "project",
+      "domain": "3",
+      "objective": "3.4",
+      "topic": "Test plan",
+      "fact_key": "h-proj-first-restore-test",
+      "stem": "Payroll has never been restored. The business RTO is four hours and the RPO is one hour. Backups run nightly and the software says success.",
+      "task": "Design the first meaningful test and what would count as a failure.",
+      "answer": {
+        "model_answer": "Restore into an isolated environment, measure the time from decision to usable payroll, and measure how much data is missing versus the one-hour limit. A test that only reads the success log fails. A restore that takes a day or loses a week of data fails the stated numbers even if the software is proud of itself.",
+        "required_points": [
+          "An actual restore is performed",
+          "The clock includes more than the copy job",
+          "Data loss is compared with the one-hour limit",
+          "A success log alone is not accepted as the test"
+        ]
+      },
+      "explanation": "The first test is allowed to fail. It is not allowed to be a log review.",
+      "id": "sy0701-pr-093",
+      "number": 48,
+      "pbq": {
+        "kind": "match",
+        "instruction": "Design the first meaningful test and what would count as a failure. Which of these statements belong in that answer?",
+        "bins": [
+          {
+            "id": "do",
+            "label": "Belongs in the response"
+          },
+          {
+            "id": "dont",
+            "label": "Does not belong in the response"
+          }
+        ],
+        "items": [
+          {
+            "id": "c0",
+            "text": "An actual restore is performed",
+            "bin": "do"
+          },
+          {
+            "id": "c1",
+            "text": "The clock includes more than the copy job",
+            "bin": "do"
+          },
+          {
+            "id": "c2",
+            "text": "Data loss is compared with the one-hour limit",
+            "bin": "do"
+          },
+          {
+            "id": "c3",
+            "text": "A success log alone is not accepted as the test",
+            "bin": "do"
+          },
+          {
+            "id": "w0",
+            "text": "A success log alone is accepted as the test",
+            "bin": "dont"
+          },
+          {
+            "id": "w1",
+            "text": "An actual restore is not performed",
+            "bin": "dont"
+          },
+          {
+            "id": "w2",
+            "text": "The clock omits more than the copy job",
+            "bin": "dont"
+          }
+        ]
+      }
+    },
+    {
+      "type": "project",
+      "domain": "5",
+      "objective": "5.6",
+      "topic": "Social engineering",
+      "fact_key": "h-d5p-callback-drill",
+      "stem": "A drill calls the help desk pretending to be the CFO, angry, demanding a password reset to a new personal number. The desk complies. The procedure says to call back using the directory.",
+      "task": "State what the drill failed and the fix.",
+      "answer": {
+        "model_answer": "The desk followed urgency and authority instead of the callback procedure. Retrain with this exact call, make the directory lookup the fastest step, and give the desk permission to refuse executives. A procedure that loses to a raised voice is not trained.",
+        "required_points": [
+          "The failure is skipping the directory callback",
+          "Urgency and authority are named as the pressure",
+          "The drill is rerun with this call",
+          "The desk may refuse a senior requester"
+        ]
+      },
+      "explanation": "Social-engineering awareness is the practiced refusal, not the poster.",
+      "id": "sy0701-pr-246",
+      "number": 49,
+      "pbq": {
+        "kind": "match",
+        "instruction": "State what the drill failed and the fix. Which of these statements belong in that answer?",
+        "bins": [
+          {
+            "id": "do",
+            "label": "Belongs in the response"
+          },
+          {
+            "id": "dont",
+            "label": "Does not belong in the response"
+          }
+        ],
+        "items": [
+          {
+            "id": "c0",
+            "text": "The failure is skipping the directory callback",
+            "bin": "do"
+          },
+          {
+            "id": "c1",
+            "text": "Urgency and authority are named as the pressure",
+            "bin": "do"
+          },
+          {
+            "id": "c2",
+            "text": "The drill is rerun with this call",
+            "bin": "do"
+          },
+          {
+            "id": "c3",
+            "text": "The desk may refuse a senior requester",
+            "bin": "do"
+          },
+          {
+            "id": "w0",
+            "text": "The failure is not skipping the directory callback",
+            "bin": "dont"
+          },
+          {
+            "id": "w1",
+            "text": "Urgency and authority are not named as the pressure",
+            "bin": "dont"
+          },
+          {
+            "id": "w2",
+            "text": "The drill is not rerun with this call",
+            "bin": "dont"
+          }
+        ]
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.2",
+      "topic": "Inspection",
+      "fact_key": "h-encrypted-malware-channel",
+      "stem": "Command-and-control traffic uses TLS to a rare host. A firewall that does not decrypt and only allows 443 sees a normal-looking session. What can still detect it?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Reputation or destination analytics, and endpoint telemetry, rather than a port allow alone"
+        },
+        {
+          "id": "B",
+          "text": "The port number 443, which identifies malware"
+        },
+        {
+          "id": "C",
+          "text": "Disabling TLS on the endpoint so the firewall feels better"
+        },
+        {
+          "id": "D",
+          "text": "A longer password on the firewall"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Allowing 443 is not inspection. You need another signal: where it went, or what the endpoint did.",
+      "id": "sy0701-mc-456",
+      "number": 50
+    },
+    {
+      "type": "project",
+      "domain": "2",
+      "objective": "2.5",
+      "topic": "Patch exception",
+      "fact_key": "h-proj-cannot-reboot",
+      "stem": "A clinical device cannot be patched for six months because the vendor has not certified the operating-system update. It is on the same network as the billing PCs. A public exploit exists for the unpatched bug.",
+      "task": "State the compensating controls. Do not claim the device is patched.",
+      "answer": {
+        "model_answer": "Isolate the device on a segment that only its clinical partner can reach, block the vulnerable service from everything else, and monitor for the known exploit. Record the risk acceptance and the date the vendor certification is due. Do not leave it beside billing.",
+        "required_points": [
+          "The device is segmented away from billing",
+          "The vulnerable service is not exposed to the general network",
+          "Monitoring covers the known exploit",
+          "The exception has an owner and an end date"
+        ]
+      },
+      "explanation": "If you cannot patch, you reduce who can reach the bug and you write down how long that exception lasts.",
+      "id": "sy0701-pr-071",
+      "number": 51,
+      "pbq": {
+        "kind": "match",
+        "instruction": "State the compensating controls. Do not claim the device is patched. Which of these statements belong in that answer?",
+        "bins": [
+          {
+            "id": "do",
+            "label": "Belongs in the response"
+          },
+          {
+            "id": "dont",
+            "label": "Does not belong in the response"
+          }
+        ],
+        "items": [
+          {
+            "id": "c0",
+            "text": "The device is segmented away from billing",
+            "bin": "do"
+          },
+          {
+            "id": "c1",
+            "text": "The vulnerable service is not exposed to the general network",
+            "bin": "do"
+          },
+          {
+            "id": "c2",
+            "text": "Monitoring covers the known exploit",
+            "bin": "do"
+          },
+          {
+            "id": "c3",
+            "text": "The exception has an owner and an end date",
+            "bin": "do"
+          },
+          {
+            "id": "w0",
+            "text": "The vulnerable service is exposed to the general network",
+            "bin": "dont"
+          },
+          {
+            "id": "w1",
+            "text": "The device is not segmented away from billing",
+            "bin": "dont"
+          },
+          {
+            "id": "w2",
+            "text": "The exception has no owner and an end date",
+            "bin": "dont"
+          }
+        ]
+      }
+    },
+    {
+      "type": "project",
+      "domain": "3",
+      "objective": "3.4",
+      "topic": "Power",
+      "fact_key": "h-proj-ups-and-generator",
+      "stem": "A new room has a generator that starts in about a minute and a power strip in each rack. During a utility blink the servers reboot before the generator is online. The generator's fuel contract is 'call us.'",
+      "task": "Close the two gaps.",
+      "answer": {
+        "model_answer": "Put a UPS between the utility and the racks so the blink and the generator start do not reach the servers. Contract fuel and a test schedule so the generator can actually run for the duration you claim. A power strip does not store energy.",
+        "required_points": [
+          "A UPS covers the start gap",
+          "The power strip is not treated as a UPS",
+          "Fuel and testing are part of the generator design",
+          "Both the short blink and the long outage are addressed"
+        ]
+      },
+      "explanation": "The generator was sized for a long outage and was absent for the first minute. The UPS is that minute.",
+      "id": "sy0701-pr-099",
+      "number": 52,
+      "pbq": {
+        "kind": "match",
+        "instruction": "Which of these statements belong in the correct response to this situation?",
+        "bins": [
+          {
+            "id": "do",
+            "label": "Belongs in the response"
+          },
+          {
+            "id": "dont",
+            "label": "Does not belong in the response"
+          }
+        ],
+        "items": [
+          {
+            "id": "c0",
+            "text": "A UPS covers the start gap",
+            "bin": "do"
+          },
+          {
+            "id": "c1",
+            "text": "The power strip is not treated as a UPS",
+            "bin": "do"
+          },
+          {
+            "id": "c2",
+            "text": "Fuel and testing are part of the generator design",
+            "bin": "do"
+          },
+          {
+            "id": "c3",
+            "text": "Both the short blink and the long outage are addressed",
+            "bin": "do"
+          },
+          {
+            "id": "w0",
+            "text": "The power strip is treated as a UPS",
+            "bin": "dont"
+          },
+          {
+            "id": "w1",
+            "text": "Fuel and testing are not part of the generator design",
+            "bin": "dont"
+          },
+          {
+            "id": "w2",
+            "text": "Both the short blink and the long outage are not addressed",
+            "bin": "dont"
+          }
+        ]
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.1",
+      "topic": "Resource ask",
+      "fact_key": "h-ask-is-specific",
+      "stem": "Security asks the board for 'more budget' with no tie to a risk outside appetite. The board says no. What would have been a better ask?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A larger vague number"
+        },
+        {
+          "id": "B",
+          "text": "The specific control, the risk it changes, and the cost"
+        },
+        {
+          "id": "C",
+          "text": "A threat to resign"
+        },
+        {
+          "id": "D",
+          "text": "A CVE list with no ask"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Boards fund a change in risk. They do not fund a mood.",
+      "id": "sy0701-mc-1170",
+      "number": 53
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.1",
+      "topic": "MDM",
+      "fact_key": "h-mdm-remote-wipe",
+      "stem": "A managed phone with company mail is lost. The device is encrypted and enrolled. Which action can still remove company data without having the phone in hand?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A remote wipe or a retire command from the management service"
+        },
+        {
+          "id": "B",
+          "text": "A longer lock screen timeout that only helps if the phone is found"
+        },
+        {
+          "id": "C",
+          "text": "Calling the thief and asking nicely, as the only control"
+        },
+        {
+          "id": "D",
+          "text": "Rotating the office Wi-Fi password, which does not wipe the phone"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Enrollment is what makes remote wipe possible. Encryption helps if the wipe has not happened yet.",
+      "id": "sy0701-mc-680",
+      "number": 54
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.4",
+      "topic": "Chaos",
+      "fact_key": "h-game-day",
+      "stem": "Once a quarter the team disables a zone during business hours by plan, with a backout, to see whether the service survives. What are they proving that a document cannot?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "That the document was spell-checked"
+        },
+        {
+          "id": "B",
+          "text": "That the failover actually works under live conditions"
+        },
+        {
+          "id": "C",
+          "text": "That RPO is a spelling of RAID"
+        },
+        {
+          "id": "D",
+          "text": "That disabling a zone is free of risk and needs no backout"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A practiced failover is evidence. A diagram is a hypothesis.",
+      "id": "sy0701-mc-462",
+      "number": 55
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "Physical",
+      "fact_key": "h-skimming",
+      "stem": "A card reader on an ATM has an extra plastic shell that copies magnetic-stripe data as customers pay. Which attack is the shell?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Bluejacking"
+        },
+        {
+          "id": "B",
+          "text": "A logic bomb"
+        },
+        {
+          "id": "C",
+          "text": "A change freeze"
+        },
+        {
+          "id": "D",
+          "text": "Skimming"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Skimming captures card data from a reader the customer believes is legitimate.",
+      "id": "sy0701-mc-278",
+      "number": 56
+    },
+    {
+      "type": "project",
+      "domain": "5",
+      "objective": "5.6",
+      "topic": "Reporting path",
+      "fact_key": "h-d5p-who-to-call",
+      "stem": "An employee gets a phone call demanding gift cards. The security poster says 'report incidents' and lists no number. They tell a coworker and nothing else happens.",
+      "task": "Design the report path.",
+      "answer": {
+        "model_answer": "Publish one path: a number, a mailbox, or a button, staffed when people work. Tell them to report, not to investigate. Practice it. A poster with no destination is not a control, and a coworker is not the incident queue.",
+        "required_points": [
+          "One staffed path exists",
+          "The instruction is to report rather than investigate",
+          "The path is practiced",
+          "A poster without a destination is rejected"
+        ]
+      },
+      "explanation": "People report when the path is obvious and safe.",
+      "id": "sy0701-pr-244",
+      "number": 57,
+      "pbq": {
+        "kind": "match",
+        "instruction": "Which of these statements belong in the correct response to this situation?",
+        "bins": [
+          {
+            "id": "do",
+            "label": "Belongs in the response"
+          },
+          {
+            "id": "dont",
+            "label": "Does not belong in the response"
+          }
+        ],
+        "items": [
+          {
+            "id": "c0",
+            "text": "One staffed path exists",
+            "bin": "do"
+          },
+          {
+            "id": "c1",
+            "text": "The instruction is to report rather than investigate",
+            "bin": "do"
+          },
+          {
+            "id": "c2",
+            "text": "The path is practiced",
+            "bin": "do"
+          },
+          {
+            "id": "c3",
+            "text": "A poster without a destination is rejected",
+            "bin": "do"
+          },
+          {
+            "id": "w0",
+            "text": "A poster without a destination",
+            "bin": "dont"
+          },
+          {
+            "id": "w1",
+            "text": "The instruction is not to report rather than investigate",
+            "bin": "dont"
+          },
+          {
+            "id": "w2",
+            "text": "The path is not practiced",
+            "bin": "dont"
+          }
+        ]
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "Malware",
+      "fact_key": "h-cryptominer",
+      "stem": "Servers run hot overnight and a hidden process is using the GPUs. No files are encrypted and no data archive leaves. What is the likely payload goal?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Ransomware"
+        },
+        {
+          "id": "B",
+          "text": "Spyware collecting keystrokes"
+        },
+        {
+          "id": "C",
+          "text": "Cryptomining"
+        },
+        {
+          "id": "D",
+          "text": "A certificate renewal"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A cryptominer steals compute. The absence of encryption and of file theft separates it from ransomware and from simple exfiltration.",
+      "id": "sy0701-mc-280",
+      "number": 58
+    },
+    {
+      "type": "project",
+      "domain": "4",
+      "objective": "4.6",
+      "topic": "Device compliance",
+      "fact_key": "h-proj-byod-mail",
+      "stem": "Personal phones read company mail. One was sold with the profile still installed.",
+      "task": "Make company data removable.",
+      "answer": {
+        "model_answer": "Use a work profile you can retire without wiping photos. Remote-retire devices that are sold or lost. Require enrollment for mail. A full wipe of a personal phone is the wrong default if a container exists.",
+        "required_points": [
+          "Mail requires enrollment",
+          "A work profile can be removed alone",
+          "Sold or lost devices are retired remotely",
+          "A full wipe of personal data is not the only option"
+        ]
+      },
+      "explanation": "Personal devices need a container you can take back.",
+      "id": "sy0701-pr-187",
+      "number": 59,
+      "pbq": {
+        "kind": "match",
+        "instruction": "Which of these statements belong in the correct response to this situation?",
+        "bins": [
+          {
+            "id": "do",
+            "label": "Belongs in the response"
+          },
+          {
+            "id": "dont",
+            "label": "Does not belong in the response"
+          }
+        ],
+        "items": [
+          {
+            "id": "c0",
+            "text": "Mail requires enrollment",
+            "bin": "do"
+          },
+          {
+            "id": "c1",
+            "text": "A work profile can be removed alone",
+            "bin": "do"
+          },
+          {
+            "id": "c2",
+            "text": "Sold or lost devices are retired remotely",
+            "bin": "do"
+          },
+          {
+            "id": "c3",
+            "text": "A full wipe of personal data is not the only option",
+            "bin": "do"
+          },
+          {
+            "id": "w0",
+            "text": "A full wipe of personal data is the only option",
+            "bin": "dont"
+          },
+          {
+            "id": "w1",
+            "text": "Mail does not require enrollment",
+            "bin": "dont"
+          },
+          {
+            "id": "w2",
+            "text": "Sold or lost devices are not retired remotely",
+            "bin": "dont"
+          }
+        ]
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.7",
+      "topic": "Guardrails",
+      "fact_key": "h-automation-needs-a-brake",
+      "stem": "An infrastructure script deletes every server whose name matches a pattern. A typo in the pattern matches production. There is no approval step. What was missing?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A faster script"
+        },
+        {
+          "id": "B",
+          "text": "A review or a policy check before a destructive apply, and a blast-radius limit"
+        },
+        {
+          "id": "C",
+          "text": "More credentials in the script"
+        },
+        {
+          "id": "D",
+          "text": "Disabling version control so the typo cannot be seen"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Speed without a check turns a typo into an outage. Destructive automation needs a brake.",
+      "id": "sy0701-mc-720",
+      "number": 60
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.2",
+      "topic": "Risk after near miss",
+      "fact_key": "h-near-miss-likelihood",
+      "stem": "A near miss shows the event is easier than the register's 'rare' rating. What should happen to the likelihood?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It should stay rare because the worst did not happen"
+        },
+        {
+          "id": "B",
+          "text": "It should be reconsidered upward"
+        },
+        {
+          "id": "C",
+          "text": "It should become zero"
+        },
+        {
+          "id": "D",
+          "text": "It should be deleted"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A near miss is evidence the event is available. Rare was a guess that just got data.",
+      "id": "sy0701-mc-1117",
+      "number": 61
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "Password attacks",
+      "fact_key": "h-mfa-fatigue",
+      "stem": "An attacker triggers dozens of push approvals at 02:00 until a sleepy user taps allow. The password was already known. Which technique is the flood of prompts?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "MFA fatigue or push bombing"
+        },
+        {
+          "id": "B",
+          "text": "A dictionary attack against a hash"
+        },
+        {
+          "id": "C",
+          "text": "Bluesnarfing"
+        },
+        {
+          "id": "D",
+          "text": "A standard change"
+        }
+      ],
+      "answer": "A",
+      "explanation": "MFA fatigue abuses the person approving a prompt, not the cryptography of the second factor.",
+      "id": "sy0701-mc-262",
+      "number": 62
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.4",
+      "topic": "Sensor gap",
+      "fact_key": "h-east-west-blind",
+      "stem": "North-south traffic is logged at the firewall. Two servers in the same subnet pass ransomware to each other and no log exists. What sensor is missing?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Another copy of the perimeter log"
+        },
+        {
+          "id": "B",
+          "text": "Visibility on east-west traffic"
+        },
+        {
+          "id": "C",
+          "text": "A longer password"
+        },
+        {
+          "id": "D",
+          "text": "A guest SSID"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The perimeter cannot see traffic that never crosses it.",
+      "id": "sy0701-mc-633",
+      "number": 63
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.1",
+      "topic": "Policy lessons",
+      "fact_key": "h-policy-after-incident",
+      "stem": "An incident shows the policy allows a dangerous practice. The policy is not changed. The same practice continues. What should the incident have produced?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A policy change or a recorded decision to keep the practice"
+        },
+        {
+          "id": "B",
+          "text": "Nothing"
+        },
+        {
+          "id": "C",
+          "text": "A new incident"
+        },
+        {
+          "id": "D",
+          "text": "A poster that contradicts the policy"
+        }
+      ],
+      "answer": "A",
+      "explanation": "If the policy allows the thing that hurt you, the policy is part of the incident.",
+      "id": "sy0701-mc-1176",
+      "number": 64
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "1",
+      "objective": "1.4",
+      "topic": "Keys",
+      "fact_key": "h-do-not-email-private-keys",
+      "stem": "A teammate asks for the web server's private key to be emailed so they can install the certificate on a second host. Which response is correct?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Do not email the private key. Issue a separate key pair for the second host, or use a controlled key-distribution process"
+        },
+        {
+          "id": "B",
+          "text": "Email the key because TLS protects the mail"
+        },
+        {
+          "id": "C",
+          "text": "Post the key in the ticket system"
+        },
+        {
+          "id": "D",
+          "text": "Hash the key and email the hash as a substitute for the key"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A private key in mail or a ticket is a copy you cannot get back. A second server should have its own key or a tightly controlled distribution path.",
+      "id": "sy0701-mc-145",
+      "number": 65
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "1",
+      "objective": "1.4",
+      "topic": "Hashing",
+      "fact_key": "h-slow-hash-raises-guess-cost",
+      "stem": "A password database uses a fast checksum so logins are cheap. An attacker stole it and can test billions of guesses per second. Which replacement raises the cost of each guess?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "MD5 with no salt, computed even faster"
+        },
+        {
+          "id": "B",
+          "text": "Storing the password in reversible encryption with the key in the same row"
+        },
+        {
+          "id": "C",
+          "text": "A slow password hash such as bcrypt, scrypt, or Argon2, with a unique salt"
+        },
+        {
+          "id": "D",
+          "text": "A shorter password so the hash is smaller"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Password hashes are deliberately slow so a stolen database cannot be guessed at line rate. A fast checksum is the wrong tool.",
+      "id": "sy0701-mc-155",
+      "number": 66
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "1",
+      "objective": "1.4",
+      "topic": "Keys",
+      "fact_key": "h-tpm-binds-keys-to-the-device",
+      "stem": "A laptop must unlock its disk only on that hardware, even if the drive is moved to another machine. Which component is built to hold that binding?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A trusted platform module on the laptop"
+        },
+        {
+          "id": "B",
+          "text": "A CRL hosted on the internet"
+        },
+        {
+          "id": "C",
+          "text": "A shared spreadsheet of recovery keys with no hardware tie"
+        },
+        {
+          "id": "D",
+          "text": "A honeyfile"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A TPM can seal a key to the platform measurements so the disk key is not usable in another machine.",
+      "id": "sy0701-mc-156",
+      "number": 67
+    },
+    {
+      "type": "project",
+      "domain": "1",
+      "objective": "1.4",
+      "topic": "Certificate operations",
+      "fact_key": "h-proj-rotate-live-certificate",
+      "stem": "A public site certificate expires in nine days. The new certificate is already issued. The private key was generated on the server and was not exposed. The last renewal was done by editing the live server during the lunch rush, and the site failed for 20 minutes because the chain file was omitted.",
+      "task": "Write the change plan for this renewal.",
+      "answer": {
+        "model_answer": "Treat it as a normal change before the expiration, not an emergency on day nine. Install the new certificate and the intermediate chain in a staging check or a second host first. Confirm the name, the chain, and the date. Schedule a short window, keep the old certificate until the new one is verified, and record a backout that restores the current files.",
+        "required_points": [
+          "The renewal is scheduled before expiration",
+          "The chain is included and checked before production",
+          "A backout restores the currently working certificate",
+          "The private key is not treated as compromised"
+        ]
+      },
+      "explanation": "A healthy renewal is a planned change. The previous outage was a missing chain, so the plan has to prove the chain before cutover.",
+      "id": "sy0701-pr-040",
+      "number": 68,
+      "pbq": {
+        "kind": "match",
+        "instruction": "Write the change plan for this renewal. Which of these statements belong in that answer?",
+        "bins": [
+          {
+            "id": "do",
+            "label": "Belongs in the response"
+          },
+          {
+            "id": "dont",
+            "label": "Does not belong in the response"
+          }
+        ],
+        "items": [
+          {
+            "id": "c0",
+            "text": "The renewal is scheduled before expiration",
+            "bin": "do"
+          },
+          {
+            "id": "c1",
+            "text": "The chain is included and checked before production",
+            "bin": "do"
+          },
+          {
+            "id": "c2",
+            "text": "A backout restores the currently working certificate",
+            "bin": "do"
+          },
+          {
+            "id": "c3",
+            "text": "The private key is not treated as compromised",
+            "bin": "do"
+          },
+          {
+            "id": "w0",
+            "text": "The private key is treated as compromised",
+            "bin": "dont"
+          },
+          {
+            "id": "w1",
+            "text": "The renewal is scheduled after expiration",
+            "bin": "dont"
+          },
+          {
+            "id": "w2",
+            "text": "The chain is not included and checked after production",
+            "bin": "dont"
+          }
+        ]
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "Exfiltration",
+      "fact_key": "h-dns-tunneling",
+      "stem": "A host is forbidden from using web traffic, but it sends a large volume of DNS queries whose names encode chunks of files. Which technique is that?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A certificate staple"
+        },
+        {
+          "id": "B",
+          "text": "DNS tunneling"
+        },
+        {
+          "id": "C",
+          "text": "A privacy filter"
+        },
+        {
+          "id": "D",
+          "text": "Job rotation"
+        }
+      ],
+      "answer": "B",
+      "explanation": "DNS tunneling hides data inside names or responses on a protocol that is often allowed.",
+      "id": "sy0701-mc-267",
+      "number": 69
+    },
+    {
+      "type": "project",
+      "domain": "5",
+      "objective": "5.6",
+      "topic": "Removable media",
+      "fact_key": "h-d5p-found-usb",
+      "stem": "A labeled USB stick is in the parking lot. An employee plugs it into a workstation 'to find the owner.'",
+      "task": "State the behavior you want instead.",
+      "answer": {
+        "model_answer": "They do not plug it in. They hand it to security or the help desk, who treat unknown media as untrusted. Training uses this exact story. The technical control is to block unapproved removable media, because training will not catch every person.",
+        "required_points": [
+          "The stick is not plugged into a workstation",
+          "It is handed to a known team",
+          "Training uses this scenario",
+          "A technical block backs the training"
+        ]
+      },
+      "explanation": "Awareness gives the story. The port control catches the person who forgets the story.",
+      "id": "sy0701-pr-248",
+      "number": 70,
+      "pbq": {
+        "kind": "match",
+        "instruction": "State the behavior you want instead. Which of these statements belong in that answer?",
+        "bins": [
+          {
+            "id": "do",
+            "label": "Belongs in the response"
+          },
+          {
+            "id": "dont",
+            "label": "Does not belong in the response"
+          }
+        ],
+        "items": [
+          {
+            "id": "c0",
+            "text": "The stick is not plugged into a workstation",
+            "bin": "do"
+          },
+          {
+            "id": "c1",
+            "text": "It is handed to a known team",
+            "bin": "do"
+          },
+          {
+            "id": "c2",
+            "text": "Training uses this scenario",
+            "bin": "do"
+          },
+          {
+            "id": "c3",
+            "text": "A technical block backs the training",
+            "bin": "do"
+          },
+          {
+            "id": "w0",
+            "text": "The stick is plugged into a workstation",
+            "bin": "dont"
+          },
+          {
+            "id": "w1",
+            "text": "It is not handed to a known team",
+            "bin": "dont"
+          }
+        ]
+      }
+    },
+    {
+      "type": "project",
+      "domain": "4",
+      "objective": "4.7",
+      "topic": "Preview",
+      "fact_key": "h-proj-destructive-plan",
+      "stem": "A one-line tool deleted a production database after a typo. It had no preview.",
+      "task": "Put a brake on the next run.",
+      "answer": {
+        "model_answer": "Require a preview of destructive changes and a second person before apply in production. Limit the identity so a typo cannot see every database. Practice the preview.",
+        "required_points": [
+          "A preview is required",
+          "A second person approves production applies",
+          "The identity is narrowed",
+          "The typo is the scenario the brake is for"
+        ]
+      },
+      "explanation": "Apply is the wrong place to notice a typo.",
+      "id": "sy0701-pr-163",
+      "number": 71,
+      "pbq": {
+        "kind": "match",
+        "instruction": "Put a brake on the next run. Which of these statements belong in that answer?",
+        "bins": [
+          {
+            "id": "do",
+            "label": "Belongs in the response"
+          },
+          {
+            "id": "dont",
+            "label": "Does not belong in the response"
+          }
+        ],
+        "items": [
+          {
+            "id": "c0",
+            "text": "A preview is required",
+            "bin": "do"
+          },
+          {
+            "id": "c1",
+            "text": "A second person approves production applies",
+            "bin": "do"
+          },
+          {
+            "id": "c2",
+            "text": "The identity is narrowed",
+            "bin": "do"
+          },
+          {
+            "id": "c3",
+            "text": "The typo is the scenario the brake is for",
+            "bin": "do"
+          },
+          {
+            "id": "w0",
+            "text": "A preview is optional",
+            "bin": "dont"
+          },
+          {
+            "id": "w1",
+            "text": "The identity is not narrowed",
+            "bin": "dont"
+          },
+          {
+            "id": "w2",
+            "text": "The typo is not the scenario the brake is for",
+            "bin": "dont"
+          }
+        ]
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "1",
+      "objective": "1.4",
+      "topic": "Encryption",
+      "fact_key": "h-gcm-adds-integrity-to-confidentiality",
+      "stem": "A team encrypts messages with a mode that both hides the contents and detects modification. Why is that combination preferred over encryption that has no integrity check?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Integrity checks replace the need for keys"
+        },
+        {
+          "id": "B",
+          "text": "A missing integrity check makes the ciphertext smaller and therefore safer"
+        },
+        {
+          "id": "C",
+          "text": "An attacker who can flip ciphertext bits may change the decrypted meaning if there is no integrity check"
+        },
+        {
+          "id": "D",
+          "text": "Integrity is the same property as availability"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Encryption without an integrity check can hide data while still allowing an attacker to tamper with it. An authenticated mode closes that gap.",
+      "id": "sy0701-mc-148",
+      "number": 72
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.8",
+      "topic": "Memory capture",
+      "fact_key": "h-do-not-install-tools",
+      "stem": "To capture memory, an investigator copies a toolkit onto the suspect disk and runs an installer, changing thousands of files. What principle of collection did that violate?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Collect as much change as possible"
+        },
+        {
+          "id": "B",
+          "text": "Installers are invisible"
+        },
+        {
+          "id": "C",
+          "text": "The disk should be encrypted by the investigator's toolkit"
+        },
+        {
+          "id": "D",
+          "text": "Change the system as little as possible while you collect"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Every file you write is a change you have to explain. Prefer tools that do not install themselves onto the evidence.",
+      "id": "sy0701-mc-606",
+      "number": 73
+    },
+    {
+      "type": "project",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "Rootkit",
+      "fact_key": "h-proj-do-not-trust-the-host",
+      "stem": "A suspected host hides processes from its own task manager, and the investigator is about to run all collection tools on that same operating system and trust the output.",
+      "task": "State why that collection can lie and what to do instead.",
+      "answer": {
+        "model_answer": "A rootkit controls the views the operating system gives you, so on-box tools can be lied to. Prefer external evidence: network logs, a disk image from a trusted boot, or memory captured from outside the compromised view. Do not close the case on the task manager's word.",
+        "required_points": [
+          "On-box tools are not fully trusted",
+          "The reason is that a rootkit can hide from those tools",
+          "Evidence is taken from outside the compromised view",
+          "The task manager output is not the end of the investigation"
+        ]
+      },
+      "explanation": "The system under suspicion does not get to narrate its own innocence.",
+      "id": "sy0701-pr-075",
+      "number": 74,
+      "pbq": {
+        "kind": "match",
+        "instruction": "State why that collection can lie and what to do instead. Which of these statements belong in that answer?",
+        "bins": [
+          {
+            "id": "do",
+            "label": "Belongs in the response"
+          },
+          {
+            "id": "dont",
+            "label": "Does not belong in the response"
+          }
+        ],
+        "items": [
+          {
+            "id": "c0",
+            "text": "On-box tools are not fully trusted",
+            "bin": "do"
+          },
+          {
+            "id": "c1",
+            "text": "The reason is that a rootkit can hide from those tools",
+            "bin": "do"
+          },
+          {
+            "id": "c2",
+            "text": "Evidence is taken from outside the compromised view",
+            "bin": "do"
+          },
+          {
+            "id": "c3",
+            "text": "The task manager output is not the end of the investigation",
+            "bin": "do"
+          },
+          {
+            "id": "w0",
+            "text": "Run all collection tools on that same operating system and trust the output",
+            "bin": "dont"
+          },
+          {
+            "id": "w1",
+            "text": "On-box tools are fully trusted",
+            "bin": "dont"
+          },
+          {
+            "id": "w2",
+            "text": "The task manager output is the end of the investigation",
+            "bin": "dont"
+          }
+        ]
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "Password attacks",
+      "fact_key": "h-rainbow-needs-unsalted",
+      "stem": "A defender adds a unique salt to every password hash. A precomputed rainbow table of common passwords stops being useful. Why?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The salt makes each password's result differ from the precomputed unsalted table"
+        },
+        {
+          "id": "B",
+          "text": "Salts encrypt the database with a key stored in the table"
+        },
+        {
+          "id": "C",
+          "text": "Rainbow tables work better against salted hashes"
+        },
+        {
+          "id": "D",
+          "text": "A salt is a second password the user must type"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Rainbow tables assume a known, unsalted hash function. A unique salt forces a fresh computation per user.",
+      "id": "sy0701-mc-265",
+      "number": 75
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "3",
+      "objective": "3.2",
+      "topic": "DNS",
+      "fact_key": "h-internal-dns-split",
+      "stem": "The public DNS name of an intranet application points at a private address that the public cannot route, and the public zone also reveals the internal host names. Which design mistake is the publication?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Split DNS is mandatory exposure"
+        },
+        {
+          "id": "B",
+          "text": "Private addresses in public DNS are harmless because they do not route"
+        },
+        {
+          "id": "C",
+          "text": "Publishing internal names in the public zone discloses structure even when the addresses are not reachable"
+        },
+        {
+          "id": "D",
+          "text": "Internal names should be in the public zone so attackers can help test them"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Unroutable does not mean invisible. The names are reconnaissance.",
+      "id": "sy0701-mc-451",
+      "number": 76
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.4",
+      "topic": "Breach log retention",
+      "fact_key": "h-keep-breach-record",
+      "stem": "You handle a small breach correctly and then delete the record of the decision. A year later you cannot show what you decided. What should have been retained?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The decision record"
+        },
+        {
+          "id": "B",
+          "text": "Nothing"
+        },
+        {
+          "id": "C",
+          "text": "Only the attacker's name"
+        },
+        {
+          "id": "D",
+          "text": "The deleted emails of unrelated people"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The decision is part of compliance. If you delete it, you cannot show the handling.",
+      "id": "sy0701-mc-1112",
+      "number": 77
+    },
+    {
+      "type": "project",
+      "domain": "2",
+      "objective": "2.5",
+      "topic": "Default passwords",
+      "fact_key": "h-proj-camera-fleet",
+      "stem": "Two hundred cameras share the password printed on page 3 of the manual. They sit on a network that can route to the point-of-sale VLAN because someone needed a video port during installation and left the route in place.",
+      "task": "State both fixes.",
+      "answer": {
+        "model_answer": "Put unique credentials on the cameras and store them in a vault. Remove the route so cameras cannot reach point of sale. Either fix alone leaves a path: a unique password on a camera that can still open a register is incomplete, and a segmented camera with a public password is also incomplete.",
+        "required_points": [
+          "Default passwords are replaced with unique credentials",
+          "The credentials are stored in a vault",
+          "The route from cameras to point of sale is removed",
+          "Both the password and the route are treated as required"
+        ]
+      },
+      "explanation": "The installation convenience became a permanent route plus a published password.",
+      "id": "sy0701-pr-067",
+      "number": 78,
+      "pbq": {
+        "kind": "match",
+        "instruction": "State both fixes. Which of these statements belong in that answer?",
+        "bins": [
+          {
+            "id": "do",
+            "label": "Belongs in the response"
+          },
+          {
+            "id": "dont",
+            "label": "Does not belong in the response"
+          }
+        ],
+        "items": [
+          {
+            "id": "c0",
+            "text": "Default passwords are replaced with unique credentials",
+            "bin": "do"
+          },
+          {
+            "id": "c1",
+            "text": "The credentials are stored in a vault",
+            "bin": "do"
+          },
+          {
+            "id": "c2",
+            "text": "The route from cameras to point of sale is removed",
+            "bin": "do"
+          },
+          {
+            "id": "c3",
+            "text": "Both the password and the route are treated as required",
+            "bin": "do"
+          },
+          {
+            "id": "w0",
+            "text": "Default passwords are not replaced with unique credentials",
+            "bin": "dont"
+          },
+          {
+            "id": "w1",
+            "text": "The credentials are not stored in a vault",
+            "bin": "dont"
+          },
+          {
+            "id": "w2",
+            "text": "The route from cameras to point of sale stays in place",
+            "bin": "dont"
+          }
+        ]
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.6",
+      "topic": "Phish trends to managers",
+      "fact_key": "h-trend-to-manager",
+      "stem": "One team's failure rate rises for three months and the manager is never told. What reporting loop is missing?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A trend to the manager who can change the local behavior"
+        },
+        {
+          "id": "B",
+          "text": "A public list of names"
+        },
+        {
+          "id": "C",
+          "text": "A decision to wait a year"
+        },
+        {
+          "id": "D",
+          "text": "A report only to the people who already passed"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Three months is a trend. The manager is the person who can act on it.",
+      "id": "sy0701-mc-1098",
+      "number": 79
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.2",
+      "topic": "Risk workshop bias",
+      "fact_key": "h-loudest-voice",
+      "stem": "A workshop's ratings match the most senior person's first opinion and nobody disagrees. A quiet analyst later proves the rating was wrong. What was the method missing?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A senior person"
+        },
+        {
+          "id": "B",
+          "text": "A single opinion"
+        },
+        {
+          "id": "C",
+          "text": "Faster agreement"
+        },
+        {
+          "id": "D",
+          "text": "A way for dissent to be heard before the rating is locked"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A workshop that cannot disagree with the senior person is not a workshop. It is a speech.",
+      "id": "sy0701-mc-1111",
+      "number": 80
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.8",
+      "topic": "Notes integrity",
+      "fact_key": "h-do-not-edit-notes",
+      "stem": "An investigator corrects a time in yesterday's notes by overwriting the line, and the original time is gone. A reviewer cannot tell. What practice preserves trust?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Overwrite freely"
+        },
+        {
+          "id": "B",
+          "text": "Add a new entry that corrects the record and leave the original visible"
+        },
+        {
+          "id": "C",
+          "text": "Delete the notes"
+        },
+        {
+          "id": "D",
+          "text": "Edit the log on the suspect host to match"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Silent edits make the notes look like whatever the last person needed. Corrections are new entries.",
+      "id": "sy0701-mc-601",
+      "number": 81
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.3",
+      "topic": "Assess evidence",
+      "fact_key": "h-evidence-not-slides",
+      "stem": "A vendor assessment accepts a slide deck of security claims and no evidence. A later breach shows the slides were aspirational. What should the assessment have required?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "More slides"
+        },
+        {
+          "id": "B",
+          "text": "A better font"
+        },
+        {
+          "id": "C",
+          "text": "Evidence: a report, a config, or a test"
+        },
+        {
+          "id": "D",
+          "text": "A verbal tour"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Slides are claims. Assessments that accept only slides are marketing reviews.",
+      "id": "sy0701-mc-1125",
+      "number": 82
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "Living off the land",
+      "fact_key": "h-lolbin-uses-builtin-tools",
+      "stem": "An intrusion uses only built-in remote, script, and diagnostic tools that administrators also use. No custom executable is dropped. Which description fits?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A boot-sector virus by definition"
+        },
+        {
+          "id": "B",
+          "text": "Bloatware"
+        },
+        {
+          "id": "C",
+          "text": "A hardware implant"
+        },
+        {
+          "id": "D",
+          "text": "Living off the land"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Living off the land uses tools that are already installed so the activity resembles administration.",
+      "id": "sy0701-mc-270",
+      "number": 83
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "2",
+      "objective": "2.4",
+      "topic": "Lateral movement",
+      "fact_key": "h-privilege-escalation-vertical",
+      "stem": "A web user who should only read their own invoice finds a bug that runs commands as the service account. Which term is the step up in privilege?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Vertical privilege escalation"
+        },
+        {
+          "id": "B",
+          "text": "A watering hole"
+        },
+        {
+          "id": "C",
+          "text": "Data masking"
+        },
+        {
+          "id": "D",
+          "text": "A standard change"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Vertical escalation moves to a higher privilege. Horizontal movement would stay at the same level and reach another user's data.",
+      "id": "sy0701-mc-273",
+      "number": 84
+    },
+    {
+      "type": "project",
+      "domain": "5",
+      "objective": "5.6",
+      "topic": "Operational security",
+      "fact_key": "h-d5p-lobby-talk",
+      "stem": "Engineers discuss an unreleased acquisition and a production password in a crowded lobby because the conference room was full.",
+      "task": "Give the awareness rule and a practical alternative.",
+      "answer": {
+        "model_answer": "Sensitive work is not discussed where outsiders can hear it, and passwords are not spoken at all. They move to a booked room or stop. The password they spoke is rotated. The rule is situational: the location changed the sensitivity, not the topic.",
+        "required_points": [
+          "The lobby is treated as a public place",
+          "The password is rotated",
+          "The conversation moves or stops",
+          "The rule is tied to the setting"
+        ]
+      },
+      "explanation": "Situational awareness is noticing who else can hear.",
+      "id": "sy0701-pr-247",
+      "number": 85,
+      "pbq": {
+        "kind": "match",
+        "instruction": "Give the awareness rule and a practical alternative. Which of these statements belong in that answer?",
+        "bins": [
+          {
+            "id": "do",
+            "label": "Belongs in the response"
+          },
+          {
+            "id": "dont",
+            "label": "Does not belong in the response"
+          }
+        ],
+        "items": [
+          {
+            "id": "c0",
+            "text": "The lobby is treated as a public place",
+            "bin": "do"
+          },
+          {
+            "id": "c1",
+            "text": "The password is rotated",
+            "bin": "do"
+          },
+          {
+            "id": "c2",
+            "text": "The conversation moves or stops",
+            "bin": "do"
+          },
+          {
+            "id": "c3",
+            "text": "The rule is tied to the setting",
+            "bin": "do"
+          },
+          {
+            "id": "w0",
+            "text": "The lobby is not treated as a public place",
+            "bin": "dont"
+          },
+          {
+            "id": "w1",
+            "text": "The password is not rotated",
+            "bin": "dont"
+          },
+          {
+            "id": "w2",
+            "text": "The conversation does not move or stops",
+            "bin": "dont"
+          }
+        ]
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.5",
+      "topic": "Identity of mail",
+      "fact_key": "h-from-versus-envelope",
+      "stem": "The message shows your domain in the visible from-line, but the authenticated domain is a freemail provider. Users trust the visible line. What do you have to teach and enforce?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "That the visible line is authenticated"
+        },
+        {
+          "id": "B",
+          "text": "That the visible from-line is not the authenticated identity, and DMARC alignment is what ties them"
+        },
+        {
+          "id": "C",
+          "text": "That freemail is always the company"
+        },
+        {
+          "id": "D",
+          "text": "That SPF checks the visible font"
+        }
+      ],
+      "answer": "B",
+      "explanation": "People read the visible name. DMARC exists because that name can lie.",
+      "id": "sy0701-mc-636",
+      "number": 86
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "5",
+      "objective": "5.1",
+      "topic": "Annual acknowledgment",
+      "fact_key": "h-ack-after-change",
+      "stem": "People acknowledge the policy once when hired and never again. The policy changes twice a year. What acknowledgement is missing?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The original click"
+        },
+        {
+          "id": "B",
+          "text": "A rule that one click covers a career"
+        },
+        {
+          "id": "C",
+          "text": "A ban on changes"
+        },
+        {
+          "id": "D",
+          "text": "Acknowledgement of material changes, not only of the first version"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The version they acknowledged is not the version in force. Material changes need a new acknowledgement.",
+      "id": "sy0701-mc-1182",
+      "number": 87
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.7",
+      "topic": "SOAR",
+      "fact_key": "h-playbook-contains-the-response",
+      "stem": "When a high-confidence phishing report arrives, a tool pulls the message, searches for other copies, and quarantines them without an analyst clicking through each mailbox. What encoded that response?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A playbook"
+        },
+        {
+          "id": "B",
+          "text": "A password policy"
+        },
+        {
+          "id": "C",
+          "text": "A tape rotation"
+        },
+        {
+          "id": "D",
+          "text": "A cold site"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A playbook is the procedure the automation runs. The analyst's clicks were the old procedure.",
+      "id": "sy0701-mc-719",
+      "number": 88
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.3",
+      "topic": "Duplicate finding",
+      "fact_key": "h-dedupe",
+      "stem": "The same missing patch on the same host is opened as a new ticket every week, and the old tickets stay open. Analysts cannot see the age. What should the program do?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Open a third ticket"
+        },
+        {
+          "id": "B",
+          "text": "Close all of them as duplicates without patching"
+        },
+        {
+          "id": "C",
+          "text": "Hide the age"
+        },
+        {
+          "id": "D",
+          "text": "Keep one finding and preserve the original open date"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The age of a finding is the SLA. Duplicates erase the age.",
+      "id": "sy0701-mc-649",
+      "number": 89
+    },
+    {
+      "type": "multiple_choice",
+      "domain": "4",
+      "objective": "4.5",
+      "topic": "Reputation",
+      "fact_key": "h-newly-seen-binary",
+      "stem": "An endpoint agent flags a binary that has never been seen in the company and was compiled today, even though no vendor calls it malware yet. What signal is that?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "A signature of a famous worm"
+        },
+        {
+          "id": "B",
+          "text": "A backup"
+        },
+        {
+          "id": "C",
+          "text": "Prevalence and age. Rare and new is suspicious"
+        },
+        {
+          "id": "D",
+          "text": "A certificate expiry"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Most legitimate tools are not unique and not born today on one laptop. Rarity is a signal, not a conviction.",
+      "id": "sy0701-mc-627",
+      "number": 90
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "exams": [
+    {
+      "id": "sy0-701-v1",
+      "version": 1,
+      "file": "versions/sy0-701-v1.json",
+      "question_count": 90
+    },
+    {
+      "id": "sy0-701-v2",
+      "version": 2,
+      "file": "versions/sy0-701-v2.json",
+      "question_count": 90
+    },
+    {
+      "id": "sy0-701-v3",
+      "version": 3,
+      "file": "versions/sy0-701-v3.json",
+      "question_count": 90
+    },
+    {
+      "id": "sy0-701-v4",
+      "version": 4,
+      "file": "versions/sy0-701-v4.json",
+      "question_count": 90
+    },
+    {
+      "id": "sy0-701-v5",
+      "version": 5,
+      "file": "versions/sy0-701-v5.json",
+      "question_count": 90
+    },
+    {
+      "id": "sy0-701-v6",
+      "version": 6,
+      "file": "versions/sy0-701-v6.json",
+      "question_count": 90
+    },
+    {
+      "id": "sy0-701-v7",
+      "version": 7,
+      "file": "versions/sy0-701-v7.json",
+      "question_count": 90
+    },
+    {
+      "id": "sy0-701-v8",
+      "version": 8,
+      "file": "versions/sy0-701-v8.json",
+      "question_count": 90
+    },
+    {
+      "id": "sy0-701-v9",
+      "version": 9,
+      "file": "versions/sy0-701-v9.json",
+      "question_count": 90
+    },
+    {
+      "id": "sy0-701-v10",
+      "version": 10,
+      "file": "versions/sy0-701-v10.json",
+      "question_count": 90
+    },
+    {
+      "id": "sy0-701-v11",
+      "version": 11,
+      "file": "versions/sy0-701-v11.json",
+      "question_count": 90
+    }
+  ]
+}

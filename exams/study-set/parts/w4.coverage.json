@@ -1,0 +1,1251 @@
+{
+ "54": [
+  {
+   "concept": "Meaning of an indicator of compromise: high confidence that something happened",
+   "ids": [
+    "p-054-04"
+   ]
+  },
+  {
+   "concept": "Changed file hashes and modified DNS records as IOCs",
+   "ids": [
+    "p-054-04"
+   ]
+  },
+  {
+   "concept": "Account lockout by failed logins or by an administrator",
+   "ids": [
+    "p-054-03",
+    "p-054-01"
+   ]
+  },
+  {
+   "concept": "Lockout as a pretext for a help desk password reset",
+   "ids": [
+    "p-054-03"
+   ]
+  },
+  {
+   "concept": "Concurrent session usage and innocent explanations such as service logins",
+   "ids": [
+    "p-054-01",
+    "p-054-02"
+   ]
+  },
+  {
+   "concept": "Blocked access to security sites and updates",
+   "ids": [
+    "p-054-01"
+   ]
+  },
+  {
+   "concept": "Impossible travel in authentication logs",
+   "ids": [
+    "p-054-02"
+   ]
+  },
+  {
+   "concept": "Resource consumption: unusual transfers at odd hours",
+   "ids": [
+    "p-054-01"
+   ]
+  },
+  {
+   "concept": "Resource inaccessibility: crashes, disruption, encryption",
+   "ids": [
+    "p-054-01"
+   ]
+  },
+  {
+   "concept": "Out-of-cycle logging compared with the patch schedule",
+   "ids": [
+    "p-054-01"
+   ]
+  },
+  {
+   "concept": "Missing logs and alerting on their absence",
+   "ids": [
+    "p-054-06",
+    "p-054-01"
+   ]
+  },
+  {
+   "concept": "Published data and double extortion ransomware",
+   "ids": [
+    "p-054-05"
+   ]
+  }
+ ],
+ "55": [
+  {
+   "concept": "Physical, logical and virtual segmentation",
+   "ids": [
+    "p-055-06"
+   ]
+  },
+  {
+   "concept": "Segmentation for performance",
+   "ids": [
+    "p-055-04"
+   ]
+  },
+  {
+   "concept": "Segmentation for security: users reach the application, not the database",
+   "ids": [
+    "p-055-01"
+   ]
+  },
+  {
+   "concept": "Segmentation for compliance (PCI DSS)",
+   "ids": [
+    "p-055-04"
+   ]
+  },
+  {
+   "concept": "ACL criteria: source, destination, port, action",
+   "ids": [
+    "p-055-01"
+   ]
+  },
+  {
+   "concept": "ACLs by user in an operating system: file and folder permissions",
+   "ids": [
+    "p-055-06",
+    "p-070-01"
+   ]
+  },
+  {
+   "concept": "ACL mistakes that lock out the administrator",
+   "ids": [
+    "p-055-05"
+   ]
+  },
+  {
+   "concept": "Allow list compared with deny list",
+   "ids": [
+    "p-055-03"
+   ]
+  },
+  {
+   "concept": "Antivirus as a kind of deny list",
+   "ids": [
+    "p-055-03"
+   ]
+  },
+  {
+   "concept": "Allow list rule types: hash, certificate, path, network zone",
+   "ids": [
+    "p-055-02"
+   ]
+  }
+ ],
+ "56": [
+  {
+   "concept": "Patching known vulnerabilities on a regular cycle",
+   "ids": [
+    "p-056-04"
+   ]
+  },
+  {
+   "concept": "Testing patches before deployment",
+   "ids": [
+    "p-056-04"
+   ]
+  },
+  {
+   "concept": "Emergency out-of-band patches",
+   "ids": [
+    "p-056-04"
+   ]
+  },
+  {
+   "concept": "File-level encryption (EFS)",
+   "ids": [
+    "p-056-01"
+   ]
+  },
+  {
+   "concept": "Full disk encryption (BitLocker, FileVault)",
+   "ids": [
+    "p-056-01"
+   ]
+  },
+  {
+   "concept": "Application-level encryption",
+   "ids": [
+    "p-056-02"
+   ]
+  },
+  {
+   "concept": "Monitoring with built-in and separate sensors",
+   "ids": [
+    "p-064-01"
+   ]
+  },
+  {
+   "concept": "Consolidating logs in a SIEM",
+   "ids": [
+    "p-064-01"
+   ]
+  },
+  {
+   "concept": "Least privilege",
+   "ids": [
+    "p-056-05"
+   ]
+  },
+  {
+   "concept": "Temporary privilege elevation",
+   "ids": [
+    "p-056-05"
+   ]
+  },
+  {
+   "concept": "Posture assessment and quarantine VLAN",
+   "ids": [
+    "p-056-03"
+   ]
+  },
+  {
+   "concept": "Decommissioning: sanitize for reuse or destroy",
+   "ids": [
+    "p-056-06"
+   ]
+  }
+ ],
+ "57": [
+  {
+   "concept": "Operating system updates",
+   "ids": [
+    "p-061-10",
+    "p-057-01"
+   ]
+  },
+  {
+   "concept": "Password length and complexity policy",
+   "ids": [
+    "p-057-01"
+   ]
+  },
+  {
+   "concept": "Limiting account rights and source addresses for management",
+   "ids": [
+    "p-057-01"
+   ]
+  },
+  {
+   "concept": "Encrypting storage and network traffic on hosts",
+   "ids": [
+    "p-057-01",
+    "p-056-01"
+   ]
+  },
+  {
+   "concept": "Endpoint protection in layers (defense in depth)",
+   "ids": [
+    "p-057-03",
+    "p-057-04"
+   ]
+  },
+  {
+   "concept": "EDR: behavior, machine learning, process monitoring beyond signatures",
+   "ids": [
+    "p-057-02"
+   ]
+  },
+  {
+   "concept": "EDR: root cause analysis, isolation, quarantine and rollback",
+   "ids": [
+    "p-057-02"
+   ]
+  },
+  {
+   "concept": "Host-based firewall with per-process visibility",
+   "ids": [
+    "p-057-04"
+   ]
+  },
+  {
+   "concept": "Host-based IPS: overflows, registry and system file changes",
+   "ids": [
+    "p-057-03"
+   ]
+  },
+  {
+   "concept": "Closing unneeded open ports",
+   "ids": [
+    "p-057-05"
+   ]
+  },
+  {
+   "concept": "Port scanning with Nmap",
+   "ids": [
+    "p-057-05"
+   ]
+  },
+  {
+   "concept": "Excessive port requirements (0 to 65535)",
+   "ids": [
+    "p-057-06"
+   ]
+  },
+  {
+   "concept": "Default credentials on management interfaces",
+   "ids": [
+    "p-057-01"
+   ]
+  },
+  {
+   "concept": "MFA and centralized login for management",
+   "ids": [
+    "p-057-01"
+   ]
+  },
+  {
+   "concept": "Removing unnecessary software",
+   "ids": [
+    "p-057-07"
+   ]
+  }
+ ],
+ "58": [
+  {
+   "concept": "Responsibility matrix for IaaS, PaaS and SaaS",
+   "ids": [
+    "p-058-01"
+   ]
+  },
+  {
+   "concept": "Customer always responsible for accounts and data",
+   "ids": [
+    "p-058-01"
+   ]
+  },
+  {
+   "concept": "Matrix differences between providers and contracts",
+   "ids": [
+    "p-058-02"
+   ]
+  },
+  {
+   "concept": "Multiple or hybrid clouds: mismatched settings and separate logs",
+   "ids": [
+    "p-058-06"
+   ]
+  },
+  {
+   "concept": "Protecting data in transit between clouds",
+   "ids": [
+    "p-058-06"
+   ]
+  },
+  {
+   "concept": "Third-party vendor risk management and incident response",
+   "ids": [
+    "p-058-07"
+   ]
+  },
+  {
+   "concept": "Infrastructure as code",
+   "ids": [
+    "p-058-03"
+   ]
+  },
+  {
+   "concept": "Serverless architecture and functions",
+   "ids": [
+    "p-058-04"
+   ]
+  },
+  {
+   "concept": "Monolithic application limits",
+   "ids": [
+    "p-058-05"
+   ]
+  },
+  {
+   "concept": "Microservices: scaling, resilience, separate security",
+   "ids": [
+    "p-058-05"
+   ]
+  },
+  {
+   "concept": "APIs and the API gateway",
+   "ids": [
+    "p-058-05"
+   ]
+  }
+ ],
+ "59": [
+  {
+   "concept": "Air gap and physical isolation",
+   "ids": [
+    "p-059-03"
+   ]
+  },
+  {
+   "concept": "Physical isolation does not scale",
+   "ids": [
+    "p-059-02"
+   ]
+  },
+  {
+   "concept": "VLANs as logical segmentation on a shared switch",
+   "ids": [
+    "p-059-02"
+   ]
+  },
+  {
+   "concept": "VLANs need a Layer 3 device to communicate",
+   "ids": [
+    "p-059-04"
+   ]
+  },
+  {
+   "concept": "Data plane functions",
+   "ids": [
+    "p-059-01"
+   ]
+  },
+  {
+   "concept": "Control plane functions",
+   "ids": [
+    "p-059-01"
+   ]
+  },
+  {
+   "concept": "Management plane functions",
+   "ids": [
+    "p-059-01"
+   ]
+  },
+  {
+   "concept": "SDN creates network devices dynamically in the cloud",
+   "ids": [
+    "p-059-05"
+   ]
+  }
+ ],
+ "60": [
+  {
+   "concept": "On-premises control compared with its cost, staff and lead time",
+   "ids": [
+    "p-060-02"
+   ]
+  },
+  {
+   "concept": "Cloud security: provider takes over work",
+   "ids": [
+    "p-060-02"
+   ]
+  },
+  {
+   "concept": "Decentralized systems and a consolidated console",
+   "ids": [
+    "p-060-03"
+   ]
+  },
+  {
+   "concept": "Central console as a single point of failure and its capacity needs",
+   "ids": [
+    "p-060-03"
+   ]
+  },
+  {
+   "concept": "Virtualization: hypervisor and guest operating systems",
+   "ids": [
+    "p-060-01",
+    "p-060-04"
+   ]
+  },
+  {
+   "concept": "Containers share the host operating system",
+   "ids": [
+    "p-060-01",
+    "p-060-04"
+   ]
+  },
+  {
+   "concept": "Container isolation",
+   "ids": [
+    "p-060-04"
+   ]
+  },
+  {
+   "concept": "IoT examples",
+   "ids": [
+    "p-060-01"
+   ]
+  },
+  {
+   "concept": "IoT security risk",
+   "ids": [
+    "p-060-06"
+   ]
+  },
+  {
+   "concept": "SCADA/ICS purpose",
+   "ids": [
+    "p-060-01"
+   ]
+  },
+  {
+   "concept": "SCADA segmentation",
+   "ids": [
+    "p-060-05"
+   ]
+  },
+  {
+   "concept": "RTOS and deterministic behavior",
+   "ids": [
+    "p-060-01",
+    "p-060-07"
+   ]
+  },
+  {
+   "concept": "Protecting an RTOS without ordinary endpoint tools",
+   "ids": [
+    "p-060-07"
+   ]
+  },
+  {
+   "concept": "Embedded systems",
+   "ids": [
+    "p-060-01"
+   ]
+  },
+  {
+   "concept": "Redundancy compared with high availability",
+   "ids": [
+    "p-060-08"
+   ]
+  },
+  {
+   "concept": "Active/active and active/passive HA",
+   "ids": [
+    "p-060-08",
+    "p-064-04"
+   ]
+  },
+  {
+   "concept": "Cost of high availability as a business decision",
+   "ids": [
+    "p-060-09"
+   ]
+  }
+ ],
+ "61": [
+  {
+   "concept": "Availability as a percentage",
+   "ids": [
+    "p-061-01"
+   ]
+  },
+  {
+   "concept": "MTTR",
+   "ids": [
+    "p-061-01"
+   ]
+  },
+  {
+   "concept": "Total cost: installation, maintenance, replacement",
+   "ids": [
+    "p-061-09"
+   ]
+  },
+  {
+   "concept": "Capital and operating expenses, depreciation",
+   "ids": [
+    "p-061-09"
+   ]
+  },
+  {
+   "concept": "Responsiveness as a separate measurement",
+   "ids": [
+    "p-061-08"
+   ]
+  },
+  {
+   "concept": "Scalability and elasticity",
+   "ids": [
+    "p-061-02"
+   ]
+  },
+  {
+   "concept": "Security monitoring of scaled resources",
+   "ids": [
+    "p-061-03"
+   ]
+  },
+  {
+   "concept": "Ease of deployment and orchestration",
+   "ids": [
+    "p-061-03",
+    "p-058-03"
+   ]
+  },
+  {
+   "concept": "Risk transference with cybersecurity insurance",
+   "ids": [
+    "p-061-04"
+   ]
+  },
+  {
+   "concept": "Ease of recovery: image compared with reinstall",
+   "ids": [
+    "p-061-05"
+   ]
+  },
+  {
+   "concept": "Patch availability before production",
+   "ids": [
+    "p-061-10"
+   ]
+  },
+  {
+   "concept": "Systems that cannot be patched",
+   "ids": [
+    "p-061-06"
+   ]
+  },
+  {
+   "concept": "UPS and generator",
+   "ids": [
+    "p-061-07"
+   ]
+  },
+  {
+   "concept": "Compute component",
+   "ids": [
+    "p-061-11"
+   ]
+  }
+ ],
+ "62": [
+  {
+   "concept": "Security zones group devices by use, not address",
+   "ids": [
+    "p-062-03"
+   ]
+  },
+  {
+   "concept": "Trusted, untrusted and screened zones",
+   "ids": [
+    "p-062-01"
+   ]
+  },
+  {
+   "concept": "Firewall rules between zones",
+   "ids": [
+    "p-062-01"
+   ]
+  },
+  {
+   "concept": "Attack surface and its sources, including human error",
+   "ids": [
+    "p-062-02"
+   ]
+  },
+  {
+   "concept": "Reducing the attack surface: code audits and closed ports",
+   "ids": [
+    "p-062-02"
+   ]
+  },
+  {
+   "concept": "Protecting cabling and network drops",
+   "ids": [
+    "p-062-04"
+   ]
+  },
+  {
+   "concept": "Application-level encryption against taps",
+   "ids": [
+    "p-062-04"
+   ]
+  },
+  {
+   "concept": "IPsec tunnels and VPN concentrators for remote sites",
+   "ids": [
+    "p-067-01",
+    "p-067-04"
+   ]
+  },
+  {
+   "concept": "Security devices such as jump servers, sensors and load balancers",
+   "ids": [
+    "p-064-01"
+   ]
+  }
+ ],
+ "63": [
+  {
+   "concept": "IPS compared with IDS",
+   "ids": [
+    "p-063-02"
+   ]
+  },
+  {
+   "concept": "Known attack signatures",
+   "ids": [
+    "p-063-02",
+    "p-063-04"
+   ]
+  },
+  {
+   "concept": "Fail open",
+   "ids": [
+    "p-063-01"
+   ]
+  },
+  {
+   "concept": "Fail closed",
+   "ids": [
+    "p-063-01"
+   ]
+  },
+  {
+   "concept": "Active monitoring with an inline device",
+   "ids": [
+    "p-063-04",
+    "p-063-01"
+   ]
+  },
+  {
+   "concept": "Passive monitoring of copied traffic",
+   "ids": [
+    "p-063-02"
+   ]
+  },
+  {
+   "concept": "SPAN or port mirror",
+   "ids": [
+    "p-063-03",
+    "p-063-02"
+   ]
+  },
+  {
+   "concept": "Physical network tap",
+   "ids": [
+    "p-063-03"
+   ]
+  }
+ ],
+ "64": [
+  {
+   "concept": "Jump server and its two-step access",
+   "ids": [
+    "p-064-01"
+   ]
+  },
+  {
+   "concept": "Hardening a jump server",
+   "ids": [
+    "p-064-06"
+   ]
+  },
+  {
+   "concept": "Proxy functions: caching, URL filtering, content scanning",
+   "ids": [
+    "p-064-01"
+   ]
+  },
+  {
+   "concept": "Explicit proxy",
+   "ids": [
+    "p-064-02"
+   ]
+  },
+  {
+   "concept": "Transparent proxy",
+   "ids": [
+    "p-064-02"
+   ]
+  },
+  {
+   "concept": "NAT as a simple proxy",
+   "ids": [
+    "p-064-01"
+   ]
+  },
+  {
+   "concept": "Application proxies and the protocols they handle",
+   "ids": [
+    "p-064-01"
+   ]
+  },
+  {
+   "concept": "Forward proxy",
+   "ids": [
+    "p-064-01"
+   ]
+  },
+  {
+   "concept": "Reverse proxy",
+   "ids": [
+    "p-064-01"
+   ]
+  },
+  {
+   "concept": "Open proxy risks",
+   "ids": [
+    "p-064-03"
+   ]
+  },
+  {
+   "concept": "Load balancer distribution and fault tolerance",
+   "ids": [
+    "p-064-01",
+    "p-064-04"
+   ]
+  },
+  {
+   "concept": "Active/active load balancing",
+   "ids": [
+    "p-064-04"
+   ]
+  },
+  {
+   "concept": "Active/passive load balancing",
+   "ids": [
+    "p-064-04"
+   ]
+  },
+  {
+   "concept": "TCP offload",
+   "ids": [
+    "p-064-05"
+   ]
+  },
+  {
+   "concept": "SSL/TLS offload",
+   "ids": [
+    "p-064-05"
+   ]
+  },
+  {
+   "concept": "Caching, prioritization and content switching on a load balancer",
+   "ids": [
+    "p-064-05"
+   ]
+  },
+  {
+   "concept": "Sensors and collectors",
+   "ids": [
+    "p-064-01"
+   ]
+  },
+  {
+   "concept": "SIEM consolidation and correlation",
+   "ids": [
+    "p-064-01"
+   ]
+  }
+ ],
+ "65": [
+  {
+   "concept": "Port security on switches and access points",
+   "ids": [
+    "p-065-03"
+   ]
+  },
+  {
+   "concept": "802.1X port-based network access control",
+   "ids": [
+    "p-065-03"
+   ]
+  },
+  {
+   "concept": "EAP as an authentication framework",
+   "ids": [
+    "p-065-04"
+   ]
+  },
+  {
+   "concept": "RADIUS, LDAP, TACACS+ and Kerberos with 802.1X",
+   "ids": [
+    "p-065-04"
+   ]
+  },
+  {
+   "concept": "Supplicant, authenticator and authentication server",
+   "ids": [
+    "p-065-02"
+   ]
+  },
+  {
+   "concept": "802.1X message sequence",
+   "ids": [
+    "p-065-01"
+   ]
+  },
+  {
+   "concept": "Port stays closed until authentication completes",
+   "ids": [
+    "p-065-05",
+    "p-065-01"
+   ]
+  }
+ ],
+ "66": [
+  {
+   "concept": "Traditional Layer 4 filtering",
+   "ids": [
+    "p-066-01"
+   ]
+  },
+  {
+   "concept": "Next-generation firewall and Layer 7 decisions",
+   "ids": [
+    "p-066-01"
+   ]
+  },
+  {
+   "concept": "UTM features",
+   "ids": [
+    "p-066-01"
+   ]
+  },
+  {
+   "concept": "UTM performance limits",
+   "ids": [
+    "p-066-03"
+   ]
+  },
+  {
+   "concept": "Firewall as a Layer 3 device with NAT and routing",
+   "ids": [
+    "p-066-04"
+   ]
+  },
+  {
+   "concept": "VPN endpoint on a firewall",
+   "ids": [
+    "p-067-01",
+    "p-066-01"
+   ]
+  },
+  {
+   "concept": "NGFW with IPS functions",
+   "ids": [
+    "p-066-05",
+    "p-066-01"
+   ]
+  },
+  {
+   "concept": "URL categories and individual URLs",
+   "ids": [
+    "p-066-05"
+   ]
+  },
+  {
+   "concept": "WAF purpose",
+   "ids": [
+    "p-066-01"
+   ]
+  },
+  {
+   "concept": "WAF and PCI DSS",
+   "ids": [
+    "p-066-01"
+   ]
+  },
+  {
+   "concept": "Reading WAF logs",
+   "ids": [
+    "p-066-02"
+   ]
+  }
+ ],
+ "67": [
+  {
+   "concept": "VPN concentrator as the tunnel endpoint",
+   "ids": [
+    "p-067-04"
+   ]
+  },
+  {
+   "concept": "IPsec tunneling and the new outer IP header",
+   "ids": [
+    "p-067-02"
+   ]
+  },
+  {
+   "concept": "TLS VPN on TCP 443",
+   "ids": [
+    "p-067-03"
+   ]
+  },
+  {
+   "concept": "Login credentials or certificates for a TLS VPN",
+   "ids": [
+    "p-067-03"
+   ]
+  },
+  {
+   "concept": "Clientless browser VPN",
+   "ids": [
+    "p-067-01"
+   ]
+  },
+  {
+   "concept": "Always-on VPN",
+   "ids": [
+    "p-067-01"
+   ]
+  },
+  {
+   "concept": "Site-to-site IPsec VPN",
+   "ids": [
+    "p-067-01"
+   ]
+  },
+  {
+   "concept": "SD-WAN and direct access to cloud applications",
+   "ids": [
+    "p-067-01"
+   ]
+  },
+  {
+   "concept": "SASE",
+   "ids": [
+    "p-067-01"
+   ]
+  },
+  {
+   "concept": "Choosing among the technologies",
+   "ids": [
+    "p-067-01"
+   ]
+  }
+ ],
+ "68": [
+  {
+   "concept": "Regulated data",
+   "ids": [
+    "p-068-03"
+   ]
+  },
+  {
+   "concept": "Trade secrets",
+   "ids": [
+    "p-068-01"
+   ]
+  },
+  {
+   "concept": "Intellectual property",
+   "ids": [
+    "p-068-01"
+   ]
+  },
+  {
+   "concept": "Legal information",
+   "ids": [
+    "p-068-01"
+   ]
+  },
+  {
+   "concept": "Financial information",
+   "ids": [
+    "p-068-01"
+   ]
+  },
+  {
+   "concept": "Human-readable and non-human-readable data",
+   "ids": [
+    "p-068-04"
+   ]
+  },
+  {
+   "concept": "Proprietary data",
+   "ids": [
+    "p-068-03"
+   ]
+  },
+  {
+   "concept": "PII",
+   "ids": [
+    "p-068-01",
+    "p-068-05"
+   ]
+  },
+  {
+   "concept": "PHI, including payments for care",
+   "ids": [
+    "p-068-01",
+    "p-068-05"
+   ]
+  },
+  {
+   "concept": "Public, confidential and restricted labels, NDA",
+   "ids": [
+    "p-068-02"
+   ]
+  },
+  {
+   "concept": "Critical data must be available",
+   "ids": [
+    "p-068-02"
+   ]
+  }
+ ],
+ "69": [
+  {
+   "concept": "Data at rest, encrypted or not",
+   "ids": [
+    "p-069-03"
+   ]
+  },
+  {
+   "concept": "Protecting data at rest with encryption and permissions",
+   "ids": [
+    "p-069-02",
+    "p-056-01",
+    "p-070-01"
+   ]
+  },
+  {
+   "concept": "Data in transit",
+   "ids": [
+    "p-069-03",
+    "p-069-02"
+   ]
+  },
+  {
+   "concept": "Protecting data in transit: firewall or IPS, TLS, IPsec VPN",
+   "ids": [
+    "p-069-02"
+   ]
+  },
+  {
+   "concept": "Data in use is usually decrypted",
+   "ids": [
+    "p-069-01"
+   ]
+  },
+  {
+   "concept": "Attacks on data in memory",
+   "ids": [
+    "p-069-01"
+   ]
+  },
+  {
+   "concept": "Data sovereignty",
+   "ids": [
+    "p-069-04"
+   ]
+  },
+  {
+   "concept": "Geolocation used to control access",
+   "ids": [
+    "p-070-01",
+    "p-070-03"
+   ]
+  }
+ ],
+ "70": [
+  {
+   "concept": "Location by IP subnet and its limits",
+   "ids": [
+    "p-070-03"
+   ]
+  },
+  {
+   "concept": "Geolocation by GPS and 802.11",
+   "ids": [
+    "p-070-03"
+   ]
+  },
+  {
+   "concept": "Geofencing",
+   "ids": [
+    "p-070-01"
+   ]
+  },
+  {
+   "concept": "Encryption, plaintext, ciphertext and keys",
+   "ids": [
+    "p-070-01"
+   ]
+  },
+  {
+   "concept": "Confusion",
+   "ids": [
+    "p-070-05"
+   ]
+  },
+  {
+   "concept": "Hashing is one way",
+   "ids": [
+    "p-070-01",
+    "p-070-06"
+   ]
+  },
+  {
+   "concept": "Password storage with hashes",
+   "ids": [
+    "p-070-01"
+   ]
+  },
+  {
+   "concept": "Checking download integrity",
+   "ids": [
+    "p-070-04"
+   ]
+  },
+  {
+   "concept": "Digital signatures",
+   "ids": [
+    "p-070-04"
+   ]
+  },
+  {
+   "concept": "Collisions",
+   "ids": [
+    "p-070-05"
+   ]
+  },
+  {
+   "concept": "SHA-256 fixed length and large change in output",
+   "ids": [
+    "p-070-06"
+   ]
+  },
+  {
+   "concept": "Obfuscation and deobfuscation",
+   "ids": [
+    "p-070-07"
+   ]
+  },
+  {
+   "concept": "Masking",
+   "ids": [
+    "p-070-01"
+   ]
+  },
+  {
+   "concept": "Tokenization has no mathematical link",
+   "ids": [
+    "p-070-08"
+   ]
+  },
+  {
+   "concept": "Tokenized payment process",
+   "ids": [
+    "p-070-02"
+   ]
+  },
+  {
+   "concept": "Data segmentation",
+   "ids": [
+    "p-070-01"
+   ]
+  },
+  {
+   "concept": "Permission restrictions",
+   "ids": [
+    "p-070-01"
+   ]
+  }
+ ]
+}

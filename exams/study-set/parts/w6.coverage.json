@@ -1,0 +1,1325 @@
+{
+ "88": [
+  {
+   "concept": "SCAP gives diverse tools one language for vulnerabilities (NIST)",
+   "ids": [
+    "p-088-01"
+   ]
+  },
+  {
+   "concept": "SCAP enables automated detection-to-patch workflow",
+   "ids": [
+    "p-088-01"
+   ]
+  },
+  {
+   "concept": "Security benchmarks: best-practice settings per OS/application/cloud",
+   "ids": [
+    "p-088-02"
+   ]
+  },
+  {
+   "concept": "CIS as the library of benchmarks",
+   "ids": [
+    "p-088-02"
+   ]
+  },
+  {
+   "concept": "Agentless check: runs in memory at login/VPN, then removes itself; not 24x7",
+   "ids": [
+    "p-088-03"
+   ]
+  },
+  {
+   "concept": "Agent-based check: installed, always running, needs updates",
+   "ids": [
+    "p-088-04"
+   ]
+  },
+  {
+   "concept": "SIEM consolidates logs from many sources",
+   "ids": [
+    "p-088-05"
+   ]
+  },
+  {
+   "concept": "SIEM correlates different data types",
+   "ids": [
+    "p-088-05"
+   ]
+  },
+  {
+   "concept": "SIEM long-term storage supports forensic reports",
+   "ids": [
+    "p-088-06"
+   ]
+  },
+  {
+   "concept": "Antivirus vs anti-malware: effectively interchangeable",
+   "ids": [
+    "p-088-07"
+   ]
+  },
+  {
+   "concept": "SNMP polling over UDP 161",
+   "ids": [
+    "p-088-08"
+   ]
+  },
+  {
+   "concept": "SNMP traps: device-initiated alerts over UDP 162",
+   "ids": [
+    "p-088-08"
+   ]
+  },
+  {
+   "concept": "MIB database and OID identifiers",
+   "ids": [
+    "p-088-09"
+   ]
+  },
+  {
+   "concept": "NetFlow traffic-flow statistics vs SNMP metrics",
+   "ids": [
+    "p-088-10"
+   ]
+  },
+  {
+   "concept": "NetFlow probe vs collector",
+   "ids": [
+    "p-088-11"
+   ]
+  },
+  {
+   "concept": "SPAN port vs network tap as traffic sources",
+   "ids": [
+    "p-088-11"
+   ]
+  },
+  {
+   "concept": "Vulnerability scanner: minimally invasive, no exploitation",
+   "ids": [
+    "p-088-12"
+   ]
+  },
+  {
+   "concept": "Port/service and device discovery in scans",
+   "ids": [
+    "p-088-12"
+   ]
+  },
+  {
+   "concept": "External vs internal scan perspective",
+   "ids": [
+    "p-088-12"
+   ]
+  },
+  {
+   "concept": "Verify scan findings; false positives",
+   "ids": [
+    "p-085-01"
+   ]
+  },
+  {
+   "concept": "Scan severity levels and unsupported OS findings",
+   "ids": [
+    "p-088-14"
+   ]
+  },
+  {
+   "concept": "DLP blocks sensitive data in real time",
+   "ids": [
+    "p-088-15"
+   ]
+  }
+ ],
+ "89": [
+  {
+   "concept": "Traditional (port) vs next-generation (application) firewall",
+   "ids": [
+    "p-089-01"
+   ]
+  },
+  {
+   "concept": "NGFW alternate names: application layer gateway, stateful multilayer, deep packet inspection",
+   "ids": [
+    "p-089-01"
+   ]
+  },
+  {
+   "concept": "Top-to-bottom, first-match evaluation",
+   "ids": [
+    "p-089-02"
+   ]
+  },
+  {
+   "concept": "Well-known ports in firewall rules: 22, 80, 443, 3389, 53",
+   "ids": [
+    "p-089-02"
+   ]
+  },
+  {
+   "concept": "ICMP has no port numbers",
+   "ids": [
+    "p-089-02"
+   ]
+  },
+  {
+   "concept": "Access control list parameters",
+   "ids": [
+    "p-089-02"
+   ]
+  },
+  {
+   "concept": "Specific rules above broad rules",
+   "ids": [
+    "p-089-03"
+   ]
+  },
+  {
+   "concept": "Implicit deny",
+   "ids": [
+    "p-089-04"
+   ]
+  },
+  {
+   "concept": "NTP on UDP 123",
+   "ids": [
+    "p-089-04"
+   ]
+  },
+  {
+   "concept": "Screened subnet for internet-facing services",
+   "ids": [
+    "p-089-05"
+   ]
+  },
+  {
+   "concept": "Firewall at the ingress/egress point",
+   "ids": [
+    "p-089-05"
+   ]
+  },
+  {
+   "concept": "Firewall as VPN endpoint/concentrator",
+   "ids": [
+    "p-089-06"
+   ]
+  },
+  {
+   "concept": "Firewall as layer 3 device: NAT and routing",
+   "ids": [
+    "p-089-06"
+   ]
+  },
+  {
+   "concept": "NGFW rule parameters: user, application, category, address",
+   "ids": [
+    "p-089-07"
+   ]
+  },
+  {
+   "concept": "IPS signature-based detection",
+   "ids": [
+    "p-089-08"
+   ]
+  },
+  {
+   "concept": "IPS anomaly/behavior-based detection",
+   "ids": [
+    "p-089-08"
+   ]
+  },
+  {
+   "concept": "IPS rule groups for broad dispositions",
+   "ids": [
+    "p-089-09"
+   ]
+  },
+  {
+   "concept": "Tuning IPS to reduce false positives",
+   "ids": [
+    "p-089-09"
+   ]
+  }
+ ],
+ "90": [
+  {
+   "concept": "Agent-based content filtering for mobile users",
+   "ids": [
+    "p-090-01"
+   ]
+  },
+  {
+   "concept": "URL filtering built into an NGFW works only for traffic through it",
+   "ids": [
+    "p-090-01"
+   ]
+  },
+  {
+   "concept": "Filter agents need regular category updates",
+   "ids": [
+    "p-090-02"
+   ]
+  },
+  {
+   "concept": "Explicit proxy",
+   "ids": [
+    "p-090-03"
+   ]
+  },
+  {
+   "concept": "Transparent proxy",
+   "ids": [
+    "p-090-03"
+   ]
+  },
+  {
+   "concept": "Forward proxy sits with internal users",
+   "ids": [
+    "p-090-04"
+   ]
+  },
+  {
+   "concept": "Proxy makes requests on the user's behalf and checks responses",
+   "ids": [
+    "p-090-04"
+   ]
+  },
+  {
+   "concept": "Proxy caching",
+   "ids": [
+    "p-090-05"
+   ]
+  },
+  {
+   "concept": "Proxy access control by username or IP",
+   "ids": [
+    "p-090-05"
+   ]
+  },
+  {
+   "concept": "URL allow list and block list",
+   "ids": [
+    "p-090-06"
+   ]
+  },
+  {
+   "concept": "Category-based filtering",
+   "ids": [
+    "p-090-06"
+   ]
+  },
+  {
+   "concept": "Category actions: allow, log/alert, block",
+   "ids": [
+    "p-090-06"
+   ]
+  },
+  {
+   "concept": "Reputation-based filtering",
+   "ids": [
+    "p-090-06"
+   ]
+  },
+  {
+   "concept": "Automated reputation scoring with manual override",
+   "ids": [
+    "p-090-07"
+   ]
+  },
+  {
+   "concept": "DNS filtering returns no or a default address, updated by threat intelligence",
+   "ids": [
+    "p-090-08"
+   ]
+  },
+  {
+   "concept": "DNS filtering also stops non-web traffic such as C2 lookups",
+   "ids": [
+    "p-090-08"
+   ]
+  },
+  {
+   "concept": "Parental controls: content filtering at home",
+   "ids": [
+    "p-090-01",
+    "p-090-06"
+   ]
+  }
+ ],
+ "91": [
+  {
+   "concept": "Group Policy: central settings, login scripts, security parameters",
+   "ids": [
+    "p-091-01"
+   ]
+  },
+  {
+   "concept": "Security groups in Active Directory assign permissions to many users",
+   "ids": [
+    "p-091-01"
+   ]
+  },
+  {
+   "concept": "Active Directory: central database for authentication and accounts",
+   "ids": [
+    "p-091-02"
+   ]
+  },
+  {
+   "concept": "SELinux adds mandatory access control to Linux",
+   "ids": [
+    "p-091-03"
+   ]
+  },
+  {
+   "concept": "Least privilege limits the scope of a compromise",
+   "ids": [
+    "p-091-03"
+   ]
+  },
+  {
+   "concept": "Linux uses discretionary access control by default",
+   "ids": [
+    "p-091-04"
+   ]
+  }
+ ],
+ "92": [
+  {
+   "concept": "Insecure protocols: Telnet, FTP, HTTP, IMAP, POP3, SMTP",
+   "ids": [
+    "p-092-01"
+   ]
+  },
+  {
+   "concept": "Secure replacements: SSH, SFTP, HTTPS, IMAPS",
+   "ids": [
+    "p-092-01"
+   ]
+  },
+  {
+   "concept": "Default ports of secure versions",
+   "ids": [
+    "p-092-01"
+   ]
+  },
+  {
+   "concept": "A port number does not guarantee encryption",
+   "ids": [
+    "p-092-02"
+   ]
+  },
+  {
+   "concept": "Use packet capture to verify encryption",
+   "ids": [
+    "p-092-02"
+   ]
+  },
+  {
+   "concept": "VPN encrypts all traffic regardless of the application",
+   "ids": [
+    "p-092-03"
+   ]
+  },
+  {
+   "concept": "VPN needs client software and a concentrator or service",
+   "ids": [
+    "p-092-03"
+   ]
+  },
+  {
+   "concept": "The VPN concentrator decrypts and forwards traffic unencrypted inside",
+   "ids": [
+    "p-092-04"
+   ]
+  },
+  {
+   "concept": "Open Wi-Fi is unencrypted; WPA3 encrypts the wireless link",
+   "ids": [
+    "p-092-05"
+   ]
+  }
+ ],
+ "93": [
+  {
+   "concept": "On-premises mail gateway sits in a screened subnet",
+   "ids": [
+    "p-089-05"
+   ]
+  },
+  {
+   "concept": "SPF lists authorized sending servers in DNS",
+   "ids": [
+    "p-093-01"
+   ]
+  },
+  {
+   "concept": "DKIM: server-side digital signature validated by a public key in DNS",
+   "ids": [
+    "p-093-02"
+   ]
+  },
+  {
+   "concept": "DMARC tells receivers how to treat failed messages",
+   "ids": [
+    "p-093-03"
+   ]
+  },
+  {
+   "concept": "Email spoofing: sender names are not verified by the mail protocols",
+   "ids": [
+    "p-093-03"
+   ]
+  },
+  {
+   "concept": "DMARC policies: none, quarantine, reject",
+   "ids": [
+    "p-093-04"
+   ]
+  },
+  {
+   "concept": "DMARC compliance reports",
+   "ids": [
+    "p-093-04"
+   ]
+  },
+  {
+   "concept": "Mail gateway: decides whether incoming mail is legitimate",
+   "ids": [
+    "p-093-05"
+   ]
+  }
+ ],
+ "94": [
+  {
+   "concept": "FIM: detect changes in files that should rarely change",
+   "ids": [
+    "p-094-01"
+   ]
+  },
+  {
+   "concept": "Which files change normally (data, cache, logs) and which should not",
+   "ids": [
+    "p-094-01"
+   ]
+  },
+  {
+   "concept": "Windows System File Checker (SFC)",
+   "ids": [
+    "p-094-02"
+   ]
+  },
+  {
+   "concept": "Tripwire on Linux with real-time monitoring",
+   "ids": [
+    "p-094-02"
+   ]
+  },
+  {
+   "concept": "Host-based IPS with file integrity monitoring vs network-based IPS",
+   "ids": [
+    "p-094-03"
+   ]
+  },
+  {
+   "concept": "DLP and data states: in use, in motion, at rest",
+   "ids": [
+    "p-094-04"
+   ]
+  },
+  {
+   "concept": "Endpoint DLP vs network DLP vs server DLP",
+   "ids": [
+    "p-094-04"
+   ]
+  },
+  {
+   "concept": "Cloud-based DLP",
+   "ids": [
+    "p-094-04"
+   ]
+  },
+  {
+   "concept": "USB blocking with endpoint DLP (DoD example: agent.btz worm)",
+   "ids": [
+    "p-094-05"
+   ]
+  },
+  {
+   "concept": "Email DLP outbound: block sensitive attachments",
+   "ids": [
+    "p-094-06"
+   ]
+  },
+  {
+   "concept": "Email DLP inbound: quarantine spoofed or suspicious mail",
+   "ids": [
+    "p-094-06"
+   ]
+  }
+ ],
+ "95": [
+  {
+   "concept": "Defense in depth across endpoints",
+   "ids": [
+    "p-095-01"
+   ]
+  },
+  {
+   "concept": "Edge security: firewall between inside and outside",
+   "ids": [
+    "p-095-01"
+   ]
+  },
+  {
+   "concept": "Dynamic access control vs mostly static edge rules",
+   "ids": [
+    "p-095-02"
+   ]
+  },
+  {
+   "concept": "Persistent agent",
+   "ids": [
+    "p-095-03"
+   ]
+  },
+  {
+   "concept": "Dissolvable agent",
+   "ids": [
+    "p-095-03"
+   ]
+  },
+  {
+   "concept": "Agentless NAC integrated with Active Directory",
+   "ids": [
+    "p-095-03"
+   ]
+  },
+  {
+   "concept": "Posture failure: quarantine network, remediate, reassess",
+   "ids": [
+    "p-095-04"
+   ]
+  },
+  {
+   "concept": "Posture assessment checks: trusted certificate, antivirus, app versions, disk encryption",
+   "ids": [
+    "p-095-05"
+   ]
+  },
+  {
+   "concept": "EDR: behavioral analysis beyond signatures",
+   "ids": [
+    "p-095-06"
+   ]
+  },
+  {
+   "concept": "EDR root cause analysis",
+   "ids": [
+    "p-095-06"
+   ]
+  },
+  {
+   "concept": "EDR automated isolation, quarantine, and rollback",
+   "ids": [
+    "p-095-06"
+   ]
+  },
+  {
+   "concept": "Signature antivirus struggles with volume of new variants",
+   "ids": [
+    "p-095-06"
+   ]
+  },
+  {
+   "concept": "XDR correlates many systems and data types",
+   "ids": [
+    "p-095-07"
+   ]
+  },
+  {
+   "concept": "XDR reduces false positives, missed detections, and investigation time",
+   "ids": [
+    "p-095-07"
+   ]
+  },
+  {
+   "concept": "User behavior analytics baseline and anomalies",
+   "ids": [
+    "p-095-08"
+   ]
+  }
+ ],
+ "96": [
+  {
+   "concept": "IAM lifecycle: provisioning, change, deprovisioning",
+   "ids": [
+    "p-096-01"
+   ]
+  },
+  {
+   "concept": "Permissions limited to what the job needs",
+   "ids": [
+    "p-096-01"
+   ]
+  },
+  {
+   "concept": "Logging and monitoring access (often a regulatory requirement)",
+   "ids": [
+    "p-096-02"
+   ]
+  },
+  {
+   "concept": "Identity proofing: resolution, validation, attestation",
+   "ids": [
+    "p-096-03"
+   ]
+  },
+  {
+   "concept": "Single sign-on and its session timer",
+   "ids": [
+    "p-096-04"
+   ]
+  },
+  {
+   "concept": "LDAP and X.500 distinguished names",
+   "ids": [
+    "p-096-05"
+   ]
+  },
+  {
+   "concept": "Directory information tree: container and leaf objects",
+   "ids": [
+    "p-096-05"
+   ]
+  },
+  {
+   "concept": "Interoperability when choosing authentication technology",
+   "ids": [
+    "p-096-06"
+   ]
+  },
+  {
+   "concept": "LDAP used by a VPN concentrator against Active Directory",
+   "ids": [
+    "p-096-06"
+   ]
+  },
+  {
+   "concept": "SAML process: client, resource server, authorization server",
+   "ids": [
+    "p-096-07"
+   ]
+  },
+  {
+   "concept": "OAuth: authorization framework for third-party access",
+   "ids": [
+    "p-096-08"
+   ]
+  },
+  {
+   "concept": "OpenID Connect provides authentication with OAuth",
+   "ids": [
+    "p-096-09"
+   ]
+  },
+  {
+   "concept": "SAML not designed for mobile devices",
+   "ids": [
+    "p-096-09"
+   ]
+  },
+  {
+   "concept": "Federation: no local authentication database, relationship between parties",
+   "ids": [
+    "p-096-10"
+   ]
+  },
+  {
+   "concept": "Limited OS access and private-by-default user files",
+   "ids": [
+    "p-096-11"
+   ]
+  }
+ ],
+ "97": [
+  {
+   "concept": "Discretionary access control (DAC)",
+   "ids": [
+    "p-097-01"
+   ]
+  },
+  {
+   "concept": "Mandatory access control (MAC) labels",
+   "ids": [
+    "p-097-01"
+   ]
+  },
+  {
+   "concept": "Role-based access control (RBAC)",
+   "ids": [
+    "p-097-01"
+   ]
+  },
+  {
+   "concept": "Rule-based access control",
+   "ids": [
+    "p-097-01"
+   ]
+  },
+  {
+   "concept": "Attribute-based access control (ABAC)",
+   "ids": [
+    "p-097-01"
+   ]
+  },
+  {
+   "concept": "Mandatory access control (MAC): administrator-defined rights",
+   "ids": [
+    "p-097-02"
+   ]
+  },
+  {
+   "concept": "Least privilege limits malware impact",
+   "ids": [
+    "p-097-03"
+   ]
+  },
+  {
+   "concept": "RBAC through groups: implicit permissions",
+   "ids": [
+    "p-097-04"
+   ]
+  },
+  {
+   "concept": "Time-of-day restrictions and time zones",
+   "ids": [
+    "p-097-05"
+   ]
+  },
+  {
+   "concept": "ABAC evaluates relationship, action, device, and time together",
+   "ids": [
+    "p-097-06"
+   ]
+  }
+ ],
+ "98": [
+  {
+   "concept": "Something you know: password, PIN, pattern",
+   "ids": [
+    "p-098-01"
+   ]
+  },
+  {
+   "concept": "Something you have: smart card, tokens, SMS",
+   "ids": [
+    "p-098-01"
+   ]
+  },
+  {
+   "concept": "Something you are: biometrics",
+   "ids": [
+    "p-098-01"
+   ]
+  },
+  {
+   "concept": "Somewhere you are",
+   "ids": [
+    "p-098-01"
+   ]
+  },
+  {
+   "concept": "MFA requires different factor types",
+   "ids": [
+    "p-098-02"
+   ]
+  },
+  {
+   "concept": "USB security key",
+   "ids": [
+    "p-098-02"
+   ]
+  },
+  {
+   "concept": "Biometrics are stored as mathematical representations",
+   "ids": [
+    "p-098-03"
+   ]
+  },
+  {
+   "concept": "Biometrics are hard to change and best combined with other factors",
+   "ids": [
+    "p-098-04"
+   ]
+  },
+  {
+   "concept": "Location-based denial (login from another country minutes later)",
+   "ids": [
+    "p-098-05"
+   ]
+  },
+  {
+   "concept": "IP geolocation is imperfect; combine with GPS",
+   "ids": [
+    "p-098-06"
+   ]
+  }
+ ],
+ "99": [
+  {
+   "concept": "Password entropy and complexity",
+   "ids": [
+    "p-099-01"
+   ]
+  },
+  {
+   "concept": "Password length and passphrases",
+   "ids": [
+    "p-099-01"
+   ]
+  },
+  {
+   "concept": "Password history prevents reuse",
+   "ids": [
+    "p-099-02"
+   ]
+  },
+  {
+   "concept": "Password age and expiration (shorter for critical systems)",
+   "ids": [
+    "p-099-03"
+   ]
+  },
+  {
+   "concept": "Unique password per account",
+   "ids": [
+    "p-099-04"
+   ]
+  },
+  {
+   "concept": "Password managers generate and store unique passwords",
+   "ids": [
+    "p-099-04"
+   ]
+  },
+  {
+   "concept": "Password manager database protected by encryption and MFA",
+   "ids": [
+    "p-099-05"
+   ]
+  },
+  {
+   "concept": "Passwordless authentication",
+   "ids": [
+    "p-099-06"
+   ]
+  },
+  {
+   "concept": "Just-in-time permissions reduce standing administrator access",
+   "ids": [
+    "p-099-07"
+   ]
+  },
+  {
+   "concept": "Password vault as central clearinghouse",
+   "ids": [
+    "p-099-08"
+   ]
+  },
+  {
+   "concept": "Ephemeral credentials; primary credentials never shown",
+   "ids": [
+    "p-099-08"
+   ]
+  }
+ ],
+ "100": [
+  {
+   "concept": "Automated onboarding/offboarding",
+   "ids": [
+    "p-100-01"
+   ]
+  },
+  {
+   "concept": "Automated help desk tickets",
+   "ids": [
+    "p-100-01"
+   ]
+  },
+  {
+   "concept": "Automated escalation",
+   "ids": [
+    "p-100-01"
+   ]
+  },
+  {
+   "concept": "Enable/disable services automatically",
+   "ids": [
+    "p-100-01"
+   ]
+  },
+  {
+   "concept": "Continuous integration and code updates",
+   "ids": [
+    "p-100-01"
+   ]
+  },
+  {
+   "concept": "Automated security group management and monitoring",
+   "ids": [
+    "p-100-01"
+   ]
+  },
+  {
+   "concept": "Guard rails verify human input",
+   "ids": [
+    "p-100-02"
+   ]
+  },
+  {
+   "concept": "Automation enforces security baselines and patches",
+   "ids": [
+    "p-100-03"
+   ]
+  },
+  {
+   "concept": "Standard infrastructure configurations",
+   "ids": [
+    "p-100-03"
+   ]
+  },
+  {
+   "concept": "Staff freed from repetitive work",
+   "ids": [
+    "p-100-03"
+   ]
+  },
+  {
+   "concept": "Scale cloud infrastructure securely",
+   "ids": [
+    "p-100-04"
+   ]
+  },
+  {
+   "concept": "Automation monitors 24x7 and fixes issues before impact",
+   "ids": [
+    "p-100-05"
+   ]
+  },
+  {
+   "concept": "Integration through APIs",
+   "ids": [
+    "p-100-06"
+   ]
+  },
+  {
+   "concept": "Complexity and testing",
+   "ids": [
+    "p-100-07"
+   ]
+  },
+  {
+   "concept": "Cost of script creation",
+   "ids": [
+    "p-100-07"
+   ]
+  },
+  {
+   "concept": "Single point of failure",
+   "ids": [
+    "p-100-07"
+   ]
+  },
+  {
+   "concept": "Technical debt",
+   "ids": [
+    "p-100-07"
+   ]
+  },
+  {
+   "concept": "Ongoing supportability",
+   "ids": [
+    "p-100-07"
+   ]
+  }
+ ],
+ "101": [
+  {
+   "concept": "Incident response life cycle",
+   "ids": [
+    "p-101-01"
+   ]
+  },
+  {
+   "concept": "Incident types: malware, DDoS, data theft, unauthorized access software",
+   "ids": [
+    "p-101-01"
+   ]
+  },
+  {
+   "concept": "Containment: stop the attack quickly, do not wait and see",
+   "ids": [
+    "p-101-02"
+   ]
+  },
+  {
+   "concept": "Precursors: log scans, patch announcements, direct threats",
+   "ids": [
+    "p-101-03"
+   ]
+  },
+  {
+   "concept": "Indicators: IPS alerts, AV reports, configuration changes, traffic spikes",
+   "ids": [
+    "p-101-03"
+   ]
+  },
+  {
+   "concept": "Detection is hard: constant attacks, many sources",
+   "ids": [
+    "p-101-04"
+   ]
+  },
+  {
+   "concept": "Sandbox for observing malware",
+   "ids": [
+    "p-101-05"
+   ]
+  },
+  {
+   "concept": "Malware that detects sandboxes/VMs",
+   "ids": [
+    "p-101-05"
+   ]
+  },
+  {
+   "concept": "Eradication: remove malware, disable breached accounts, fix vulnerabilities",
+   "ids": [
+    "p-101-06"
+   ]
+  },
+  {
+   "concept": "Recovery from known good backups, images, or media",
+   "ids": [
+    "p-101-06"
+   ]
+  },
+  {
+   "concept": "Go bag contents",
+   "ids": [
+    "p-101-07"
+   ]
+  },
+  {
+   "concept": "Resources: documentation, network diagrams, baselines, file hashes",
+   "ids": [
+    "p-101-07"
+   ]
+  },
+  {
+   "concept": "Clean OS and application images for mitigation",
+   "ids": [
+    "p-101-07"
+   ]
+  },
+  {
+   "concept": "Preparation: communication methods, policies and procedures",
+   "ids": [
+    "p-101-08"
+   ]
+  },
+  {
+   "concept": "Training and documentation before an incident",
+   "ids": [
+    "p-101-08"
+   ]
+  },
+  {
+   "concept": "Lessons learned meeting: timing and questions",
+   "ids": [
+    "p-101-09"
+   ]
+  },
+  {
+   "concept": "Missed indicators lead to monitoring changes",
+   "ids": [
+    "p-101-09"
+   ]
+  }
+ ],
+ "102": [
+  {
+   "concept": "Tabletop exercise vs full-scale drill",
+   "ids": [
+    "p-102-01"
+   ]
+  },
+  {
+   "concept": "Evaluate results after an exercise and update the plan",
+   "ids": [
+    "p-102-01"
+   ]
+  },
+  {
+   "concept": "Exercises use test systems, not production",
+   "ids": [
+    "p-102-02"
+   ]
+  },
+  {
+   "concept": "Limited time for exercises",
+   "ids": [
+    "p-102-02"
+   ]
+  },
+  {
+   "concept": "Simulation: mock attacks on people and monitoring",
+   "ids": [
+    "p-102-03"
+   ]
+  },
+  {
+   "concept": "Phishing simulation tests filters, users, and anti-phishing controls",
+   "ids": [
+    "p-102-04"
+   ]
+  },
+  {
+   "concept": "Follow-up training for users who clicked",
+   "ids": [
+    "p-102-04"
+   ]
+  },
+  {
+   "concept": "Root cause analysis",
+   "ids": [
+    "p-102-05"
+   ]
+  },
+  {
+   "concept": "Multiple root causes; address user mistakes with corrections",
+   "ids": [
+    "p-102-06"
+   ]
+  },
+  {
+   "concept": "Threat hunting",
+   "ids": [
+    "p-102-07"
+   ]
+  },
+  {
+   "concept": "Automated monitoring helps stop attacks when nobody is watching",
+   "ids": [
+    "p-102-07"
+   ]
+  }
+ ],
+ "103": [
+  {
+   "concept": "Legal hold and preservation",
+   "ids": [
+    "p-103-01"
+   ]
+  },
+  {
+   "concept": "Data custodian receives the hold and acquires data",
+   "ids": [
+    "p-103-02"
+   ]
+  },
+  {
+   "concept": "ESI repository and converting proprietary formats",
+   "ids": [
+    "p-103-02"
+   ]
+  },
+  {
+   "concept": "Chain of custody documentation",
+   "ids": [
+    "p-103-03"
+   ]
+  },
+  {
+   "concept": "Evidence integrity: unmodified from first acquisition",
+   "ids": [
+    "p-103-03"
+   ]
+  },
+  {
+   "concept": "Hashes and digital signatures for evidence",
+   "ids": [
+    "p-103-04"
+   ]
+  },
+  {
+   "concept": "Live data collection for encrypted systems",
+   "ids": [
+    "p-103-05"
+   ]
+  },
+  {
+   "concept": "Preservation: work from copies",
+   "ids": [
+    "p-103-06"
+   ]
+  },
+  {
+   "concept": "Mobile devices can be erased remotely",
+   "ids": [
+    "p-103-06"
+   ]
+  },
+  {
+   "concept": "VM snapshots as evidence",
+   "ids": [
+    "p-103-07"
+   ]
+  },
+  {
+   "concept": "Acquisition sources: disk, memory, firmware, network devices, firewall logs",
+   "ids": [
+    "p-103-08"
+   ]
+  },
+  {
+   "concept": "Artifacts: logs, recycle bin, bookmarks, saved logins",
+   "ids": [
+    "p-103-08"
+   ]
+  },
+  {
+   "concept": "Forensic report: summary, acquisition steps, analysis, conclusion",
+   "ids": [
+    "p-103-09"
+   ]
+  },
+  {
+   "concept": "E-discovery vs forensics",
+   "ids": [
+    "p-103-10"
+   ]
+  },
+  {
+   "concept": "Recovering deleted data belongs to forensics",
+   "ids": [
+    "p-103-10"
+   ]
+  },
+  {
+   "concept": "RFC 3227 evidence collection guidelines",
+   "ids": [
+    "p-103-11"
+   ]
+  },
+  {
+   "concept": "Follow best practices because evidence may be used years later",
+   "ids": [
+    "p-103-11"
+   ]
+  }
+ ]
+}
